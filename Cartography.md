@@ -4,7 +4,7 @@
 
 The *Cartography* tool allows you to add decorations to the map.
 
-![Cartography](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-cartography-decorations.png)
+![Cartography](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-cartographic-decorations.png)
 
 1. **Scale Bar:** Set the map units, the scale interval size (in pixels), the number of map units represented by a major tick, and the number of major/minor intervals to show on the scale bar.
 
