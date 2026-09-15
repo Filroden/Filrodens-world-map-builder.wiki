@@ -18,6 +18,8 @@ Once created, they are shown in the sidebar as cards. Each card has four buttons
 
 Descriptions for Points of Interest will be shown as tooltips if you hover over its marker. Descriptions can be styled using `<HTML>` elements, including referencing images, etc.
 
+![Infrastructure](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-infrastructure.png)
+
 ### Edit Infrastructure
 
 The Edit Infrastructure toolbar offers the following buttons and options:

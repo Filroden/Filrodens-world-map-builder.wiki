@@ -4,6 +4,10 @@
 
 The terrain is generated automatically based on your chosen Generation Engine (see [[Creating and Managing Maps]]). Once the base topography is established, it can be freely sculpted using the terrain brushes.
 
+**Terrain Tools for the Standard Terrain Procedural Engine**
+
+![Terrain (for Standard engine)](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-terrain.png)
+
 ### Engine Parameters
 
 Depending on your selected engine, different sliders will be available to tune the procedural generation:

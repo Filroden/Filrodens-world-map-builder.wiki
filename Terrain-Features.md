@@ -6,6 +6,8 @@
 - **Custom Rivers:** In addition to procedural rivers, custom rivers can be drawn using line tools. The engine automatically places a river source at the highest point of your line and carves a continuous downward channel. If your route passes through higher elevations, the engine cuts a gorge through the terrain. If it passes over a steep drop, it forms a waterfall.
 - **Plate Tectonics:** Tectonic plates (convergent, divergent and lateral/slip) and volcanic hotspot chains can be simulated using line tools.
 
+![Terrain Features](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-terrain-features.png)
+
 ### Edit Terrain Features
 
 - **Add New River Source:** Add a pin to spawn a custom river.

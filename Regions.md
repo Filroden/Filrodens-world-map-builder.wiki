@@ -4,6 +4,8 @@
 
 The *Regions* tool allows you to draw custom polygons to show political, economic, or other areas. Regions are organised into customisable layers. Entire layers, or individual regions within those layers, can have their visibility toggled on or off.
 
+![Regions](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-regions.png)
+
 1. Add a new *Region Layer* from the main sidebar.
    > Each *Region Layer* can be edited to add a name.
 

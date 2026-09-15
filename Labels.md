@@ -4,6 +4,8 @@
 
 The *Labels* tool allows you to edit existing labels and add/delete custom labels. Note that if a label is associated with another feature then the label can also be edited in that feature's main edit dialogue. The label settings remain synchronised whether they are edited on the feature or the label.
 
+![Labels](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-labels.png)
+
 1. Labels are automatically created for any vector item created using other tools, e.g., Points of Interest, routes and regions. These labels can be renamed, their styles edited and have their visibility toggled. They cannot be deleted.
 
 2. To edit a label, click its edit button shown after its name in the sidebar. You can change its name and its style.

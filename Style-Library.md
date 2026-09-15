@@ -2,6 +2,8 @@
 
 The Style Library is where you manage every custom preset you've built up — custom biomes, Quick Styles for Routes, Regions and Labels, and custom pin icons — plus export and import them so you can share a style kit with another GM, or between your own worlds.
 
+![Style Library](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-library.png)
+
 ## Biome Colours
 
 Click the colour swatch to edit the colour of each biome. Add your own custom biomes using the `+` next to the section header — once created, they behave exactly like the built-in biomes everywhere else in the module (selectable with the Biomes brush, eligible to appear procedurally wherever they fit the climate model, etc).
@@ -11,8 +13,6 @@ Click the colour swatch to edit the colour of each biome. Add your own custom bi
 - Add, edit or delete Quick Styles for Routes, Regions and Labels.
 - Changing an existing Quick Style will change the style of all routes, regions or labels using that style.
 - Deleting a Quick Style will preserve the existing style but they can no longer be changed in bulk.
-
-![Quick Styles](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/quick-styles.png)
 
 ## Infrastructure Pins
 

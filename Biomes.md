@@ -4,6 +4,8 @@
 
 Biomes are generated automatically depending on the latitude, terrain, temperature profile and moisture profile. It also accounts for prevailing wind patterns, tracking geographical orographic lift (rain shadows). Once generated, the biomes can be edited by the user.
 
+![Biomes](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-biomes.png)
+
 ### Climate Settings
 
 - **Global Temperature:** Determine how warm or cold the overall global climate is. Lower the value to create ice worlds and raise it to create desert worlds.

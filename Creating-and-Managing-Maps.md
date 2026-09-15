@@ -2,6 +2,8 @@
 
 ### Generating a New Map
 
+![Creating a New Map](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-create-new-map.png)
+
 1. On the "Create New Map" tool, select your preferred Generation Engine.
 
    > Important: The generation engine is only responsible for creating the initial base terrain. Once the base map is generated, all other tools (terrain brushes, biomes, hydrology, regions, infrastructure, and labels) function identically across all models. The only tool restricted by your choice of engine is the "Generate Regional Map" feature, which is only supported by the Standard and Flat engines.

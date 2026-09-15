@@ -48,6 +48,8 @@ When you click "Confirm", the interface will lock to prevent changes during the 
 
 ## Loading an Existing Map
 
+![Manage Maps](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tools-manage-maps.png)
+
 1. Use the *Manage Maps* tool to see all saved maps (this is the same list of maps found in the compendium).
 2. Click the *Load* button on the map.
 3. Alternatively, if you have an exported JSON file, use the button at the bottom of the sidebar to import it.
