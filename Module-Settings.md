@@ -10,7 +10,7 @@ Use the *3D View* tool to see your 2D cartography in 3D. The biome map is draped
 
 You can load a reference image to act as a guide when creating your map. Please make sure you have permission to use any map used as a reference.
 
-![Reference Images](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tools-reference-image.png)
+![Reference Images](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-reference-image.png)
 
 1. Use the *Reference Image* tool.
 2. Select the file using the file picker.
