@@ -14,8 +14,6 @@
 
 Creating a new map will procedurally generate a terrain, moisture and temperature model for the world, and calculate appropriate biomes. It is recommended that you work through each map tool in turn to edit the map — see **[[Getting Started]]** for a suggested order.
 
-![Map Tools](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/map-tools.png)
-
 ### Choosing a Generation Engine
 
 - **Standard:** Creates endless, classic procedural terrain.
