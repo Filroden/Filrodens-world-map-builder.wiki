@@ -19,6 +19,8 @@
 
 **[[Module Settings]]**
 
+**[[Style Library]]**
+
 **[[Map Management Tools]]**
 
 **[[FAQ]]**

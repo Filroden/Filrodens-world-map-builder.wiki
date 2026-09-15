@@ -40,24 +40,6 @@ You can change some of the map configuration settings.
 - **Altitude Cooling Mod:** Sets an altitude above which glaciers form on mountains.
 - **Freezing Threshold:** Sets the temperature threshold for when rivers and lakes freeze.
 
-### Biome Colours
-
-Click the colour swatch to edit the colour of each biome.
-
-### Route, Region and Label Quick Styles
-
-- Add, edit or delete Quick Styles for Routes, Regions and Labels.
-- Changing an existing Quick Style will change the style of all routes, regions or labels using that style.
-- Deleting a Quick Style will preserve the existing style but they can no longer be changed in bulk.
-
-![Quick Styles](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/quick-styles.png)
-
-### Infrastructure Pins
-
-- Disable built-in icons from appearing in the icon picker. The default icon cannot be disabled (as it is the safe fallback). Disabling an icon does not remove it from any pins already using it.
-- Add new custom icons and edit existing custom icons. New icons must be SVG format and be solid white on a transparent background. A preview of the icon on a black background will be shown so you can check it will show in the UI.
-- Remove custom icons. This will remove the icon from the settings. If the icon is being used on any pins you will see a warning and be asked to confirm you still want to remove it. If you continue, those pins will revert to using the default icon.
-
 ---
 
-See also: **[[Map Making Tools]]** for where these settings are used, and **[[Mass Edit Visual Properties]]** for applying Quick Styles in bulk.
+See also: **[[Style Library]]** for custom biome colours, Quick Styles, and pin icons (including exporting/importing them), and **[[Map Making Tools]]** for where these settings are used.

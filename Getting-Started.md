@@ -1,6 +1,6 @@
 # Getting Started: A Walkthrough
 
-This page walks through a full mapping session from a blank canvas to an exported scene, and explains *why* things go in this order. It doesn't re describe what each control does — for that, see [[Map Canvas]], [[Creating and Managing Maps]], [[Map Making Tools]], [[Module Settings]] and [[Map Management Tools]]. Open this page the first few times you build a map; once the order of operations feels natural, you probably won't need it again.
+This page walks through a full mapping session from a blank canvas to an exported scene, and explains *why* things go in this order. It doesn't re describe what each control does — for that, see [[Map Canvas]], [[Creating and Managing Maps]], [[Map Making Tools]], [[Module Settings]], [[Style Library]] and [[Map Management Tools]]. Open this page the first few times you build a map; once the order of operations feels natural, you probably won't need it again.
 
 ## 1. Decide what you're going for before you generate
 
@@ -57,6 +57,6 @@ Once your **Standard** or **Flat** world map is finished, you can crop any area 
 ## Quick tips
 
 - Keep brush **Detail**/**Roughness** low while experimenting on the Standard engine; turn it up just before your final export (see [[Map Making Tools Terrain|Terrain]]).
-- Set up your Quick Styles (see [[Module Settings]]) before placing lots of routes/regions/labels — it's much faster to assign a style while placing than to batch-fix colours afterwards, though [[Mass Edit Visual Properties]] has you covered if you do need to fix things in bulk.
+- Set up your Quick Styles (see [[Style Library]]) before placing lots of routes/regions/labels — it's much faster to assign a style while placing than to batch-fix colours afterwards, though [[Mass Edit Visual Properties]] has you covered if you do need to fix things in bulk.
 - If a custom river you've drawn carves an unwanted canyon, or a procedural river keeps rerouting itself after a terrain edit, see the [[FAQ]] — both are expected behaviour with a documented workaround.
 - Toggle the reference image off (bottom-right map controls, see [[Map Canvas]]) before an Export to PNG if you forgot the module already excludes it automatically — it's a good habit for checking your visible layers generally.

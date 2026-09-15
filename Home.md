@@ -31,6 +31,7 @@ Looking for how a specific part of the interface works? These pages are organise
 - **[[Creating and Managing Maps]]** — starting a new map, choosing a generation engine, and extracting regional maps from an existing one.
 - **[[Map Making Tools]]** — the editing tools for Terrain, Biomes, Terrain Features, Infrastructure, Regions, Labels and Cartography, each with its own page.
 - **[[Mass Edit Visual Properties]]** — batch-editing the style of multiple features at once.
-- **[[Module Settings]]** — 3D View, reference images, and the map configuration options (hydrology, climate, Quick Styles, custom pin icons).
+- **[[Module Settings]]** — 3D View, reference images, and the map's own hydrology/climate/visual defaults.
+- **[[Style Library]]** — your custom biomes, Quick Styles, and pin icons, plus exporting and importing them to share with other GMs.
 - **[[Map Management Tools]]** — exporting to PNG or a Foundry Scene, saving, and loading existing maps.
 - **[[FAQ]]** — common questions, plus a note on performance at larger map resolutions.

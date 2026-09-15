@@ -14,7 +14,7 @@ The *Labels* tool allows you to edit existing labels and add/delete custom label
 
 4. Custom labels appear in their own group below the automatically generated labels. These work identically to regular labels, except they can also be deleted.
 
-Quick Styles for labels are managed in [[Module Settings]]. Need to restyle several labels at once? See **[[Mass Edit Visual Properties]]**.
+Quick Styles for labels are managed in [[Style Library]]. Need to restyle several labels at once? See **[[Mass Edit Visual Properties]]**.
 
 ---
 

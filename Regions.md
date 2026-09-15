@@ -17,7 +17,7 @@ The *Regions* tool allows you to draw custom polygons to show political, economi
 
 4. Click the canvas to create a node. To close a region, either add a node close to the starting node, click the "Add New Region" button, or exit Edit mode.
 
-Quick Styles for regions are managed in [[Module Settings]]. Need to restyle several regions at once? See **[[Mass Edit Visual Properties]]**.
+Quick Styles for regions are managed in [[Style Library]]. Need to restyle several regions at once? See **[[Mass Edit Visual Properties]]**.
 
 ---
 

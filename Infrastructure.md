@@ -28,12 +28,12 @@ The Edit Infrastructure toolbar offers the following buttons and options:
 The remainder of the toolbar depends on which of the above two options is active:
 
 - **Points of Interest**
-  - **Select Marker Icon:** Select the icon to be used as the marker. The size of the marker can be changed inside "Edit Details" from the sidebar (see above). Custom marker icons can be added in [[Module Settings]].
+  - **Select Marker Icon:** Select the icon to be used as the marker. The size of the marker can be changed inside "Edit Details" from the sidebar (see above). Custom marker icons can be added in [[Style Library]].
   - **Colour** / **Size** Set the colour and size of the icon. The font size of the initial label will be the same as the pin size.
 
 - **Routes**
   - **Snap to Points:** If enabled, route nodes will try to snap to a nearby point of interest.
-  - **Quick Styles:** Apply any of your custom Quick Styles to set the colour, thickness, and line style.
+  - **Quick Styles:** Apply any of your custom Quick Styles (managed in [[Style Library]]) to set the colour, thickness, and line style.
   - **Colour** / **Thickness** / **Style** Each property can be customised. All three can be changed from inside "Edit Details" (see above).
 
 Need to restyle several infrastructure features at once? See **[[Mass Edit Visual Properties]]**.
