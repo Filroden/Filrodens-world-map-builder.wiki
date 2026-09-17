@@ -6,7 +6,7 @@ The Style Library is where you manage every custom preset you've built up — cu
 
 ## Biome Colours
 
-Click the colour swatch to edit the colour of each biome. Add your own custom biomes using the `+` next to the section header — once created, they behave exactly like the built-in biomes everywhere else in the module (selectable with the Biomes brush, eligible to appear procedurally wherever they fit the climate model, etc).
+Click the colour swatch to edit the colour of each biome. Add your own custom biomes using the `+` next to the section header — once created, they behave exactly like the built-in biomes everywhere else in the module (selectable with the Biomes brush, eligible to appear procedurally wherever they have rules assigned (see [[Biomes]]), etc).
 
 ## Route, Region and Label Quick Styles
 
