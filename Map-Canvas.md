@@ -11,8 +11,10 @@ As you move the mouse pointer over the map, a display of the elevation, moisture
 ### Undo / Redo History
 
 - There are undo and redo buttons in the top right corner of the map. These will step back or forward through the global edit history.
+- Each button's tooltip shows how many steps are currently available (e.g. "Undo (4)"), and the button is disabled whenever there's nothing left to undo or redo.
 - Hovering over the undo or redo button will show which area of the map and what type of feature will be changed if you press it.
 - Undo and redo can also be accessed through their standard keyboard shortcuts (for Windows undo is `Ctrl + Z` and redo is `Ctrl + Y` or `Ctrl + Shift + Z`).
+- Undo/redo history only covers edits made in your current session - loading a saved map always starts with a clean history, even if the map itself contains a lot of painted detail.
 
 ### Map Controls
 

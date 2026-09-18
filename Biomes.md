@@ -24,6 +24,7 @@ Use the edit tools to place your own biomes. Brush tools work similarly to brush
 - **Brush Strength:** How quickly the brush is applied.
 - **Brush Feather:** How much the brush is blended with the surrounding terrain. Feathering increases towards the edges of the brush.
 - **Select Biome**: Select which biome type to paint. Any custom biomes you have created in [[Style Library]] will also appear here as selectable brushes.
+- **Erase Biome**: A separate brush icon next to Paint Biome. Switches the brush to clear a hand-painted or Pack Ice biome override back to whatever the terrain would normally calculate there, without needing to repaint over it with another biome.
 
 ## Custom Biome Auto-Generation Rules
 

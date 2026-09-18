@@ -30,6 +30,19 @@ Creating a new map will procedurally generate a terrain, moisture and temperatur
 - **Flat:** Generates a blank canvas just above sea level.
   - When to use: Best when you want to hand-paint the entire world from scratch using the terrain brushes.
 
+### Drawing Guided Land Masses
+
+If you choose the **Guided** engine, you need to draw the shapes the terrain generates inside. This is done from the Scene tool (the same "Create New Map" tool), using the Land Masks section that appears once Guided is selected.
+
+1. Click **Edit Land Mask** to enter edit mode.
+2. Choose which kind of shape you're about to draw:
+   - **Add Land** — the engine generates a landmass inside this shape.
+   - **Remove Land** — cuts a hole out of the guided terrain instead, for inland seas, lakes, or carving a bay or strait out of an Add Land shape you've already drawn.
+3. Click on the canvas to place nodes and build up the polygon. Right-click to finish the shape, or simply click Add Land or Remove Land to switch modes - either one finishes your current shape automatically before starting the next.
+4. Repeat for as many Add and Remove shapes as you need. Overlapping shapes are fine - a Remove shape cuts into whatever Add shapes are underneath it.
+5. Each shape appears in the Land Masks list in the sidebar, where you can zoom to it or delete it individually. Use the delete-all button next to the list heading to clear every shape at once and start over.
+6. Click **Finish Editing** when you're done. The engine regenerates terrain inside your Add shapes with organic, domain-warped coastlines, and treats Remove shapes as ocean or lake.
+
 ### Generating Regional Maps
 
 It is possible to create new, high-resolution maps based on a cropped area of existing maps. All terrain edits and vector features are preserved, and the new maps are nested as children under their parent map in the manager.
