@@ -34,14 +34,17 @@ Creating a new map will procedurally generate a terrain, moisture and temperatur
 
 If you choose the **Guided** engine, you need to draw the shapes the terrain generates inside. This is done from the Scene tool (the same "Create New Map" tool), using the Land Masks section that appears once Guided is selected.
 
-1. Click **Edit Land Mask** to enter edit mode.
-2. Choose which kind of shape you're about to draw:
-   - **Add Land** — the engine generates a landmass inside this shape.
-   - **Remove Land** — cuts a hole out of the guided terrain instead, for inland seas, lakes, or carving a bay or strait out of an Add Land shape you've already drawn.
-3. Click on the canvas to place nodes and build up the polygon. Right-click to finish the shape, or simply click Add Land or Remove Land to switch modes - either one finishes your current shape automatically before starting the next.
-4. Repeat for as many Add and Remove shapes as you need. Overlapping shapes are fine - a Remove shape cuts into whatever Add shapes are underneath it.
-5. Each shape appears in the Land Masks list in the sidebar, where you can zoom to it or delete it individually. Use the **Delete All Land Masks** button below the list to clear every shape at once and start over.
-6. Click **Finish Editing** when you're done. The engine regenerates terrain inside your Add shapes with organic, domain-warped coastlines, and treats Remove shapes as ocean or lake.
+1. Click **Edit Land Mask** to enter edit mode. A toolbar appears above the map.
+2. Choose which kind of shape you're about to draw with the two buttons at the left of the toolbar:
+   - **Draw Land Mask (+)** — the engine generates a landmass inside this shape.
+   - **Draw Ocean Mask (-)** — cuts a hole out of the guided terrain instead, for inland seas, lakes, or carving a bay or strait out of a land shape you've already drawn.
+3. Click on the canvas to place nodes and build up the polygon. Right-click to finish the shape, or simply click the land or ocean button to switch modes - either one finishes your current shape automatically before starting the next. A shape needs at least three nodes: if you stop drawing before then, it is discarded.
+4. Repeat for as many land and ocean shapes as you need. Overlapping shapes are fine - an ocean shape cuts into whatever land shapes are underneath it. You can drag any node to reshape a mask.
+5. Each shape appears in the Land Masks list in the sidebar, with a green line if it is land or a red line if it is ocean. From the list you can zoom to a shape, edit its details, or delete it individually. Use the **Delete All Land Masks** button below the list to clear every shape at once and start over.
+6. To rename a shape, or change it from land to ocean (or the other way round), click its **Edit Details** button in the list, or double-click any of its nodes on the canvas. Give it a name and choose its type in the dialogue that opens.
+7. Click **Finish Editing** when you're done. The engine regenerates terrain inside your land shapes with organic, domain-warped coastlines, and treats ocean shapes as ocean or lake.
+
+Land masks are one of the things the base terrain is built from, so the whole map's terrain is regenerated after each change to one (see the [[FAQ]] for what does and does not regenerate the whole map). On a large map this can take a few seconds. To place or drag several nodes without waiting after each one, click the pause toggle in the toolbar (next to the **Apply Changes** button) to pause automatic terrain generation. Your changes are then collected, and applied when you click **Apply Changes** or turn the toggle back on. Automatic generation is always turned back on when you finish editing or change tool.
 
 ### Generating Regional Maps
 

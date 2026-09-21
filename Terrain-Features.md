@@ -26,12 +26,14 @@ For fault lines:
 
 For both rivers and fault lines:
 
-- **Toggle Live Terrain Generation:** Toggles live terrain generation on or off.
+- **Toggle Live Terrain Generation:** Toggles live terrain generation on or off. While it is on, the terrain is updated about two seconds after your last edit, so a quick run of edits results in a single update. Only the part of the map that changed is recalculated, so most edits are applied in a fraction of a second, even on large maps.
 - **Apply Changes:** When the toggle is off, if any changes are made that could affect the terrain, this button allows them to be manually applied. This helps you create or edit the river or fault lines without constantly generating terrain changes.
+
+Turning live terrain generation off only lasts for the current tool and edit session. It turns itself back on when you change tool or finish editing. Guided mode's land mask toolbar has the same toggle and button (see [[Creating and Managing Maps]]).
 
 > Note: by default, no terrain feature automatically generates a label. If you want to add a label, e.g., to a river or fault line, add a custom label using the [[Labels]] tool.
 
-See the [[FAQ]] for why custom rivers can sometimes carve unexpectedly large canyons, and why procedural rivers can shift path after a terrain edit.
+See the [[FAQ]] for why custom rivers can sometimes carve unexpectedly large canyons, why procedural rivers can shift path after a terrain edit, and which edits are applied quickly and which regenerate the whole map.
 
 ---
 
