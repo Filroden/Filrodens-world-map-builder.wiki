@@ -14,6 +14,7 @@ This tool exports the map directly into a playable Foundry scene. It will create
 - An overlay map tile containing any layers set to "GM" visibility.
 - A journal with a page for every visible feature on the map.
 - Map pins for all visible regions and infrastructure features, linked directly to their journal page.
+- If the map has a grid, a hidden summary of every grid cell's biome, terrain and other properties, written onto the scene for other modules and game systems to read. This has no effect on anything you see or do in Foundry — see **[[Grid Cell Data]]** if you're building a module or system that wants to use it.
 
 **How to export:**
 
