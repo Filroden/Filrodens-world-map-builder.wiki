@@ -24,7 +24,7 @@ The full engine can be computationally heavy, particularly at larger resolutions
 
 Version 3.0.0 made whole-map generation much faster again. The terrain, the climate and the drawing of the map are shared between all of your computer's processor cores, and the calculations themselves are quicker. Maps you have already made still generate exactly as before. For example, loading a 3210 x 2400 map with over 7,000 brush strokes went from about 11 seconds to about 7, and loading a 4000 x 2400 Advanced (Tectonics) v2 map went from about 23 seconds to under 6. How much faster your maps load depends on how many cores your computer has.
 
-The questions below go into more detail on specific performance and behaviour quirks. If you want the full technical story of how the changes in 2.5.0 work, it is written up in the [performance write-up on the repository's Discussions page](https://github.com/Filroden/Filrodens-world-map-builder/discussions/25). The changes in 3.0.0, including the faster generation, have [a write-up of their own](https://github.com/Filroden/Filrodens-world-map-builder/discussions).
+The questions below go into more detail on specific performance and behaviour quirks. If you want the full technical story of how the changes in 2.5.0 work, it is written up in the [performance write-up on the repository's Discussions page](https://github.com/Filroden/Filrodens-world-map-builder/discussions/25). The changes in 3.0.0, including the faster generation, have [a write-up of their own](https://github.com/Filroden/Filrodens-world-map-builder/discussions/28).
 
 ## Why do my maps look different in v2+ compared to in v1?
 
