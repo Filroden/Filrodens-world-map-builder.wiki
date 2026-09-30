@@ -8,10 +8,10 @@ Each tool has its own page linked below, but they share a common editing pattern
 
 Many of the tools below offer an edit mode. This mode has certain common features:
 
-- If you click the "Toggle Edit [Tool]" button in the sidebar a new toolbar will appear above the map containing edit tools.
-- Either click the "Toggle Edit [Tool]" button again to exit edit mode, or switch to a different map tool.
+- If you click the **Toggle Edit [Tool]** button in the sidebar a new toolbar will appear above the map containing edit tools.
+- Either click the **Toggle Edit [Tool]** button again to exit edit mode, or switch to a different map tool.
 
-In edit mode, some layers allow features to be added, moved or removed with mouse actions. **Only the features relating to the specific selected tool can be edited.** Not every action is available for every tool.
+In edit mode, some layers allow features to be added, moved or removed with mouse actions. *Only the features relating to the specific selected tool can be edited.* Not every action is available for every tool.
 
 Interactable features include: infrastructure pins, nodes (custom rivers, tectonic faults, routes and region layers), labels and cartographic decorations.
 

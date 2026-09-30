@@ -60,7 +60,7 @@ In the data, a cell's offset is the object key `"i,j"` (for example, `"3,7"` for
 | `generatedAt` | string | ISO timestamp of when this data was computed — i.e. when the map was last exported to this Scene. |
 | `grid.type` | number | Foundry's own `CONST.GRID_TYPES` value, identical to `scene.grid.type` on this Scene. Use this, not `typeName`, if your code branches on grid shape. |
 | `grid.typeName` | string | The same value as a human-readable label, for convenience: `"SQUARE"`, `"HEXODDR"` or `"HEXODDQ"` (this module only ever generates odd-offset hex grids, never even). |
-| `grid.size` | number | Pixels per cell, matching `scene.grid.size`. |
+| `grid.size` | number | Pixels per cell, matching `scene.grid.size`. Never below 20, the smallest grid Foundry allows. |
 | `bounds` | object | The offset range covered by `cells`, inclusive. Iterate this to walk the whole map without guessing extents. |
 | `cells` | object | See below. Every offset within `bounds` is always present. |
 
@@ -93,9 +93,9 @@ In the data, a cell's offset is the object key `"i,j"` (for example, `"3,7"` for
 | `terrainBand` | string | One of `deepOcean`, `shallowOcean`, `lowland`, `upland`, `highland`, `mountain`. No raw elevation value is exposed — see the band table below. The ocean bands always agree with `biome.id`: a `DEEP_OCEAN`-biome cell is always `deepOcean`, and a `SHALLOW_OCEAN` one always `shallowOcean`. |
 | `moistureBand` | string | One of `dry`, `moderate`, `wet`. No raw moisture value is exposed. |
 | `temperatureBand` | string | One of `frigid`, `cold`, `temperate`, `warm`, `scorching`. No raw temperature value is exposed. |
-| `hasRiver` | boolean | A river segment — procedural or hand-drawn — passes through this cell, or a lake formed by one does. |
+| `hasRiver` | boolean | A river — procedural or hand-drawn — is drawn in this cell, or a lake formed by one lies in it. This follows the river as the map draws it, at its full width, with its meanders and deltas: a wide river counts in every cell it covers. A river is only drawn on land (and across small pools), so where it reaches the sea or a lake the water is what the cell shows, not the river. |
 | `rivers` | array | Every hand-drawn (custom) river whose line passes through this cell, by id and name. A procedural river — one traced automatically from a spring pin — is never named, so it's only ever reflected in `hasRiver` above, never listed here. Empty array if no named river passes through, even when `hasRiver` is `true`. Rivers have no `visibility` of their own — unlike regions, pins and routes, a river is carved into the terrain itself, not a toggleable annotation. |
-| `rivers[].id` / `.name` | string | Stable id and the GM-given name (for example, "The Silverrun") — the same name shown in the Terrain Features tool's river list. |
+| `rivers[].id` / `.name` | string | Stable id and the GM-given name (for example, "The Silverrun") — the same name shown in the **Terrain Features** tool's river list. |
 | `isCoastal` | boolean | This cell borders ocean. |
 | `regions` | array | Every Region drawn with the Regions tool that covers any part of this cell, regardless of visibility (see below). Sorted by `coverage` descending, so `regions[0]` is always the region covering the most of the cell. Empty array if none. A region set to hidden from everyone, or belonging to a region layer set to hidden from everyone, is excluded — consistent with neither ever appearing on the exported Scene either. |
 | `regions[].id` / `.name` | string | Stable id and the GM-given name (for example, "The Whispering Woods"). |
@@ -150,7 +150,7 @@ Once you're building against this, treat it as a small public contract: `schemaV
 
 The macro below is a template, not a finished tool — copy it into your own macro, module or system and adapt it, rather than using it unmodified. It shows the basic pattern any consumer of this data needs: confirm the Scene actually has grid data, resolve a token's position into the same `{i, j}` offset the data is keyed by, then read whatever fields you're interested in.
 
-Paste it into a new Foundry macro of type "Script", open a Scene this module has exported with a grid, select exactly one token, and run it. It reports that token's cell as a formatted table in chat.
+Paste it into a new Foundry macro of type **Script**, open a Scene this module has exported with a grid, select exactly one token, and run it. It reports that token's cell as a formatted table in chat.
 
 ```js
 /**
