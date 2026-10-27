@@ -1,39 +1,120 @@
 # Filroden's World Map Builder
 
-Filroden's World Map Builder is a system-agnostic cartography tool. It generates terrain, moisture and temperatures using a procedural, deterministic model so using the same "seed" will generate the same model. It then calculates appropriate biomes taking into account the latitude and underlying models including wind patterns. You can scale and offset the result to frame a map that is close to your idea so that you can apply the final edits to the world using non-destructive vector brushes, then place terrain features, infrastructure, regions, etc.
+Filroden's World Map Builder is a system-agnostic cartography tool. It runs as a module in Foundry VTT, and in any browser at [fwmb.filroden.com](https://fwmb.filroden.com), with the same tools in both.
 
-Maps are saved in Journals and stored in a Journal Compendium. The procedural plus non-destructive brush approach means the resulting saved journal is very compact in size.
+It builds a world from a seed: the land, its climate, rivers and biomes, and then the people who live on it, with their towns, roads, realms, cultures and history. You can edit all of it by hand, and cut regional maps from the world at finer and finer detail.
 
-![Module Interface](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/interface.png)
+In Foundry, maps are saved as journals in a compendium. On the web, they are saved in your browser, and a map can be exported as a JSON file and imported into either version. Because the terrain is procedural and your edits are kept as a history of strokes, a saved map stays very small.
 
-## Main Features
+<!-- screenshot: home-studio | the whole studio on a finished map with regions, routes, pins and labels, Regions open and a region in the inspector, 1,600px, dark teal -->
 
-- **Advanced Procedural Generation**: The underlying engine calculates authentic topography using layered noise and geological stretch parameters. It dynamically simulates climate by mapping global temperature gradients and tracking geographical orographic lift (rain shadows) to accurately determine Whittaker biomes. Relief shading brings out the shape of hills, valleys and the seabed, and the sea and lakes are drawn as water you can see into, with their own biomes on the bed.
-- **Custom Biome Auto-Generation**: Define your own biomes and give them auto-generation rules - ranges of elevation, moisture and temperature - so they appear automatically wherever the procedural generator produces a matching climate, with the built-in defaults always available as a guaranteed fallback. A hover preview shows exactly where a map is still relying on those defaults, so gaps in your rule coverage are easy to spot.
-- **Four terrain engines**: Choose from Standard, Flat, Advanced (Tectonics) or Guided. Advanced (Tectonics) lets tectonic plates decide where the continents lie, raising mountain ranges, trenches and mid-ocean ridges where they meet or part, while Guided builds the land inside shapes you draw. Both create natural coastlines, continental shelves and deep oceans, and look the same at any map size. Each engine has different strengths (see the wiki).
-- **Dynamic Hydrology Systems**: Rivers are carved procedurally using greedy downhill algorithms, naturally pooling into lakes until they overflow their basins, and freezing intelligently based on altitude and regional climate thresholds. Additional river sources can be placed manually, and procedurally generated sources can be removed.
-- **Non-Destructive Vector Brush Engine**: Edit the terrain (raising, lowering, levelling, smoothing and roughening) or paint custom biomes with a responsive freehand brush tool. Under the hood, edits are saved as a spatial vector history rather than static pixels, preserving your exact strokes for future map scaling and regional zooming.
-- **Tectonic Features**: Draw mountain ranges (in three styles), subduction zones with their trenches and volcanic arcs, rift valleys, and hotspot chains of volcanic islands that age from active volcanoes to eroded islands, atolls and seamounts. Each feature is shaped by the terrain it crosses, so it blends into your map.
-- **Vector Information Layers**: You can add infrastructure (points of interest, routes, etc), regional polygons, labels and cartographic decorations to any map, fine-tuning their placement, size and style.
-- **Easy Regional Map Creation**: Once your master world map is created you can generate regional maps that faithfully match the original but at much higher resolution, with finer detail in the coastlines, terrain and biome borders. Because of procedural generation, this provides almost infinite ability to "zoom in" and create larger and larger scale maps (from World to almost street level). There are limits, so the more you increase map scale, the flatter the map will become.
-- **Export to Scene**: All features (and entire layers) can be set to be visible to players, GMs or no-one. When you export the map to create a new Foundry Scene, it will export the player visible elements to the background image and place a map tile over it containing the GM-only features. A Scene Journal is also created which contains any feature names and descriptions and each feature is linked from the map to the journal using map pins.
-- **Export to PNG**: If you want to save the map for external use, you can also export the current visible features to a PNG file.
-- **Interactive 3D Visualisation**: View your 2D cartography in an interactive 3D web view. The map's biomes, water and rivers are draped over your custom topography, with the sea's surface and dynamic lighting. This feature is purely visual and included for fun. It will not update to any changes made until it is toggled again.
-- **Compendium Integration**: Maps are saved directly to a dedicated compendium. Each save automatically generates a readable journal showing your parameters. The application UI contains map management tools which let you to load, duplicate, rename, or export your worlds as shareable JSON files.
+![The studio on a finished map: Regions open, with the realm Islemark in the inspector.](images/home/home-studio.png)
+
+*The studio on a finished map: Regions open, with the realm Islemark in the inspector.*
+
+## Main features
+
+The map builder makes a world in two parts: the land, worked out from a procedural model of terrain and climate, and the people who live on it, worked out by a generator that reads that land. You can edit both by hand, and both carry on into the regional maps you cut from the world, closer and closer in.
+
+### The land
+
+- **Procedural terrain:** layered noise and geological stretch parameters shape the land from a seed, so the same seed always gives the same world. Relief shading brings out the hills, valleys and seabed, and the sea and lakes are drawn as water you can see into, with their own biomes on the bed.
+- **Four terrain engines:** Standard, Flat, Advanced (tectonics) and Guided. Advanced (tectonics) lets tectonic plates decide where the continents lie, raising mountain ranges, trenches and mid-ocean ridges where they meet or part, while Guided builds the land inside shapes you draw (or random shapes it draws for you). Both give natural coastlines, continental shelves and deep oceans, and look the same at any map size.
+- **Climate and biomes:** temperature follows the latitude and the height of the land, and moisture is carried by the wind, with rain shadows behind the mountains. Together they decide the biomes. Define biomes of your own with rules (ranges of height, moisture and temperature) and they appear wherever the climate matches, with the built-in biomes as a fallback and a preview of where your rules leave gaps.
+- **Rivers and lakes:** rivers run downhill from sources placed by the climate, widening as tributaries join them, meandering across the plains and splitting into deltas at the sea. They pool into lakes until they overflow, and freeze with altitude and climate. Add sources of your own, move or remove the ones placed for you, and draw rivers that run exactly where you want.
+- **Tectonic features:** draw mountain ranges in three styles, subduction zones with their trenches and volcanic arcs, rift valleys, and hotspot chains of volcanic islands that age from active volcanoes to eroded islands, atolls and seamounts. Each is shaped by the terrain it crosses, so it blends into the map.
+- **Non-destructive brushes:** raise, lower, level, slope, smooth and roughen the terrain, or paint biomes, with a freehand brush. Strokes are saved as a history rather than as pixels, so they follow the map when it is rescaled or cut into regional maps, and a saved map stays very small.
+
+### The people
+
+- **A generator for the world's people:** **Generate** reads the land (how many people it can feed, how hard it is to cross, how easy it is to defend) and in one run places capitals, cities, large towns, towns, castles, fortified towns and ports, traces the trade between them as roads, river trade routes and sea lanes, and divides the land into realms, duchies and counties. Everything is named, in 43 name styles.
+- **Cultures:** give the map peoples of its own, each with a habitat, homelands and a language. They spread over the land that suits them, mix where they meet, and name their own places. A culture can arrive, or invade, in a later age.
+- **Ages and history:** a generate run can pass through up to eight ages of different eras and strife, each starting from the one before, and leave ruins, abandoned castles, old roads and former capitals behind. The **History** tool shows the map as it was in each age, what changed between them, and exports any age as an image.
+- **Villages and market towns:** on a regional map, **Fill in** adds the villages and market towns between the places it inherited, joined to the roads by lanes. They share out the people of the world's run, so a fill-in never adds people the world did not have, and each closer regional map can be filled in again, more finely.
+- **Thematic layers:** colour the map by population, the land's capacity, cleared land, danger or culture, and draw the trade along its roads, rivers and sea lanes, to see why the run put things where it did.
+- **Travel times:** the **Travel** tool shows how long journeys take from any place, on foot, by wagon or by fast mount, with boats and ships on the rivers and sea routes, as bands of days across the map and the quickest way to the pointer.
+- **Yours to change:** everything the generator makes is ordinary map content. Anything you edit or lock is kept when you generate again, and the inspector shows each place's population, cultures and history.
+
+### Making the map
+
+- **Regions painted on the map:** paint regions onto the map's cells with a brush, fill and eraser, in layers (a kingdom's duchies inside the kingdom, and their counties inside them) grouped into layer sets. Each region claims the sea along its own coast, and each layer has its own borders, opacity and territorial waters.
+- **Routes that find their way:** a route is a chain of waypoints, and the module finds the way between them over the terrain, so a road winds round the mountains and joins the roads already there, and a sea lane keeps to the water.
+- **Pins, labels and styles:** pins, routes, labels and region fills each have named styles that set the look of everything using them, and **Save as…** makes a style from anything you have tuned. 29 fonts come with the module, and names are placed so they don't cover each other, the pins or the map's border.
+- **Detail level:** a world map can hold thousands of places, so the **Detail** menu shows as much as the map's scale suits, from capitals, cities and realms alone to every village and county, with a symbol size that grows on closer maps.
+- **Regional maps:** cut any part of a map into a new map at a higher resolution, with finer coastlines, terrain and biome borders, and the parent's rivers, features, regions, places and routes carried in. Because the land is procedural, you can keep cutting closer, from a world towards a single valley.
+- **The inspector and mass edit:** choose anything on the map, or its row in a list, and it opens beside the map. Changes apply at once, each is one step of undo, and mass edit changes many pins, routes, labels or regions together.
+- **Cartography:** a scale bar true to the world's scale, a border, the grid, and decorations of your own such as a compass rose.
+
+### Sharing the map
+
+- **Export to a Foundry scene (Foundry module version only):** every object and layer can be shown to everyone, to the GM only or to no one. The players' map becomes the scene's background, a tile over it holds what only the GM sees, and a journal with a page for each named place, route and region (with the generator's figures) is made so you can add your own detail about key locations. Each grid cell's biome, terrain, regions, places and routes are written onto the scene for other modules and game systems to read.
+- **Export to PNG:** export the map as you see it, at a scale chosen so its smallest names can be read.
+- **The 3D view:** see the map draped over its own terrain, with its water, rivers and light.
+
+### In Foundry and on the web
+
+- **One map builder, two homes:** it runs as a module in Foundry VTT, and in any browser at [fwmb.filroden.com](https://fwmb.filroden.com), with the same tools in both. In Foundry, maps are saved as journals in a compendium; on the web, they are saved in your browser, with a backup of every map in one file. A map's JSON file moves it between the two, in either direction.
+- **Made to be read:** four colour themes (light and dark, gold and teal) that meet the WCAG AA contrast levels, supports right-to-left languages, keyboard throughout the studio with a **Help** tool showing every shortcut, the version and links to the wiki.
+
+---
+
+## Example maps
+
+The map the [[tutorial|Tutorial 01 A new world]] builds, P0JBVA, at the end of its tenth page, exported as a PNG at its own size (2,000 × 1,600 pixels):
+
+<!-- screenshot: home-world-map | the tutorial's world map at the end of page 10, exported through Export to PNG at 1× -->
+
+![The tutorial's world map, P0JBVA.](images/home/home-world-map.png)
+
+*The tutorial's world map, P0JBVA.*
+
+Download its map file, [10-finishing-and-sharing.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/10-finishing-and-sharing.json), and import it in **Maps** with **Import JSON**.
+
+A regional map of its Red Hills, cut at four times the detail and filled in with villages and market towns (1,600 × 1,760 pixels):
+
+<!-- screenshot: home-regional-map | the tutorial's regional map of the Red Hills at the end of page 11, exported through Export to PNG at 1× -->
+
+![The tutorial's regional map of the Red Hills.](images/home/home-regional-map.png)
+
+*The tutorial's regional map of the Red Hills.*
+
+Its map file: [11-a-regional-map.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/11-a-regional-map.json).
 
 ---
 
 ## Find your way around this wiki
 
-New to the module? Start with **[[Getting Started]]** — a walkthrough of a full mapping session from a blank canvas to an exported scene, with tips along the way.
+New to the module? The **[[tutorial|Tutorial 01 A new world]]** builds one complete map over twelve pages, using nearly every tool, with a map file at the start of each page so you can join it anywhere. **[[Getting Started]]** is the short version: the order of work for a mapping session, and why, with tips along the way. Used version 3? **[[Where did it go]]** lists where every moved control now lives.
 
-Looking for how a specific part of the interface works? These pages are organised the same way the toolbar is:
+Looking for how a part of the interface works? These pages follow the rail:
 
-- **[[Map Canvas]]** — the main view: panning, zooming, undo/redo, and the map controls.
-- **[[Creating and Managing Maps]]** — starting a new map, choosing a generation engine, and extracting regional maps from an existing one.
-- **[[Map Making Tools]]** — the editing tools for Terrain, Biomes, Terrain Features, Infrastructure, Regions, Labels and Cartography, each with its own page.
-- **[[Mass Edit Visual Properties]]** — batch-editing the style of multiple features at once.
-- **[[Module Settings]]** — 3D View, reference images, and the map's own hydrology/climate/visual defaults.
-- **[[Style Library]]** — your custom biomes, Quick Styles, and pin icons, plus exporting and importing them to share with other GMs.
-- **[[Map Management Tools]]** — exporting to PNG or a Foundry Scene, saving, and loading existing maps.
-- **[[FAQ]]** — common questions, plus a note on performance at larger map resolutions.
+- **[[Map Canvas]]**: the map itself: panning, zooming, the information bar, the hint, undo and redo, and the map controls, including the detail level.
+- **[[Map Making Tools]]**: how the studio works: the rail, the panel, the bar, the inspector, lists and mass edit.
+- **Shape**
+  - **[[New map]]**: starting a map, choosing an engine, a Guided map's land masks, and regional maps.
+  - **[[Terrain]]**: the terrain's generation, shading and water, and the terrain brushes.
+  - **[[Biomes]]**: climate, moisture, biome colours, custom biomes and their rules, and the biome brush.
+  - **[[Rivers and faults]]**: rivers, lakes, custom rivers, tectonic features and hydrology.
+- **Populate**
+  - **[[Generate]]**: populating the map with settlements, routes and realms, through one or more ages, and keeping what you edit.
+  - **[[Cultures]]**: the map's peoples, the land they suit and the names they give.
+  - **[[Regions]]**: layer sets, layers, and painting regions.
+  - **[[Routes and pins]]**: pins, and routes found between waypoints.
+  - **[[Labels]]**: every label on the map, and labels of your own.
+- **Finish**
+  - **[[Cartography]]**: the scale bar, border, grid and decorations.
+  - **[[Export]]**: PNG export and export to a Foundry scene.
+- **Explore**
+  - **[[History]]**: the map as it was in its earlier ages, and what changed between them.
+  - **[[Travel]]**: how long journeys take from a place, on foot, by wagon or by fast mount.
+- **More tools**
+  - **[[Reference image]]**: an image to trace over.
+  - **[[Styles and icons]]**: styles, pin icons, and sharing them with another map.
+  - **[[Maps]]**: saving, loading and sharing maps.
+  - **[[Help]]**: the version, links, shortcuts and acknowledgements.
+  - **[[Module Settings]]**: the Appearance menu, and the module's settings in Foundry.
+- **[[Grid Cell Data]]**: the grid cell summary written onto an exported scene, for module and system developers.
+- **[[FAQ]]**: common questions, and a note on performance at larger map sizes.
+- **Release notes**: every feature, improvement and fix in each major version.
+  - **[[Release notes 4.0.0]]**
+  - **[[Release notes 3.0.0]]**

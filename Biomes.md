@@ -1,62 +1,137 @@
 > Part of [[Map Making Tools]]
 
-# Biomes (Climate)
+# Biomes
 
-Biomes are generated automatically depending on the latitude, terrain, temperature profile and moisture profile. It also accounts for prevailing wind patterns, tracking geographical orographic lift (rain shadows). Once generated, the biomes can be edited by the user.
+**Biomes** is the third tool in the Shape stage. Biomes are worked out automatically from the latitude, terrain, temperature and moisture, taking account of prevailing winds and the rain shadows mountains cast. Use this tool to set the climate and moisture they are worked out from, to change the biomes' colours, to add biomes of your own with rules for where they appear, and to paint biomes by hand.
 
-![Biomes](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tool-biomes.png)
+<!-- screenshot: biomes-panel | Biomes tool with the Climate and Moisture sections open and Edit biomes closed, the bar with Paint chosen, 1,600px, dark teal -->
 
-## Climate Settings
+![Biomes, with the Climate and Moisture sections, and the bar while painting.](images/biomes/biomes-panel.png)
 
-- **Global Temperature:** Determine how warm or cold the overall global climate is. Lower the value to create ice worlds and raise it to create desert worlds.
-- **Season:** Determine the current season. Set a value of 0 for Spring/Autumn, and a value of -1 or 1 for Summer/Winter (by hemisphere).
+*Biomes, with the Climate and Moisture sections, and the bar while painting.*
 
-## Moisture Settings
+## The panel
 
-- **Global Moisture:** Determine how wet or dry the overall climate is.
-- **Scale:** Determine the "size" of the moisture distribution, from large consistent areas to very changeable and detailed variations within small areas.
+### Climate
 
-## Edit Biomes
+The badge says **rebuilds climate and biomes**. While you are painting, this section is paused: it shows "Paused while painting." and its settings are dimmed until you stop.
 
-Use the edit tools to place your own biomes. Brush tools work similarly to brush tools in graphics packages.
+- **Global temperature:** how warm or cold the whole world is. Lower it for ice worlds and raise it for desert worlds.
+- **Season:** the current season. 0 is spring or autumn; -1 and 1 are summer and winter (which is which depends on the hemisphere).
+- **Altitude cooling mod:** sets the altitude above which glaciers form on mountains.
+- **Freezing threshold:** the temperature below which rivers and lakes freeze.
 
-- **Brush Size:** The radius of the brush tool.
-- **Brush Strength:** How quickly the brush is applied.
-- **Brush Feather:** How much the brush is blended with the surrounding terrain. Feathering increases towards the edges of the brush.
-- **Select Biome**: Select which biome type to paint. The list is grouped by placement (see [Biome placement](#biome-placement)), and includes Deep Ocean, Shallow Ocean and Pack Ice as well as any custom biomes you have created in [[Style Library]]. A biome is only painted where its placement allows: an underwater biome only on the seabed, a land biome only on land.
-- **Erase Biome**: A separate brush icon next to **Paint Biome**. Switches the brush to clear a hand-painted or Pack Ice biome override back to whatever the terrain would normally calculate there, without needing to repaint over it with another biome.
+The map's latitudes, which also shape the climate, are set in [[New map]].
 
-## Custom Biome Auto-Generation Rules
+### Moisture
 
-Painting is great for one-off touches, but if you want a custom biome to appear automatically, wherever the map's elevation, moisture and temperature happen to produce the right climate, give it its own auto-generation rules instead. Once a custom biome has rules, it takes part in procedural generation exactly like a built-in biome.
+The badge says **rebuilds climate and biomes**, and the section is paused while you paint, as **Climate** is.
 
-Open the **Biome Rule Editor** from the button in this sidebar (you'll need at least one custom biome created first - see [[Style Library]]). It lists every custom biome you've created, followed by the module's built-in default biomes shown greyed out at the bottom for reference.
+- **Global moisture:** how wet or dry the whole world is.
+- **Scale:** the size of the moisture pattern, from large, even areas to detailed changes within small areas.
 
-![Custom Biomes Rules](https://github.com/Filroden/Filrodens-world-map-builder/blob/main/assets/screenshots/tools-biomes-custom-rules.png)
+### Edit biomes
 
-- **Rows and ranges:** Each biome can have one or more rules, listed top to bottom - the first rule whose elevation, moisture and temperature ranges all match a given point wins. Drag a range's handles to set its bounds; click the small **+** next to a track to add a second, independent range on that one axis, or the small **×** on a range once there's more than one to remove it again.
-- **When to add a range vs. a whole new rule:** If only one axis genuinely needs a second band (say, a biome that suits both very cold and very hot temperatures, but only at high elevation with low moisture either way), add a second range on that axis alone with the **+** next to its track. If more than one axis needs to change together (cold-and-dry in one combination, hot-and-wet in another), use **+ Add independent rule** instead to add a whole new row, so the two combinations can't cross-match each other.
-- **Elevation zone quick-picks:** **Underwater**, **Lowland**, **Upland**, **Highland** and **Mountain** buttons snap a range straight onto that named band, relative to the map's own sea level (shown as a dashed reference line on the elevation track). These are just a shortcut for dragging - the numbers themselves are all that's stored, so the bands are a helpful guide rather than a hard rule.
-- **Priority:** Use the up/down arrows next to a custom biome's name to move its rules earlier or later in the evaluation order relative to your other custom biomes' rules.
-- **Defaults are a guaranteed fallback:** the built-in biomes always stay active underneath your custom rules, so there's no way to leave part of the map without a biome. If none of your rules match a given point, it simply falls back to whichever default biome would normally apply there.
-- **Preview Rule Coverage:** the small eye icon button next to the **Biome Rule Editor** button doesn't open anything - hover over it instead, and every area of the current map currently relying on a default biome (rather than one of your own rules) highlights in magenta. Release to clear the highlight. This is checked against your map's actual generated terrain, so "no highlights" means no gaps on this map with its current settings - reseeding or changing the climate sliders can still expose a gap elsewhere.
-- **Accept or Cancel:** changes only take effect once you click **Accept**, which also updates the map immediately. **Cancel** (or closing the dialogue) discards everything you changed. Rule changes don't use up a step in the map's undo/redo history, the same as any other generation setting - use **Cancel** if you want to back out of an edit in progress.
+The badge says **instant**. The section starts closed. It holds the biomes' colours, your custom biomes and their rules.
+
+**Built-in biome colours.** Every built-in biome is listed with its colour swatch. Click a swatch to choose a new colour. The colours are saved with the map.
+
+**Custom biomes.** Add a biome of your own with **Add custom biome** (the + beside the list's heading); this opens the custom biome dialogue (see [Dialogues](#dialogues)). Once created, a custom biome behaves like a built-in one everywhere in the module: you can paint it with the brush, and it can appear on its own wherever its rules match (see [The biome rule editor](#the-biome-rule-editor)).
+
+The list shows each custom biome with its colour, a rules icon if it has auto-generation rules, and its code if it has one. Click a row to edit the biome in the custom biome dialogue. **Delete custom biome**, on the row, deletes it after asking you to confirm; areas painted with it return to the biomes they would otherwise have.
+
+To share custom biomes with another map, or another GM, use **Styles and icons** (see [[Styles and icons]]).
+
+**Biome rule editor** opens the rule editor (see [The biome rule editor](#the-biome-rule-editor)).
+
+**Preview rule coverage** is the eye button beside it. It doesn't open anything: hold the pointer over it instead, and every area of the map that is relying on a default biome (rather than one of your own rules) is highlighted. Move the pointer away to clear the highlight. This is checked against the map's actual terrain, so no highlight means no gaps on this map with its current settings; a new seed or different climate settings can still expose a gap elsewhere.
+
+<!-- screenshot: biomes-edit-biomes | Biomes tool with the Edit biomes section open: built-in biome colours in two columns, a Custom biomes list with two biomes, the Biome rule editor button, 1,600px, dark teal -->
+
+![Edit biomes: the built-in biomes' colours, and a custom biome.](images/biomes/biomes-edit-biomes.png)
+
+*Edit biomes: the built-in biomes' colours, and a custom biome.*
+
+### Display
+
+The badge says **instant**. The section starts closed.
+
+- **Active biome opacity:** the opacity of the biome layer while Biomes is the active tool.
+- **Inactive biome opacity:** the opacity of the biome layer while another tool is active. Lower it to let the terrain show more clearly through the biome colours.
+
+### Biome legend
+
+The section starts closed. It lists every biome on offer, built-in and custom, with its colour.
+
+## The bar
+
+The **Brush** modes:
+
+- **Paint:** paints the biome chosen under **Select biome** (the tooltip says **Paint biome**).
+- **Erase:** clears a hand-painted biome (or hand-painted pack ice) back to whatever the terrain would normally give there, without having to paint over it with another biome (the tooltip says **Erase biome**).
+
+Choosing either starts painting (the panel's state block then shows **Stop painting**); drag on the map to paint.
+
+Then:
+
+- **Size:** the radius of the brush, in pixels.
+- **Select biome:** the biome to paint. The list is grouped by placement (see [Biome placement](#biome-placement)) and includes **Deep ocean**, **Shallow ocean** and **Pack ice** as well as your custom biomes. A biome is only painted where its placement allows: an underwater biome only on the seabed, a land biome only on land.
+
+The biome brush paints the whole brush circle at once; it has no strength or feather.
+
+> **Note:** the biome brush cannot yet paint underwater or overwater biomes onto lakes, but rules and the default biomes do reach them. A land biome painted over a lake is not shown on it.
 
 ## Biome placement
 
 Every biome has a placement, which decides where on the map it can appear:
 
 - **Land only:** on dry land. Most built-in biomes.
-- **Underwater only:** on the bed of the sea or a lake, seen through the water. Deep Ocean and Shallow Ocean are underwater biomes, placed by the depth of the water unless you paint over them.
-- **Overwater only:** on top of the water, hiding the seabed beneath it. Pack Ice is an overwater biome, and forms wherever the water is cold enough to freeze.
-- **Land and underwater**, or **Land and overwater:** on dry land and on or under the water.
+- **Underwater only:** on the bed of the sea or a lake, seen through the water. **Deep ocean** and **Shallow ocean** are underwater biomes, placed by the depth of the water unless you paint over them.
+- **Overwater only:** on top of the water, hiding the seabed beneath it. **Pack ice** is an overwater biome and forms wherever the water is cold enough to freeze.
+- **Land and underwater**, or **Land and overwater:** on dry land and under or on the water.
 
-Set a custom biome's placement with the **Placement** setting when editing it in [[Style Library]]. Painting and auto-generation rules only place a biome where its placement allows, and it is never shown anywhere else: a rule for an underwater biome is skipped on land, so the next matching rule applies there instead. Custom biomes made before version 3.0.0 are land biomes, or land and overwater biomes if they were set to render solid over water.
+Painting and rules only place a biome where its placement allows, and it is never shown anywhere else: a rule for an underwater biome is skipped on land, so the next matching rule applies there instead. Custom biomes made before version 3.0.0 are land biomes, or land and overwater biomes if they were set to show solid over water.
 
-The **Biome Layers** button in the map controls turns land biomes (including overwater biomes such as Pack Ice) and sea biomes on and off separately (see [[Map Canvas]]).
+The **Biomes** group in the map controls turns **Land** biomes (including overwater biomes such as pack ice) and **Sea** biomes on and off separately (see [[Map Canvas]]).
 
-> The biome brush cannot yet paint underwater or overwater biomes onto lakes, but auto-generation rules and the default biomes do reach them. A land biome painted over a lake is not shown on it.
+## Dialogues
 
----
+### Custom biome
 
-Next: **[[Terrain Features]]** — rivers respond to the terrain and biome moisture, so they're generated after these.
+Opened by **Add custom biome** (titled **Add custom biome**) or by clicking a custom biome's row (titled **Edit details**).
+
+- **Name:** the biome's name.
+- **Code:** optional, for example a game system's terrain code. It is shown on the biome's row and included in the exported grid data (see [[Grid Cell Data]]).
+- **Colour:** the biome's colour.
+- **Placement:** where the biome can appear (see [Biome placement](#biome-placement)).
+- **Behaves like:** how [[Generate]] treats this biome's land: how well it farms, how hard it is to cross and how much cover it gives. **The biome beneath** (the default) treats it as the biome the climate would give there; or choose one of the built-in land biomes, so a haunted wood can count as a forest and a salt flat as a desert. Changing it marks the last run out of date.
+
+A new custom biome has no rules, so it only appears where you paint it until you give it rules in the rule editor.
+
+### The biome rule editor
+
+Painting is good for one-off touches. If you want a custom biome to appear automatically, wherever the map's elevation, moisture and temperature produce the right climate, give it rules. Once a custom biome has rules, it takes part in generation exactly like a built-in biome.
+
+The **Biome rule editor** button opens the dialogue of the same name. It lists your custom biomes under **Custom rules**, followed by the module's **Default biomes**, greyed out and read-only, for reference.
+
+<!-- screenshot: biomes-rule-editor | The Biome rule editor dialogue: one custom biome with two rules, Elevation, Moisture and Temperature tracks, the zone buttons, the greyed default biomes below, 1,600px, dark teal -->
+
+![The Biome rule editor, with Moorland's rule.](images/biomes/biomes-rule-editor.png)
+
+*The Biome rule editor, with Moorland's rule.*
+
+- **Rules and ranges:** each biome can have one or more rules, listed top to bottom. Each rule has an **Elevation**, a **Moisture** and a **Temperature** track; the first rule whose ranges all match a point wins. Drag a range's handles to set its bounds. Click the small + beside a track to add a second, independent range on that axis (its tooltip reads **Add another Elevation range**, and so on), or the small × on a range, once there is more than one, to remove it. Ranges on the same axis may overlap.
+- **A range or a whole new rule:** if only one axis needs a second band (a biome that suits both very cold and very hot temperatures, but only at high elevation with low moisture either way), add a second range on that axis with the + beside its track. If more than one axis must change together (cold and dry in one combination, hot and wet in another), use **+ Add independent rule** to add a whole new row, so the two combinations can't cross-match. A biome with no rules yet has **+ Add rule**, and **Remove this rule** removes one.
+- **Elevation zones:** the **Underwater**, **Lowland**, **Upland**, **Highland** and **Mountain** buttons snap a range onto that band, relative to the map's own sea level (shown as a dashed line on the **Elevation** track). They are only a shortcut for dragging: the numbers are all that is stored, and a range can cross sea level freely, including to define water biomes.
+- **Priority:** the up and down arrows beside a custom biome's name move its rules earlier or later in the order, relative to your other custom biomes' rules.
+- **Defaults are a guaranteed fallback:** the built-in biomes always stay active underneath your rules, so no part of the map is ever left without a biome. Where none of your rules match, the point falls through to whichever default biome would normally apply. Use **Preview rule coverage** in the panel to see where that happens.
+- **Accept** or **Cancel:** changes only take effect when you click **Accept**, which also updates the map at once. **Cancel** (or closing the dialogue) discards everything you changed. Rule changes don't add a step to the map's undo history, the same as any other generation setting, so use **Cancel** to back out of an edit in progress.
+
+## Tips
+
+- Biomes depend on the terrain: settle the sea level and relief in [[Terrain]] first.
+- Custom biomes are saved with the map. To use the same custom biomes on another map, export them from [[Styles and icons]] (the **Custom biomes** category) and import them there.
+
+**Next:** [[Rivers and faults]]
+
+**Related:** [[Terrain]], [[Styles and icons]], [[Map Canvas]], [[Grid Cell Data]]
