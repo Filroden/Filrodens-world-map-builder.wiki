@@ -2,7 +2,7 @@
 
 This page walks through a whole mapping session, from a blank map to an exported one, and explains *why* things go in this order. It doesn't describe every control: for that, see [[Map Making Tools]] (how the studio works) and each tool's own page. Open this page the first few times you build a map; once the order feels natural, you probably won't need it again.
 
-> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page.
+> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page. It is also a [20-minute video](https://www.youtube.com/watch?v=I2tKjgq4slA), a chapter per page.
 
 <!-- screenshot: getting-started-studio | the studio on a new Standard map with New map open, its Next button visible at the panel's foot, 1,600px, dark teal -->
 

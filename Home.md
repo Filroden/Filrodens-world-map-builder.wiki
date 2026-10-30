@@ -84,7 +84,7 @@ Its map file: [11-a-regional-map.json](https://github.com/Filroden/Filrodens-wor
 
 ## Find your way around this wiki
 
-New to the module? The **[[tutorial|Tutorial 01 A new world]]** builds one complete map over twelve pages, using nearly every tool, with a map file at the start of each page so you can join it anywhere. **[[Getting Started]]** is the short version: the order of work for a mapping session, and why, with tips along the way. Used version 3? **[[Where did it go]]** lists where every moved control now lives.
+New to the module? The **[[tutorial|Tutorial 01 A new world]]** builds one complete map over twelve pages, using nearly every tool, with a map file at the start of each page so you can join it anywhere. Prefer to watch? The whole tutorial is also a [20-minute video](https://www.youtube.com/watch?v=I2tKjgq4slA), with a chapter for each page. **[[Getting Started]]** is the short version: the order of work for a mapping session, and why, with tips along the way. Used version 3? **[[Where did it go]]** lists where every moved control now lives.
 
 Looking for how a part of the interface works? These pages follow the rail:
 
