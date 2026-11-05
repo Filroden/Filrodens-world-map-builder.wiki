@@ -17,7 +17,7 @@
 11. [[A regional map|Tutorial 11 A regional map]]
 12. [[Further tips|Tutorial 12 Further tips]]
 
-▶ [The tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA)
+▶ [The tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg)
 
 **[[Map Canvas]]**
 

@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 12 of 12
 >
-> ▶ **Watch this page:** [part 12 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=1027s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 12 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=1019s) (about 2 min), with narration and subtitles.
 
 # Tutorial 12: Further tips
 
@@ -32,11 +32,11 @@ This last page answers the questions asked most often. Its first part carries on
 
 4. Click **Confirm**. The thirteen ruined towns are GM only, in one step of undo.
 
-5. Everything on the map (pins, routes, regions, labels and decorations) is visible to **Everyone**, **GM only**, or **Hidden**. The first three buttons of the map controls, **Player view**, **GM view** and **Hidden**, choose which of them the map shows; at first the first two are on. Zoom in on the west of the Red Hills, where Redwatch stands with two of the ruins, Draxted and Pereter, marked in red.
+5. Everything on the map (pins, routes, regions, labels and decorations) is visible to **Everyone**, **GM only**, or **Hidden**. The first three buttons of the map controls, **Player view**, **GM view** and **Hidden**, choose which of them the map shows; at first the first two are on. Zoom in on the west of the Red Hills, where Redwatch stands with two of the ruins, Winetonton and Wargton, marked in red.
 
-   ![Player view and GM view on: Redwatch, and the ruined towns Draxted and Pereter.](images/tutorial/12-further-tips-gm-view.png)
+   ![Player view and GM view on: Redwatch, and the ruined towns Winetonton and Wargton.](images/tutorial/12-further-tips-gm-view.png)
 
-   Player view and GM view on: Redwatch, and the ruined towns Draxted and Pereter.
+   Player view and GM view on: Redwatch, and the ruined towns Winetonton and Wargton.
 
 6. Click **GM view** in the map controls to turn it off: the ruins vanish, and the map shows what your players will see.
 
@@ -88,7 +88,7 @@ This last page answers the questions asked most often. Its first part carries on
 
 14. Click **Routes and pins** on the rail, choose **Place** on the bar and set **Pin style** to **Town**. Place the sketch's four towns, each beside a river or on the coast near where the sketch has it, naming each in the inspector as you go: **Thornby** in the west, **Ashcombe** in the east, **Wetherhold** in the south and **Gull Rock** on the isle.
 
-    The sketch's river runs straight from the hills to the south coast; the engine's rivers follow the land instead. To have the sketch's river exactly, draw it as a custom river in **Rivers and faults** (page 4), though a river that ignores the lie of the land can look out of place.
+    The sketch's river runs straight from the hills to the south coast; the engine's rivers follow the land instead. To have a river close to the sketch's, draw it as a custom river in **Rivers and faults** (page 4) with a narrow **Corridor width**; it still follows the land within that corridor.
 
 15. On a map this size the Town style's pins and names are small. Make all four larger at once: set the Pins list's **Made by** filter to **Hand-made**, click **Select items for mass edit**, **Select all**, then **Mass edit (4)**. Set **Scale** to `2.2`, and in **Label**, set **Style** to **Place** and **Size** to `2.2`. Click **Confirm**.
 

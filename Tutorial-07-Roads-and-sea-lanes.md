@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 7 of 12
 >
-> ▶ **Watch this page:** [part 7 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=666s) (about 1 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 7 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=660s) (about 1 min), with narration and subtitles.
 
 # Tutorial 7: Roads and sea lanes
 
@@ -20,7 +20,7 @@ The **Routes and pins** tool places the lines and points of the map: **routes** 
 
    Routes and pins, in Route mode.
 
-2. Choose **Draw** on the bar. Leave **Path** at **Follow terrain** and **Transport** at **Road**, and set **Style** to **Trunk road**. Zoom in on the Red Hills, then click three waypoints through them, south to north: the capital **Kansmarda**, the city **Mostadra**, and the city **Stansto**. As you move, the leg the next click adds is previewed. Press Enter (or right-click) to finish the road; it opens in the inspector.
+2. Choose **Draw** on the bar. Leave **Path** at **Follow terrain** and **Transport** at **Road**, and set **Style** to **Trunk road**. Zoom in on the Red Hills, then click three waypoints through them, south to north: the capital **Kansmarda**, the city **Golenduos**, and the city **Thatckerid**. As you move, the leg the next click adds is previewed. Press Enter (or right-click) to finish the road; it opens in the inspector.
 
    ![The new road, found over the terrain between its three waypoints.](images/tutorial/07-roads-and-sea-lanes-road.png)
 
@@ -34,7 +34,7 @@ The **Routes and pins** tool places the lines and points of the map: **routes** 
 
    The King's Road in the route inspector.
 
-4. Choose **Waypoints** on the bar (in **More** on a narrow bar). The road's waypoints show as handles. Drag the middle one, at Mostadra, a little west: its two legs are found again as you move it.
+4. Choose **Waypoints** on the bar (in **More** on a narrow bar). The road's waypoints show as handles. Drag the middle one, at Golenduos, a little west: its two legs are found again as you move it.
 
    ![The road after its middle waypoint was moved west.](images/tutorial/07-roads-and-sea-lanes-waypoint.png)
 
@@ -42,7 +42,7 @@ The **Routes and pins** tool places the lines and points of the map: **routes** 
 
    In Waypoints mode, Shift+Click a route to add a waypoint, Ctrl+Click a waypoint to remove it, and Alt+Click an inner waypoint to split the route in two there.
 
-5. Click **Reset view**, choose **Draw**, set **Transport** to **Sea** and **Style** to **Sea lane**. Click the water off the east coast of the continent, south of the Red Hills, then the water off **Newcested**, Islemark's capital, and press Enter. A sea lane keeps to the water, rounding the coast. In the inspector, change **Name** to `The Islemark Crossing` and press Enter (a new route is called **Route** until you name it).
+5. Click **Reset view**, choose **Draw**, set **Transport** to **Sea** and **Style** to **Sea lane**. Click the water off the east coast of the continent, south of the Red Hills, then the water off **Dudgeton**, Islemark's capital, and press Enter. A sea lane keeps to the water, rounding the coast. In the inspector, change **Name** to `The Islemark Crossing` and press Enter (a new route is called **Route** until you name it).
 
    ![The Islemark Crossing, from the continent to Islemark.](images/tutorial/07-roads-and-sea-lanes-sea-lane.png)
 
@@ -52,7 +52,7 @@ The **Routes and pins** tool places the lines and points of the map: **routes** 
 
 ## What you should see
 
-A trunk road, The King's Road, from Kansmarda north through the Red Hills to Stansto, bending west where you moved its waypoint, and a sea lane, The Islemark Crossing, from the continent's east coast to Newcested on Islemark.
+A trunk road, The King's Road, from Kansmarda north through the Red Hills to Thatckerid, bending west where you moved its waypoint, and a sea lane, The Islemark Crossing, from the continent's east coast to Dudgeton on Islemark.
 
 To compare your map with the tutorial's, or to start the next page from exactly this map, download [07-roads-and-sea-lanes.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/07-roads-and-sea-lanes.json) and import it in **Maps** with **Import JSON**.
 

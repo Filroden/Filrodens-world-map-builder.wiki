@@ -8,9 +8,9 @@ Like [[History]], Travel is for exploring a map, not a step in making it. It sit
 
 <!-- screenshot: travel-overview | Travel tool on a regional map, by fast mount from a town on a main road: the Start, Way of travel, Day bands and Speeds sections, the day bands stretching along the roads, the numbered lines, and the way to the pointer drawn to the next city, 1,600px, dark teal -->
 
-![Travel on the regional map, by fast mount from Mostadra in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.](images/travel/travel-overview.png)
+![Travel on the regional map, by fast mount from Golenduos in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.](images/travel/travel-overview.png)
 
-*Travel on the regional map, by fast mount from Mostadra in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.*
+*Travel on the regional map, by fast mount from Golenduos in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.*
 
 ## Before you start
 

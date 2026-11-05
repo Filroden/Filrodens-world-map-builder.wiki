@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 9 of 12
 >
-> ▶ **Watch this page:** [part 9 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=823s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 9 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=818s) (about 2 min), with narration and subtitles.
 
 # Tutorial 9: Exploring the world
 
@@ -14,11 +14,11 @@ A run of **Generate** works out more than it places on the map: how many people 
 
 ## Steps
 
-1. In the map controls at the foot of the map, open the **Regions** menu and untick **Fills**, so the realms' colours don't tint what comes next. Then open the **Thematic layers** menu and choose **Population**. The land is coloured by how many people live on it, from the empty wilds (palest) to the crowded farmland round the cities (darkest red). Point at the land near Mostadra: the information bar reads the population there, and the legend marks it on its scale.
+1. In the map controls at the foot of the map, open the **Regions** menu and untick **Fills**, so the realms' colours don't tint what comes next. Then open the **Thematic layers** menu and choose **Population**. The land is coloured by how many people live on it, from the empty wilds (palest) to the crowded farmland round the cities (darkest red). Point at the land near Golenduos: the information bar reads the population there, and the legend marks it on its scale.
 
-   ![Population, with the information bar and the legend reading the land near Mostadra.](images/tutorial/09-exploring-the-world-population.png)
+   ![Population, with the information bar and the legend reading the land near Golenduos.](images/tutorial/09-exploring-the-world-population.png)
 
-   Population, with the information bar and the legend reading the land near Mostadra.
+   Population, with the information bar and the legend reading the land near Golenduos.
 
    **Capacity** shows how many people the land could feed, on the same scale, so where Capacity is darker than Population there is room for more. **Cleared land** and **Danger** show the farmland and the toll of raiding and strife. **Opacity**, at the foot of the menu, sets how strongly a layer covers the map.
 
@@ -50,11 +50,11 @@ A run of **Generate** works out more than it places on the map: how many people 
 
    **Export to PNG** at the foot of the panel saves the map of the age shown, named with the age, so a set of images can tell your world's story.
 
-6. Click **Travel** in the **Explore** stage of the rail; the first time, it takes a moment to work out the map's travel network. Choose **By wagon** under **Way of travel**, then click **Kansmarda** on the map to start the journey there. The land is coloured by the days it takes to reach, in bands of ten days, and a numbered line marks the edge of each band. Point at **Newcested** on Islemark: the way there is drawn on the map, by road to the coast and then by ship, and the information bar gives the time: a little over 33 days. A world map is large, and a wagon is slow.
+6. Click **Travel** in the **Explore** stage of the rail; the first time, it takes a moment to work out the map's travel network. Choose **By wagon** under **Way of travel**, then click **Kansmarda** on the map to start the journey there. The land is coloured by the days it takes to reach, in bands of ten days, and a numbered line marks the edge of each band. Point at **Dudgeton** on Islemark: the way there is drawn on the map, by road to the coast and then by ship, and the information bar gives the time: a little over 33 days. A world map is large, and a wagon is slow.
 
-   ![By wagon from Kansmarda: the day bands, and the way to Newcested.](images/tutorial/09-exploring-the-world-journey.png)
+   ![By wagon from Kansmarda: the day bands, and the way to Dudgeton.](images/tutorial/09-exploring-the-world-journey.png)
 
-   By wagon from Kansmarda: the day bands, and the way to Newcested.
+   By wagon from Kansmarda: the day bands, and the way to Dudgeton.
 
    Try **On foot**: a wagon is quick on the roads and slow off them, so its bands stretch along the roads, while a walker's spread more evenly. While Travel is open, its day bands take the colour layer's place, and **Opacity** in the Thematic layers menu sets how strongly they cover the map.
 

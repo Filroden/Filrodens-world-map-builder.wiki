@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 2 of 12
 >
-> ▶ **Watch this page:** [part 2 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=195s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 2 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=202s) (about 2 min), with narration and subtitles.
 
 # Tutorial 2: Shaping the land
 
@@ -86,7 +86,7 @@ Everything on this page is the same in Foundry.
 
 ## On your own map
 
-Try each **Generation** setting on your own map before you sculpt: they apply to the whole map at once, and brush strokes stay where they are when you change them. The brushes on the bar (and in **More**) each have their own job: **Lower** digs, **Smooth** flattens fine detail without moving the coast, **Roughen** adds a natural texture, **Level** flattens to one height, and **Slope up** and **Slope down** build ramps. See [[Terrain]] for every setting and brush. On a **Standard** map you also have **Sea level** and the **Noise window**, to explore the endless terrain for a landmass you like.
+Try each **Generation** setting on your own map before you sculpt: they apply to the whole map at once, and brush strokes stay where they are when you change them. The brushes on the bar (and in **More**) each have their own job: **Lower** digs, **Smooth** flattens fine detail without moving the coast, **Roughen** adds a natural texture, **Level** flattens to one height, and **Slope up** and **Slope down** build ramps. See [[Terrain]] for every setting and brush. These settings shape every coast on the map; on a Guided map, a land mask can also give its own stretch of coast a different **Coastal fracture**, **Coastal plains** or **Continental shelf**, in the mask's inspector in **New map** (see [Coast settings](New-map#coast-settings)). On a **Legacy generation** map you also have **Sea level** and the **Noise window**, to explore the endless terrain for a landmass you like.
 
 **Next:** [[Tutorial 03 Climate and biomes]]
 

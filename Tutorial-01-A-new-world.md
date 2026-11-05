@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 1 of 12
 >
-> ▶ **Watch this page:** [part 1 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=82s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 1 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=90s) (about 2 min), with narration and subtitles.
 
 # Tutorial 1: A new world
 
@@ -32,7 +32,7 @@ The tutorial's map uses the **Guided** engine: you draw where the land goes and 
 
    The Generation section with the tutorial map's seed, size and latitudes.
 
-5. Choose **Guided v2** in **Generation engine**. Choosing an engine creates a new map with it at once, so the studio asks what to do with the map that is open. It has never been saved, so there is nothing to keep.
+5. Choose **Guided v3** in **Generation engine**. Choosing an engine creates a new map with it at once, so the studio asks what to do with the map that is open. It has never been saved, so there is nothing to keep.
 
    ![Choosing an engine asks about the open map's unsaved changes.](images/tutorial/01-new-world-discard.png)
 
@@ -86,7 +86,7 @@ Everything on this page is the same in Foundry, apart from opening the studio (f
 
 ## On your own map
 
-Choose the engine that fits what you have in mind (see [[New map]] for the four engines): **Guided** when you know the shape of your world, **Standard** or **Advanced (tectonics)** to browse random worlds by changing the seed. Set the latitudes before you go further, since they decide the climate. Leave the size modest while you experiment: you can make a larger regional map of any part later (page 11).
+Choose the engine that fits what you have in mind (see [[New map]] for the four engines): **Guided** when you know the shape of your world, **Advanced (tectonics)** (the default) to browse random worlds by changing the seed. Set the latitudes before you go further, since they decide the climate. Leave the size modest while you experiment: you can make a larger regional map of any part later (page 11).
 
 **Next:** [[Tutorial 02 Shaping the land]]
 

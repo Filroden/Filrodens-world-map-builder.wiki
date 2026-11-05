@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 10 of 12
 >
-> ▶ **Watch this page:** [part 10 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=914s) (about 1 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 10 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=908s) (about 1 min), with narration and subtitles.
 
 # Tutorial 10: Finishing and sharing
 
@@ -56,7 +56,7 @@ To compare your map with the tutorial's, or to start the next page from exactly 
 
 ## In Foundry
 
-In Foundry, the Export tool also has **Export to scene**, which makes the map a playable scene. Its dialogue asks for the scene's name, the folder for its images and the scale (with the same recommended one), and whether to make journal pages and a GM overlay. The scene gets the map as its background, the map's grid (sized so Foundry's ruler measures true distances), a hidden tile with the GM-only items, and a journal entry with a page for each named place, route and region, among them Mostadra's description. Exporting again to the same name updates the scene and keeps the walls, lights and tokens you placed. See [[Export]].
+In Foundry, the Export tool also has **Export to scene**, which makes the map a playable scene. Its dialogue asks for the scene's name, the folder for its images and the scale (with the same recommended one), and whether to make journal pages and a GM overlay. The scene gets the map as its background, the map's grid (sized so Foundry's ruler measures true distances), a hidden tile with the GM-only items, and a journal entry with a page for each named place, route and region, among them Golenduos's description. Exporting again to the same name updates the scene and keeps the walls, lights and tokens you placed. See [[Export]].
 
 ## On your own map
 

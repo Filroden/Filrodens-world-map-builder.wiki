@@ -59,7 +59,7 @@ No. This is still being considered. The main issue is that for the module to fai
 Not directly: every map assumes there is water up to its sea level. You can still make the sea look and behave like something else, or have very little sea at all, with the tools that already exist.
 
 - **Cover the water with a custom biome.** In [[Biomes]], open **Edit biomes** and add custom biomes (for example "Mists" or "Lava sea") with the colours you want. Set their **Placement** to **Overwater only** (or to **Land and Overwater** if they should span both), so they sit on top of the water and hide the seabed beneath it, as Pack ice does (see [Biome placement](Biomes#biome-placement)). Then either paint them where you want them with the biome brush, or open the **Biome rule editor** and give them rules whose **Elevation** range is the **Underwater** zone, so they cover the sea and lakes by itself (or use a range of elevations above and below sea level). An **Underwater only** biome works the other way: it lies on the seabed and is seen through the water, which suits something glowing beneath a clear or murky sea.
-- **Have less sea, or none.** How you do this depends on the map's engine (see [[Terrain]]). On a **Standard** or **Flat** map, lower the **Sea level**. On an **Advanced (tectonics) v2** map, lower **Grouping** to leave more land and merge the landmasses together. On a **Guided** map, draw one land mask that covers the whole map (see [[New map]]), and use ocean masks only where you want a sea.
+- **Have less sea, or none.** How you do this depends on the map's engine (see [[Terrain]]). On a **Legacy generation** or **Flat** map, lower the **Sea level**. On an **Advanced (tectonics)** map, lower **Grouping** to leave more land and merge the landmasses together. On a **Guided** map, draw one land mask that covers the whole map (see [[New map]]), and use ocean masks only where you want a sea.
 - **Change how the water looks.** The **Water** section of [[Terrain]] sets the water's **Water tint** (from blue-green through blue to blue-violet), **Water saturation** (turn it down for a grey, colourless sea) and **Water clarity** (turn it down to hide the seabed). These change only how the water is drawn, so they combine with either of the ideas above.
 
 ## Can I build realms above or below the surface, such as sky kingdoms or an underworld?
@@ -94,7 +94,13 @@ After every full render, brush stroke, undo, redo, and climate or features refre
 
 ## Why did my custom river create a massive, unnatural canyon?
 
-Water never flows uphill. A custom river runs along the line you draw, and the ground along it is lowered into a valley so the river always runs downhill from its higher end to its lower end. If your line crosses a high mountain range, the valley has to be cut deep enough through that range for the river to pass, which makes a gorge. To avoid extreme canyons, try to route your rivers through natural valleys, or use the **Lower** or **Level** brushes (on the [[Terrain]] bar) to flatten the path before drawing the river.
+Water never flows uphill. On a version 3 map (every new map, see [Engine versions](New-map#engine-versions)), a custom river follows the land within a corridor around the line you draw, and by default it bends around high ground your line crosses where the corridor allows, and otherwise runs over it. It only cuts a gorge through a ridge or a mountain range when you tick **Cut through high ground** in its inspector (see [[Rivers and faults]]), as a river older than the mountains would. If the gorge is not what you wanted, clear the tick.
+
+On an older map (version 2 or earlier), a custom river runs exactly along the line you draw, and the ground along it is lowered into a valley so the river always runs downhill from its higher end to its lower end. If your line crosses a high mountain range, the valley has to be cut deep enough through that range for the river to pass, which makes a gorge. To avoid extreme canyons, try to route your rivers through natural valleys, or use the **Lower** or **Level** brushes (on the [[Terrain]] bar) to flatten the path before drawing the river. Updating the map to version 3 (see [Updating older maps](New-map#updating-older-maps)) also gives its rivers the corridor.
+
+## Why doesn't my custom river run exactly along my line?
+
+On a version 3 map, a custom river follows the lie of the land within a corridor around your line, so it winds like any other river. To keep it closer to your line, lower its **Corridor width** in the inspector (down to 3 river widths either side); to let it follow the land more freely, raise it (up to 15). See [[Rivers and faults]].
 
 ## Why do my rivers suddenly change their path when I edit the terrain?
 
@@ -104,7 +110,7 @@ From version 3.0.0, the river sources are also placed afresh from the land every
 
 From version 2.5.0, this only happens to rivers whose path or catchment you have actually reshaped. Editing one river, fault or river source pin no longer changes the routes of unrelated rivers elsewhere on the map.
 
-> **Tip:** If you need a river to stay in an exact, permanent location regardless of how you sculpt the nearby terrain, draw it as a custom river instead (**River** on the bar of [[Rivers and faults]]). A custom river always runs along the line you draw and shapes a valley for itself, whereas procedural rivers simply adapt to the landscape as it currently exists. (Beyond the end of your line, a custom river follows the land like any other river until it reaches the sea or another river.)
+> **Tip:** If you need a river to stay in an exact, permanent location regardless of how you sculpt the nearby terrain, draw it as a custom river instead (**River** on the bar of [[Rivers and faults]]). A custom river always keeps to the line you draw (on a version 3 map, within its corridor: set a narrow **Corridor width** to keep it close) and shapes a valley for itself, whereas procedural rivers simply adapt to the landscape as it currently exists. (Beyond the end of your line, a custom river follows the land like any other river until it reaches the sea or another river.)
 
 ## Why does my world map have no villages?
 

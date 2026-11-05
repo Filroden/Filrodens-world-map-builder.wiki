@@ -36,9 +36,9 @@ The badge says **instant**. The section starts closed. It holds the biomes' colo
 
 **Built-in biome colours.** Every built-in biome is listed with its colour swatch. Click a swatch to choose a new colour. The colours are saved with the map.
 
-**Custom biomes.** Add a biome of your own with **Add custom biome** (the + beside the list's heading); this opens the custom biome dialogue (see [Dialogues](#dialogues)). Once created, a custom biome behaves like a built-in one everywhere in the module: you can paint it with the brush, and it can appear on its own wherever its rules match (see [The biome rule editor](#the-biome-rule-editor)).
+**Custom biomes.** Add a biome of your own with **Add custom biome** (the + beside the list's heading); this makes a new biome (named "Custom biome" and a number until you rename it) and opens it in the inspector (see [The inspector](#the-inspector)). Once created, a custom biome behaves like a built-in one everywhere in the module: you can paint it with the brush, and it can appear on its own wherever its rules match (see [The biome rule editor](#the-biome-rule-editor)).
 
-The list shows each custom biome with its colour, a rules icon if it has auto-generation rules, and its code if it has one. Click a row to edit the biome in the custom biome dialogue. **Delete custom biome**, on the row, deletes it after asking you to confirm; areas painted with it return to the biomes they would otherwise have.
+The list shows each custom biome with its colour, a rules icon if it has auto-generation rules, and its code if it has one. Click a row to open the biome in the inspector. **Delete custom biome**, on the row, deletes it after asking you to confirm; areas painted with it return to the biomes they would otherwise have.
 
 To share custom biomes with another map, or another GM, use **Styles and icons** (see [[Styles and icons]]).
 
@@ -94,19 +94,36 @@ Painting and rules only place a biome where its placement allows, and it is neve
 
 The **Biomes** group in the map controls turns **Land** biomes (including overwater biomes such as pack ice) and **Sea** biomes on and off separately (see [[Map Canvas]]).
 
-## Dialogues
+## The inspector
 
 ### Custom biome
 
-Opened by **Add custom biome** (titled **Add custom biome**) or by clicking a custom biome's row (titled **Edit details**).
+<!-- screenshot: biomes-custom-biome | The tutorial's Moorland open in the inspector: name, code, colour, placement, then the Generate group with Behaves like and Own numbers, 1,600px, dark teal -->
+
+![Moorland in the inspector: its name, code, colour and placement, then Behaves like and Own numbers for Generate.](images/biomes/biomes-custom-biome.png)
+
+*Moorland in the inspector: its name, code, colour and placement, then Behaves like and Own numbers for Generate.*
+
+Opened by clicking a custom biome's row in **Edit biomes**, or by adding one with **Add custom biome**. Its header reads "custom biome".
 
 - **Name:** the biome's name.
 - **Code:** optional, for example a game system's terrain code. It is shown on the biome's row and included in the exported grid data (see [[Grid Cell Data]]).
 - **Colour:** the biome's colour.
 - **Placement:** where the biome can appear (see [Biome placement](#biome-placement)).
-- **Behaves like:** how [[Generate]] treats this biome's land: how well it farms, how hard it is to cross and how much cover it gives. **The biome beneath** (the default) treats it as the biome the climate would give there; or choose one of the built-in land biomes, so a haunted wood can count as a forest and a salt flat as a desert. Changing it marks the last run out of date.
+- **Generate:** what [[Generate]] makes of the biome's land.
+  - **Behaves like:** how Generate treats this biome's land: how well it farms, how hard it is to cross and how much cover it gives. **The biome beneath** (the default) treats it as the biome the climate would give there; or choose one of the built-in land biomes, so a haunted wood can count as a forest and a salt flat as a desert.
+  - **Own numbers:** gives the biome its own numbers for Generate, in place of those of the biome it behaves like. Ticked, it shows a slider for each, starting from the value the biome has been using. Clear it to go back to the numbers of the biome it behaves like.
+    - **Farming** (0 to 3): how well the land feeds people from crops and herds, as a share of what the climate allows: 1 as the climate allows, 2 twice as much, 0 nothing at all, so no one lives there, raiders included.
+    - **Open ground** (0.1 to 1): how much of the land can be farmed before anyone clears it: 1 for open land, lower for forest and jungle. Land near towns and roads gains as it is cleared.
+    - **Travel cost** (0.5 to 6): how hard the land is to cross away from roads: 1 for open grassland, 2 for twice as slow (dense forest, desert), 4 for snowfields.
+    - **Raider risk** (0 to 3): how readily the people of land no realm holds turn to raiding: 0 for never, 1 for a normal level of risk, and higher where outlaws thrive. Land that feeds no one supports no raiders, whatever this value is.
 
-A new custom biome has no rules, so it only appears where you paint it until you give it rules in the rule editor.
+  Changing **Behaves like** or the numbers marks the last run out of date.
+- **Delete:** deletes the biome after asking you to confirm; areas painted with it return to the biomes they would otherwise have.
+
+Changes apply at once, and each is one undo step. A new custom biome has no rules, so it only appears where you paint it until you give it rules in the rule editor.
+
+## Dialogues
 
 ### The biome rule editor
 

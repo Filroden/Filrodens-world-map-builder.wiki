@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 4 of 12
 >
-> ▶ **Watch this page:** [part 4 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=396s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 4 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=403s) (about 2 min), with narration and subtitles.
 
 # Tutorial 4: Rivers and faults
 
@@ -34,13 +34,13 @@ Rivers are worked out by themselves: they rise where the land is high and wet en
 
    A removed river source, marked in black.
 
-4. The southern forests have no rivers. Choose **River** on the bar and set **River width** to **Medium**. Then click from the hills in the south of the continent eastwards to the coast, and right-click to finish. A custom river runs exactly along your line, from its higher end to its lower, and the ground is lowered into a gentle valley around it.
+4. The southern forests have no rivers. Choose **River** on the bar and set **River width** to **Medium**. Then click from the hills in the south of the continent eastwards to the coast, and right-click to finish. A custom river follows the land within a corridor around your line, from its higher end to its lower: it starts as a stream and widens to its width along the line, in a broad valley lowered into the land.
 
    ![The custom river across the southern forests.](images/tutorial/04-rivers-and-faults-custom-river.png)
 
    The custom river across the southern forests.
 
-   The new river opens in the inspector as you place its first point; **Reset view** in the map controls shows the whole map beside it. If your line ends on land, the river carries on downhill from its end by itself.
+   The new river opens in the inspector as you place its first point; **Reset view** in the map controls shows the whole map beside it. In the inspector, **Corridor width** sets how far the river may wander from your line, and **Cut through high ground** lets it cut a gorge where your line crosses higher ground. If your line ends on land, the river carries on downhill from its end by itself.
 
 5. Now a tectonic feature. Choose **Fault** on the bar, set **Tectonic fault type** to **Rift**, **Fault line thickness** to `90` and **Fault line strength** to `0.15`, for a shallow rift that floods only in places. Click across the south of the continent from the west coast to the east coast, starting and ending a little out to sea, and right-click to finish. A rift is land being pulled apart: a valley of tilted blocks with raised shoulders, its floor flooding where it drops below sea level. Drawing it on past both coasts lets it open into the sea, since a rift rises back to the ground level at its ends.
 

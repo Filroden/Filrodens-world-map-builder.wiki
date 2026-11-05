@@ -2,13 +2,13 @@
 
 This page walks through a whole mapping session, from a blank map to an exported one, and explains *why* things go in this order. It doesn't describe every control: for that, see [[Map Making Tools]] (how the studio works) and each tool's own page. Open this page the first few times you build a map; once the order feels natural, you probably won't need it again.
 
-> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page. It is also a [20-minute video](https://www.youtube.com/watch?v=I2tKjgq4slA), a chapter per page.
+> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page. It is also a [20-minute video](https://www.youtube.com/watch?v=SEpRTlme3Tg), a chapter per page.
 
 <!-- screenshot: getting-started-studio | the studio on a new Standard map with New map open, its Next button visible at the panel's foot, 1,600px, dark teal -->
 
-![The studio as it opens, on New map with a new Standard map; Next at the panel's foot leads to the next tool.](images/getting-started/getting-started-studio.png)
+![The studio as it opens, on New map with a new Advanced (tectonics) map; Next at the panel's foot leads to the next tool.](images/getting-started/getting-started-studio.png)
 
-*The studio as it opens, on New map with a new Standard map; Next at the panel's foot leads to the next tool.*
+*The studio as it opens, on New map with a new Advanced (tectonics) map; Next at the panel's foot leads to the next tool.*
 
 ## 1. Open the map builder
 
@@ -21,10 +21,10 @@ The tools are on the rail, grouped in stages: **Shape** (New map, Terrain, Biome
 
 Before you create a map in **[[New map]]**, have a rough idea of what you want: a single continent, an archipelago, a coastline you already have in mind, or "I'll know it when I see it". That decision points you at a **Generation engine**:
 
+- Want a realistic world where tectonic plates decide where the continents, mountain ranges and ocean ridges lie? **Advanced (tectonics)**, the engine a new map starts with.
 - Know roughly what shape you want, but happy to let the engine texture it? **Guided**: draw the landmass, and let the engine handle coastlines, hills and mountains.
-- Want to browse random landmasses until one looks right, or plan to make high-resolution regional maps later? **Standard**.
-- Want a realistic world where tectonic plates decide where the continents, mountain ranges and ocean ridges lie? **Advanced (tectonics)**.
 - Want to sculpt everything yourself from a blank start? **Flat**.
+- Want to browse endless random noise terrain with the **Noise window** until a landmass looks right? **Legacy generation**, the original noise engine (called Standard before version 4.1.0), kept for maps made with it and less natural than the others.
 
 See [[New map]] for the full comparison. The engine is the hardest choice to change your mind about later. Every other tool works the same whichever engine you use, so it is the one decision worth pausing on.
 
@@ -91,5 +91,5 @@ Once your world map is finished, you can crop any area of it and generate a matc
 
 - Set up your styles before placing lots of routes, pins, regions and labels (see [[Styles and icons]]). It's much faster to choose a style on the bar as you place things than to fix colours afterwards, though [[Mass edit|Map-Making-Tools#mass-edit]] has you covered if you do need to change things in bulk. **Save as…** in any object's inspector makes a style from a look you like.
 - Press **?** at any time to see every keyboard and mouse shortcut for the tool and mode you are in.
-- If a custom river you've drawn carves an unwanted canyon, or a river keeps changing its path after a terrain edit, see the [[FAQ]]: both are expected, and there is a way round each.
+- If a custom river you've drawn carves an unwanted canyon or wanders from your line, or a river keeps changing its path after a terrain edit, see the [[FAQ]]: each is expected, and there is a way round each.
 - The reference image is never included in an export, so you can leave it on while you work (see [[Reference image]]).

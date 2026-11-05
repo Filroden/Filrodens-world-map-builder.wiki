@@ -5,7 +5,7 @@
 **Rivers and faults** is the last tool in the Shape stage. Rivers and lakes are worked out from the terrain and climate by themselves; use this tool to set where they rise and how they are drawn, to add, move or remove river sources, to draw rivers of your own, and to draw tectonic features (mountain ranges, subduction zones, rifts and hotspot chains) that reshape the terrain around a line.
 
 - **Rivers and lakes:** rivers rise wherever the land is high enough and moist enough, and run downhill to the sea or into another river (see [Rivers and lakes](#rivers-and-lakes)).
-- **Custom rivers:** a river you draw runs exactly along your line, and the ground is shaped into a valley around it (see [Custom rivers](#custom-rivers)).
+- **Custom rivers:** a river you draw follows the land within a corridor around your line, in a valley shaped for it (see [Custom rivers](#custom-rivers)).
 - **Tectonic features:** drawn as lines and laid over your terrain (see [Tectonic features](#tectonic-features)). Maps made before version 3.0.0 of the module use the original fault lines instead (see [Fault lines on older maps](#fault-lines-on-older-maps)).
 
 <!-- screenshot: rivers-and-faults-panel | Rivers and faults tool with the Custom rivers and Tectonic fault lines lists filled, a mountain range and a hotspot chain on the map, the bar in Fault mode, 1,600px, dark teal -->
@@ -48,14 +48,14 @@ Choosing **Source**, **River** or **Fault** starts editing; the panel's state bl
 
 In **River** mode the bar adds:
 
-- **River width:** how wide the river is where it starts: **Small**, **Medium**, **Large** or **Extra large**. It widens further as other rivers join it.
+- **River width:** how wide the river is where it starts: **Small**, **Medium**, **Large** or **Extra large**. On a version 3 map, the river starts as a stream and widens to this width along your line. It widens further as other rivers join it.
 
 In **Fault** mode the bar adds:
 
 - **Tectonic fault type:** **Mountain range**, **Subduction zone**, **Rift** or **Hotspot chain** (on an older map: **Convergent**, **Divergent**, **Slip** or **Hotspot**).
 - **Range style:** shown when **Mountain range** is chosen: **Simple**, **Fold belt** or **Rugged** (see [Mountain range](#mountain-range)).
-- **Fault line thickness:** how far the feature spreads from its line, from 10 to 400 pixels (up to 1,000 in the inspector). For a hotspot chain, this is the width of the band its islands lie in.
-- **Fault line strength:** how pronounced the feature is: the height of a mountain range or of a subduction zone's volcanoes, the depth of a rift, or the height of a hotspot chain's youngest volcanoes.
+- **Fault line thickness:** how far the feature spreads from its line, from 10 pixels up to 15% of the map's width, in steps of 5. A new fault starts at 5% of the map's width (100 pixels on a 2,000 pixel map). For a hotspot chain, this is the width of the band its islands lie in.
+- **Fault line strength:** how pronounced the feature is: the height of a mountain range or of a subduction zone's volcanoes, or the depth of a rift. For a hotspot chain it is how tall its volcanoes stand (see [Hotspot chain](#hotspot-chain)).
 
 Every other setting for a feature is in the inspector. When the river or fault you are drawing is open in the inspector, the bar's settings follow it, so the rest of the line is drawn the same way.
 
@@ -95,6 +95,8 @@ While editing a line:
 
 Fault lines may run a little beyond the edge of the map; rivers may not.
 
+A line is drawn as a smooth curve through its points, and the terrain follows the same curve. On a version 3 map the curve never loops where two points are close together. A click on a line is tested against the curve as it is drawn.
+
 ## The inspector
 
 ### River
@@ -103,6 +105,8 @@ Opened by clicking a river in **Select** mode, clicking its row in **Custom rive
 
 - **Name:** the river's name.
 - **River width:** **Small**, **Medium**, **Large** or **Extra large**. Changing it shapes the river's valley again.
+- **Corridor width:** on a version 3 map only, how far the river may wander from your line, from 3 to 15 river widths either side (10 to start). A wider corridor lets it follow the land more freely; a narrower one keeps it close to your line.
+- **Cut through high ground:** on a version 3 map only. When ticked, where your line crosses higher ground (a ridge or a mountain range), the river cuts a gorge through it, as a river older than the mountains would. When clear (the default), the river bends around high ground where the corridor allows, and otherwise runs over it.
 - **Focus view** and **Delete**.
 
 ### Fault
@@ -112,7 +116,7 @@ Opened in the same ways from a fault. Its header reads "fault" with its type, an
 - **Name** and **Description:** for your own reference; changing them does not change the terrain.
 - **Tectonic fault type:** the feature's type. Giving a feature a new type shows that type's settings at their defaults and drops the settings of the type it was.
 - **Range style:** for a **Mountain range** only.
-- **Fault line thickness:** 10 to 1,000 pixels. For a mountain range, rift or subduction zone this is its width either side of the line; for a hotspot chain it is the width of the band its islands lie in.
+- **Fault line thickness:** from 10 pixels up to 15% of the map's width, as on the bar. A fault that is already thicker keeps its thickness. For a mountain range, rift or subduction zone this is its width either side of the line; for a hotspot chain it is the width of the band its islands lie in.
 - **Fault line strength.**
 - The settings of its type: **Arc distance** and **Trench depth** for a subduction zone; **Floor texture** and **Volcanoes** for a rift; **Spacing**, **Spacing change**, **Scatter**, **Variation**, **Pulses**, **Composite islands** and **Drowned share** for a hotspot chain (see [Tectonic features](#tectonic-features)).
 - **Reversed:** for tectonic features only (see [Which way a line runs](#which-way-a-line-runs)).
@@ -130,21 +134,30 @@ Rivers are worked out from the terrain and climate every time the map is refresh
 - **How rivers look:** a river starts narrow at its source and widens as it flows and as tributaries join it. It narrows where it falls steeply, widens where the land is flat, and meanders across plains. A large river widens at its mouth, and can split into a delta where it reaches the sea across flat land. A river is drawn straight across a small pool on its course, and stops at a larger lake.
 - **Colour:** rivers are drawn as water, in the same tint as the sea and lakes (see the **Water** section of [[Terrain]]), and frozen rivers are drawn as ice (see **Freezing threshold** in [[Biomes]]). They belong to the **Water and rivers** layer, which the **Terrain layers** list in the map controls shows and hides (see [[Map Canvas]]).
 
-> **Note:** a regional map has the same river sources as its parent within its area, and rivers flowing in from outside enter at its edge as wide as they were on the parent. The rivers flowing in are worked out when the regional map is created. If you later change the parent's rivers, create the regional map again to bring them up to date.
+> **Note:** a regional map has the same river sources as its parent within its area, and rivers flowing in from outside enter at its edge as wide as they were on the parent. On a version 3 map, each custom river runs the same way as on the parent, and one that flows in from outside enters with the flow it had there. The rivers flowing in are worked out when the regional map is created. If you later change the parent's rivers, create the regional map again to bring them up to date.
 
 ## Custom rivers
 
-A custom river runs exactly along the line you draw, from its higher end to its lower end. It stops where the line reaches the sea or runs into another river. If your line ends on land, the river carries on downhill from the end of the line until it reaches the sea or another river, as any other river does.
+On a version 3 map (every new map, see [Engine versions](New-map#engine-versions)), a custom river follows the lie of the land within a corridor around the line you draw, so it winds as any other river does while keeping to your line. It starts at the higher end of your line and runs downhill like any other river, but keeps within the corridor. It stops where it reaches the sea or runs into another river. If your line ends on land, the river carries on downhill from the end of the line until it reaches the sea or another river, as any other river does.
 
-A custom river is drawn in the same way as any other river. Rivers that run into it join it, and it widens as they do. It keeps to your line without meandering, and meanders as usual once it carries on beyond the end of your line.
+The ground along your line is lowered into a broad valley, so the river sits below its banks. The valley keeps the texture of the land around it.
 
-The ground along your line is lowered into a gentle valley, so the river sits below its banks. The valley keeps the texture of the land around it and fades out into the untouched land at its edges. Where your line crosses higher ground, the valley is cut deeper, so the river never has to flow uphill (see the [[FAQ]]).
+A custom river is drawn in the same way as any other river. It starts as a stream and widens along your line to its **River width**. Rivers that run into it join it, and it widens as they do.
+
+Two settings in the inspector shape its course (see [River](#river)):
+
+- **Corridor width:** how far it may wander from your line, from 3 to 15 river widths either side (10 to start). A narrow corridor keeps it close to your line; a wide one lets it follow the land more freely.
+- **Cut through high ground:** where your line crosses higher ground, such as a ridge or a mountain range, the river cuts a gorge through it. Left clear, the river bends around the high ground where the corridor allows, and otherwise runs over it.
+
+While you edit, the river's line is drawn as a smooth curve through its points, and the corridor follows that curve. The line shows where you asked the river to run, and the river itself shows where the land took it, so move the points or change the settings until it runs as you want.
 
 ### Rivers on older maps
 
-Maps made before version 3.0.0 of the module keep their original rivers until you update them (see [Updating older maps](New-map#updating-older-maps)). Their river sources were saved as pins when the map was made, so the hydrology settings no longer moved them, and a custom river carved a channel down its line with a river source at its highest point.
+Maps made before version 4.1.0 of the module (terrain version 2 or earlier, see [Engine versions](New-map#engine-versions)) keep their custom rivers as they were until you update them (see [Updating older maps](New-map#updating-older-maps)). On a version 2 map, a custom river runs exactly along the line you drew, from its higher end to its lower end, keeping to it without meandering. The ground along the line is lowered into a gentle valley, cut deeper where the line crosses higher ground, so the river never has to flow uphill (see the [[FAQ]]). It has no **Corridor width** or **Cut through high ground**.
 
-Updating such a map removes the river source pins it saved and places river sources afresh from the land and climate, as on a new map. River sources you added yourself are kept. Custom rivers then run along their lines and are shaped into valleys, as described above. Many rivers take a different course after updating, so check them afterwards.
+Maps made before version 3.0.0 of the module keep their original rivers too. Their river sources were saved as pins when the map was made, so the hydrology settings no longer moved them, and a custom river carved a channel down its line with a river source at its highest point.
+
+Updating such a map removes the river source pins it saved and places river sources afresh from the land and climate, as on a new map. River sources you added yourself are kept. Custom rivers then follow their lines within a corridor and are shaped into valleys, as described above. Many rivers take a different course after updating, so check them afterwards.
 
 ## Tectonic features
 
@@ -198,7 +211,10 @@ Land being pulled apart. The rift is a chain of tilted blocks: along each stretc
 
 A chain of volcanoes left behind as a plate moves over a hotspot, modelled on Hawaii. The youngest volcanoes are tall, active islands with a summit crater. Towards the oldest end they sink, round off and erode into smaller islands, then become atolls at sea level and finally seamounts below it. The hotspot's output rises and falls over time, so busy periods leave clusters of large islands and quiet periods leave long empty stretches.
 
-- **Fault line thickness:** the width of the band the chain's volcanoes lie in. A young island is about a third of it across its radius, so set the thickness to about three times the island size you want.
+On a version 3 map, the islands stay where the chain is drawn but take on the look of the map's own land: a coastal plain, the same fine detail as the land around them, and a coast that wanders with **Coastal fracture** (see [[Terrain]]). The rough texture of lava flows shows along their coasts only. The sea floor around them is smooth, with only narrow shallows, and their summits stay within the heights of the rest of the land. Hotspot chains on older maps keep the look they were made with until you update the map (see [Updating older maps](New-map#updating-older-maps)).
+
+- **Fault line thickness:** the width of the band the chain's volcanoes lie in, which sets how large its islands are. A young island is a little over half as wide as the band, so large islands need a wide band.
+- **Fault line strength:** how tall the volcanoes stand. A low value gives broad, gentle islands on wide underwater slopes, and a high value tall, steep peaks.
 - **Spacing:** the typical distance between volcanoes, in island sizes. Low values merge neighbouring volcanoes into larger islands.
 - **Spacing change:** negative values crowd the volcanoes together towards the young end; positive values spread them out, as if the plate sped up.
 - **Scatter:** how far volcanoes stray either side of the line.
@@ -224,7 +240,7 @@ Tectonic features add to the terrain that is already there rather than replacing
 
 - A subduction zone or hotspot chain drawn through an existing mountain range. The trench cuts a valley through the peaks, and the volcanoes sit on the range instead of rising from it.
 - A subduction zone across the middle of a continent, which carves a long trench through the land with nothing on either side to explain it.
-- A rift across deep ocean, which only digs a ditch in the seabed. On Guided v2 and Advanced (tectonics) v2 maps the engine already builds mid-ocean ridges where the seabed pulls apart.
+- A rift across deep ocean, which only digs a ditch in the seabed. On Guided and Advanced (tectonics) maps of version 2 or later the engine already builds mid-ocean ridges where the seabed pulls apart.
 - Two features laid over each other. Each feature is worked out from the terrain beneath all the fault lines, so where two overlap their effects are added together rather than one building on the other (a hotspot chain across a rift does not fill the rift). Keep overlaps to their edges.
 
 > **Note:** a tectonic feature can raise terrain above 100% elevation or lower it below 0% where the process calls for it, such as a high range or a deep trench.
@@ -251,7 +267,7 @@ Updating an older map to the latest terrain engines (see [Updating older maps](N
 ## Tips
 
 - No river or fault gets a label by itself. To name one on the map, add a label with the [[Labels]] tool.
-- See the [[FAQ]] for why custom rivers can sometimes cut unexpectedly deep valleys, why rivers can change course after a terrain edit, and which edits are applied quickly and which regenerate the whole map.
+- See the [[FAQ]] for why a custom river can cut a deep gorge or wander from its line, why rivers can change course after a terrain edit, and which edits are applied quickly and which regenerate the whole map.
 - Press ? to see every shortcut for river sources and lines.
 
 **Next:** [[Regions]]

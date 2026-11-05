@@ -195,7 +195,7 @@ In Foundry, exporting the map to a scene makes a journal page, with these figure
 - Try a few seeds with the same settings: each gives a different but equally plausible world.
 - To add villages to a region, cut a regional map close in, with **Fill in villages and market towns** ticked, and step the **Detail** menu from Regional to Local to Everything to see them arrive.
 - Lock the realms and cities you like before trying other settings.
-- To make the land behave differently for the generator (a haunted wood that is hard to cross, say), give a custom biome **Behaves like** (see [[Biomes]]).
+- To make the land behave differently for the generator (a haunted wood that is hard to cross, say), give a custom biome **Behaves like**, or numbers of its own for **Farming**, **Open ground**, **Travel cost** and **Raider risk** (see [[Biomes]]).
 
 ---
 

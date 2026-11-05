@@ -19,7 +19,7 @@ An export shows the map as the map controls show it (see [[Map Canvas]]). Before
 - the **Terrain layers** (**Elevation**, **Relief shading**, **Water and rivers**) and **Biomes** (**Land**, **Sea**);
 - **Routes and pins**, **Regions**, **Labels** and **Decorations** (the scale bar, border and decorations from [[Cartography]]);
 - **Contours** and the **Grid**;
-- the **Thematic layers** shown, if any: the colour layer at its opacity and the trade lines (the legends are not drawn into the image; in a Foundry scene the layers are part of the players' map, not the GM overlay).
+- the **Thematic layers** shown, if any: the colour layer at its opacity and the trade lines, with the routes drawn fainter while the trade lines are shown, as on the map (the legends are not drawn into the image; in a Foundry scene the layers are part of the players' map, not the GM overlay).
 
 The map controls' **Detail** menu and its **Regions** and **Labels** menus also apply: an export shows the pins, names and political layers the detail level shows, leaves out the layers and label styles you have unticked, places names as the map does (with **Avoid overlaps**), and draws pins and names at the map's **Symbol size** (see [[Map Canvas]]).
 

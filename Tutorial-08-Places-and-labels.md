@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 8 of 12
 >
-> ▶ **Watch this page:** [part 8 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=727s) (about 2 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 8 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=720s) (about 2 min), with narration and subtitles.
 
 # Tutorial 8: Places and labels
 
@@ -16,11 +16,11 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
 ## Steps
 
-1. Click **Routes and pins** on the rail. **Pin** is chosen at the start of the bar. Type `Mostadra` in the Pins list's search field, click the row that is left, and click its **Focus view** button: the map zooms to the city on the King's Road, and it opens in the inspector. Open the inspector's **Generated** section to read what the run recorded about it: its place in the world, its population, its people and its history.
+1. Click **Routes and pins** on the rail. **Pin** is chosen at the start of the bar. Type `Golenduos` in the Pins list's search field, click the row that is left, and click its **Focus view** button: the map zooms to the city on the King's Road, and it opens in the inspector. Open the inspector's **Generated** section to read what the run recorded about it: its place in the world, its population, its people and its history.
 
-   ![Mostadra in the inspector, with what the run recorded about it.](images/tutorial/08-places-and-labels-generated.png)
+   ![Golenduos in the inspector, with what the run recorded about it.](images/tutorial/08-places-and-labels-generated.png)
 
-   Mostadra in the inspector, with what the run recorded about it.
+   Golenduos in the inspector, with what the run recorded about it.
 
 2. Type a **Description**: `A walled city where the hill roads meet the King's Road.` Then tick **Lock** in the Generated section. Generating again replaces a generated place you have not changed; a place you have changed (as the description does) or locked is kept.
 
@@ -38,7 +38,7 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
    A style changes every pin that follows it, so making every town larger, or every ruin red, is one edit. **Save as…** in a pin's inspector makes a new style from a pin you have tuned.
 
-5. Click **Labels** on the rail. Choose **Place** on the bar and set **Style** to **Water**. Zoom in on the sea east of the continent and click the open water between the continent and the island of Thetfield. The new label opens in the inspector: change **Text** to `The Morning Sea` and press Enter, then set **Rotation** to `-30` degrees so the name runs up the channel.
+5. Click **Labels** on the rail. Choose **Place** on the bar and set **Style** to **Water**. Zoom in on the sea east of the continent and click the open water between the continent and the island of Pilton. The new label opens in the inspector: change **Text** to `The Morning Sea` and press Enter, then set **Rotation** to `-30` degrees so the name runs up the channel.
 
    ![The Morning Sea, in the Water label style.](images/tutorial/08-places-and-labels-sea.png)
 
@@ -46,17 +46,17 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
    While you hold a label in Place mode, scroll to turn it and Shift+Scroll to resize it. To make every sea name look alike, give them all the Water style and change the style.
 
-6. Set the Labels list's **Kind of label** filter to **With no room**: it lists the names the map has no room for, here a few duchies and the names of your two routes (route names are placed last). While you are placing labels, each shows faintly where it would go. Zoom in on the Red Hills: the duchy name **Southamney** lies faintly across the town names east of Mostadra.
+6. Set the Labels list's **Kind of label** filter to **With no room**: it lists the names the map has no room for, here a few duchies and the names of your two routes (route names are placed last). While you are placing labels, each shows faintly where it would go. Zoom in on the Red Hills: the duchy name **Golenduos** lies faintly across the names of the city it is named after and the castle beside it.
 
    ![The names with no room, listed, and shown faintly on the map while you place labels.](images/tutorial/08-places-and-labels-no-room.png)
 
    The names with no room, listed, and shown faintly on the map while you place labels.
 
-7. Drag the faint **Southamney** a little south, below the town names, and let go. A name you have dragged keeps its place, and is always drawn; the smaller names around it make room.
+7. Drag the faint **Golenduos** a little north, above the city's and the castle's names, and let go. A name you have dragged keeps its place, and is always drawn; the smaller names around it make room.
 
-   ![Southamney, dragged into a place of its own.](images/tutorial/08-places-and-labels-placed.png)
+   ![Golenduos, dragged into a place of its own.](images/tutorial/08-places-and-labels-placed.png)
 
-   Southamney, dragged into a place of its own.
+   Golenduos, dragged into a place of its own.
 
 8. Your sea lane's name had no room either. Zoom in on the sea again: **The Islemark Crossing** shows faintly above the middle of its line, near the coast. Drag it out into the open water south of The Morning Sea.
 
@@ -68,13 +68,13 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
 ## What you should see
 
-Mostadra, locked, with its description. A castle of your own, Redwatch, in the Red Hills, its name shown with every castle's. The Morning Sea named in the water east of the continent, and the names of the duchy Southamney and The Islemark Crossing placed by hand.
+Golenduos, locked, with its description. A castle of your own, Redwatch, in the Red Hills, its name shown with every castle's. The Morning Sea named in the water east of the continent, and the names of the duchy Golenduos and The Islemark Crossing placed by hand.
 
 To compare your map with the tutorial's, or to start the next page from exactly this map, download [08-places-and-labels.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/08-places-and-labels.json) and import it in **Maps** with **Import JSON**.
 
 ## In Foundry
 
-Everything on this page is the same in Foundry. When the map is exported to a scene, Mostadra's name and description become a page of the scene's journal; give Redwatch a description and it gets one too.
+Everything on this page is the same in Foundry. When the map is exported to a scene, Golenduos's name and description become a page of the scene's journal; give Redwatch a description and it gets one too.
 
 ## On your own map
 

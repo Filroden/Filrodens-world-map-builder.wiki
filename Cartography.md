@@ -28,7 +28,7 @@ The bar is as long as **Scale interval** times the number of major ticks, and it
 
 The bar's unit is the map's own **Map unit**, set in [[New map]] (km unless you name it something else). The same name is used wherever the module shows a distance.
 
-A map made before the map unit existed takes its unit from the bar's old **Scale units** text, and keeps its own bar with **Match world scale** off. A bar that still said **Miles**, the old default, gets **km** instead, because the module's figures are kilometres; a notice says so when the map opens, and saving the map keeps the change.
+A map made before the map unit existed takes its unit from the bar's old **Scale units** text, whatever it said (**Miles**, the old default, included), and keeps its own bar with **Match world scale** off, so the bar reads as you made it. The module's figures are kilometres shown under the unit's name, so if you want the name to say so, rename the unit in [[New map]] (to km, say).
 
 > **Tip:** with **Match world scale** off, the bar shows whatever scale you give it here, which need not match the distances the module works out. Turn it on to make the bar true to the world.
 

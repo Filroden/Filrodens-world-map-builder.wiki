@@ -2,7 +2,7 @@
 
 > Part of the tutorial: page 3 of 12
 >
-> ▶ **Watch this page:** [part 3 of the tutorial video](https://www.youtube.com/watch?v=I2tKjgq4slA&t=322s) (about 1 min), with narration and subtitles.
+> ▶ **Watch this page:** [part 3 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=325s) (about 1 min), with narration and subtitles.
 
 # Tutorial 3: Climate and biomes
 
@@ -26,17 +26,15 @@ The module works out a biome for every point of the map from four things: its he
 
    The information bar reads the point under the pointer.
 
-3. Open the **Edit biomes** section and click **Add custom biome** (the + beside **Custom biomes**). In the dialogue, name it `Moorland`, set its **Colour** to `#8c7a8a` (a heather mauve) and leave **Placement** at **Land only** and **Behaves like** at **The biome beneath**.
+3. Open the **Edit biomes** section and click **Add custom biome** (the + beside **Custom biomes**). The new biome opens in the inspector on the right: change its **Name** to `Moorland` and press Enter, and set its **Colour** to `#8c7a8a` (a heather mauve). Leave **Placement** at **Land only** and, under **Generate**, **Behaves like** at **The biome beneath**. Moorland is listed under **Custom biomes**; it has no rules yet, so it only appears where you paint it.
 
-   ![The custom biome dialogue for Moorland.](images/tutorial/03-climate-and-biomes-custom-biome.png)
+   ![Moorland in the inspector.](images/tutorial/03-climate-and-biomes-custom-biome.png)
 
-   The custom biome dialogue for Moorland.
+   Moorland in the inspector.
 
-   **Behaves like** tells [[Generate]] how to treat the biome's land, for farming, travel and cover. **The biome beneath** treats moorland as whatever the climate would give there.
+   **Behaves like** tells [[Generate]] how to treat the biome's land, for farming, travel and cover. **The biome beneath** treats moorland as whatever the climate would give there. **Own numbers** gives the biome numbers of its own instead.
 
-4. Click **Confirm**. Moorland is listed under **Custom biomes**. It has no rules yet, so it only appears where you paint it.
-
-5. Click **Biome rule editor**, then **+ Add rule** on Moorland's row. A rule has three tracks, **Elevation**, **Moisture** and **Temperature**, from 0 to 1 (the information bar's 58% is 0.58 here), and the biome appears wherever a point falls inside all three ranges. Click **Upland** under the **Elevation** track, then drag the right-hand handle of **Moisture** to 0.45 and the right-hand handle of **Temperature** to 0.50: moorland grows on cool, fairly dry uplands.
+4. Close the inspector with its **×**. Click **Biome rule editor**, then **+ Add rule** on Moorland's row. A rule has three tracks, **Elevation**, **Moisture** and **Temperature**, from 0 to 1 (the information bar's 58% is 0.58 here), and the biome appears wherever a point falls inside all three ranges. Click **Upland** under the **Elevation** track, then drag the right-hand handle of **Moisture** to 0.45 and the right-hand handle of **Temperature** to 0.50: moorland grows on cool, fairly dry uplands.
 
    ![Moorland's rule: uplands, moisture up to 0.45, temperature up to 0.50.](images/tutorial/03-climate-and-biomes-rule.png)
 
@@ -44,13 +42,13 @@ The module works out a biome for every point of the map from four things: its he
 
    Rules run from the top: the first whose ranges all match a point wins, and the built-in biomes, listed below yours, catch every point no rule matches.
 
-6. Click **Accept**. The biomes are worked out again, and moorland appears on the cool, dry uplands in the north of the continent.
+5. Click **Accept**. The biomes are worked out again, and moorland appears on the cool, dry uplands in the north of the continent.
 
    ![Moorland on the northern uplands.](images/tutorial/03-climate-and-biomes-moorland.png)
 
    Moorland on the northern uplands.
 
-7. Now paint it where the rule does not reach. Click **Start painting**, choose **Moorland** in **Select biome** on the bar, and set **Size** to `10` px. Zoom in on the island to the east and paint a few short strokes along the top of the ridge you raised on page 2.
+6. Now paint it where the rule does not reach. Click **Start painting**, choose **Moorland** in **Select biome** on the bar, and set **Size** to `10` px. Zoom in on the island to the east and paint a few short strokes along the top of the ridge you raised on page 2.
 
    ![Moorland painted on the crest of the island's ridge.](images/tutorial/03-climate-and-biomes-painted.png)
 
@@ -58,7 +56,7 @@ The module works out a biome for every point of the map from four things: its he
 
    The biome brush paints its whole circle at once and only where a biome's placement allows: a land biome only on land. **Erase** on the bar takes a painted biome away again.
 
-8. Click **Stop painting**, then **Save map** on the rail.
+7. Click **Stop painting**, then **Save map** on the rail.
 
 ## What you should see
 

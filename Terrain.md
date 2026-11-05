@@ -20,20 +20,20 @@ The badge says **rebuilds the whole map**: changing any of these settings genera
 
 While you are terraforming, this section is paused: it shows "Paused while terraforming." and its settings are dimmed until you stop. **Shading** and **Water** stay available.
 
-#### Standard
+#### Legacy generation
 
 - **Sea level:** the baseline sea level. The map updates to show the new coastline.
 - **Detail:** how smooth or intricate the rocky detail is. Higher values take longer to generate but give highly detailed textures.
 - **Stretch:** higher values stretch mid elevations while compressing high and low ones, giving larger, flatter plains (valleys flatten into continental shelves and peaks are pushed higher).
-- **Noise window:** a Standard map is a window onto endless procedural terrain, and these buttons move the window.
+- **Noise window:** a Legacy generation map is a window onto endless procedural terrain, and these buttons move the window.
   - **Zoom in** and **Zoom out** change the scale of the terrain: zoom out for larger, sweeping continents. **Reset scale**, between them, returns to the original scale.
   - **Nudge north**, **Nudge west**, **Nudge east** and **Nudge south** move the window to explore neighbouring landmasses. **Reset coordinates**, in the middle, returns to where you started.
 
 <!-- screenshot: terrain-panel-standard | Terrain on a Standard map: the Generation section with Sea level, Detail, Stretch and the Noise window's zoom and nudge buttons -->
 
-![Terrain on a Standard map: Sea level, Detail and Stretch, and the Noise window's buttons to zoom and move over the endless terrain.](images/terrain/terrain-panel-standard.png)
+![Terrain on a Legacy generation map: Sea level, Detail and Stretch, and the Noise window's buttons to zoom and move over the endless terrain.](images/terrain/terrain-panel-standard.png)
 
-*Terrain on a Standard map: Sea level, Detail and Stretch, and the Noise window's buttons to zoom and move over the endless terrain.*
+*Terrain on a Legacy generation map: Sea level, Detail and Stretch, and the Noise window's buttons to zoom and move over the endless terrain.*
 
   Everything placed on the map moves with the terrain (pins, labels, decorations, brush strokes, regions and routes), so it stays over the same ground. A route pushed off the map is cut to what remains. Each press is one step of undo, which brings the terrain back along with everything on it. Ground that a move reveals along an edge of the map is not claimed by any region, except that a region painted up to that edge keeps one row of cells over it, so that moving the region back fills the edge again.
 
@@ -41,15 +41,15 @@ While you are terraforming, this section is paused: it shows "Paused while terra
 
 - **Sea level:** the baseline sea level. A Flat map starts just above it.
 
-#### Advanced (tectonics) v2
+#### Advanced (tectonics)
 
 - **Tectonic plates:** the number of tectonic plates. Each plate is either buoyant continental crust or sinking ocean floor, so the plates decide where the continents lie. Where plates collide they raise mountain ranges on land and trenches at sea; where they pull apart they open rift valleys on land and mid-ocean ridges at sea. Changing the number of plates reshapes the continents, but adding or removing a single plate changes only a small part of the map.
 - **Grouping:** the balance of land and sea. Higher values flood more of the map; lower values leave more land and merge landmasses together.
-- **Coastal fracture**, then the **Land**, **Sea** and **Land & sea** groups, as for Guided v2 below. On a tectonic map, **Mid-ocean ridges** form where plates pull apart under the ocean.
+- **Coastal fracture**, then the **Land**, **Sea** and **Land & sea** groups, as for Guided below. On a tectonic map, **Mid-ocean ridges** form where plates pull apart under the ocean.
 
-#### Guided v2
+#### Guided
 
-- **Coastal fracture:** bends and distorts the edges of the continents. Higher values create undulating bays, inlets, peninsulas and small islands; lower values keep landmasses rounder and smoother. This is the main control over the shape of the coast.
+- **Coastal fracture:** bends and distorts the edges of the continents. Higher values create undulating bays, inlets, peninsulas and small islands; lower values keep landmasses rounder and smoother. This is the main control over the shape of the coast. The coastline changes fastest at low values, so the slider gives them more room: its first half runs from 0 to 0.25, and each step changes the coast by about as much as the last.
 - **Land**
   - **Coastal plains:** the width of a band of low, gently rolling land along the coast before the land starts to rise. Set it to 0 to let the terrain rise straight from the shore.
   - **Continent scale:** how far inland the land takes to reach its full height, beyond the coastal plains. Lower values create steep coastal mountains; higher values create broad, gradual slopes. Islands smaller than this rise over their own size instead, so they still have hills.
@@ -63,6 +63,8 @@ While you are terraforming, this section is paused: it shows "Paused while terra
 
 **Coastal fracture**, **Coastal plains**, **Continental shelf**, **Continent scale** and **Ocean scale** are all measured against a map 1,000 pixels across and scaled to your map's size, so the same values give the same world at any resolution (a larger map simply adds finer detail). For the band widths, each 0.1 is 10 pixels on a 1,000 pixel map. None of these settings except **Coastal fracture** moves the coastline itself: on a Guided map, the coastline is where your land masks put it.
 
+On a Guided map these set the coast for the whole map. A land mask can give its own coast a different **Coastal fracture**, **Coastal plains** or **Continental shelf**, set in the mask's inspector in [[New map]] (see [Coast settings](New-map#coast-settings)).
+
 #### Older maps (Advanced (tectonics) v1 and Guided v1)
 
 Maps made before version 3.0.0 of the module keep the settings they were made with until you update them (see [Updating older maps](New-map#updating-older-maps)).
@@ -72,7 +74,7 @@ Maps made before version 3.0.0 of the module keep the settings they were made wi
 
 On both, **Continental shelf** sets the width of the shallow water before the drop into the deep ocean rather than a band measured in pixels, and the coastline settings are fixed sizes in pixels, so they have less effect the larger the map.
 
-> **Tip on performance:** keep **Detail** at the default (or lower) while you try things out, and raise it to 8 or 10 just before you export the final image. The Advanced (tectonics) and Guided engines take longer to generate than Standard, but the work is shared between your computer's processor cores, so even large maps usually generate in a few seconds.
+> **Tip on performance:** keep **Detail** at the default (or lower) while you try things out, and raise it to 8 or 10 just before you export the final image. The Advanced (tectonics) and Guided engines take longer to generate than Legacy generation, but the work is shared between your computer's processor cores, so even large maps usually generate in a few seconds.
 
 ### Shading
 

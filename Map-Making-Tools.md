@@ -58,7 +58,7 @@ The panel shows the active tool's settings and lists.
 
 ### The header
 
-The header gives the tool's name and its place in the order of work, for example "Shape · 2 of 4 · Standard". Shape and Finish tools are numbered; Populate and Explore tools are not, since you can work them in any order. **New map** and **Terrain** also name the map's engine.
+The header gives the tool's name and its place in the order of work, for example "Shape · 2 of 4 · Guided". Shape and Finish tools are numbered; Populate and Explore tools are not, since you can work them in any order. **New map** and **Terrain** also name the map's engine.
 
 ### Sections
 
@@ -118,7 +118,7 @@ The canvas hint (see [[Map Canvas]]) lists what the pointer and keys do in the m
 
 ## The inspector
 
-The inspector shows the fields of one object: a region, route, pin, label, river, fault, decoration, land mask, layer or layer set, one of your styles, or a culture. Anything made by [[Generate]] also has a **Generated** section with its figures, what generating again will do with it, and **Lock**. It opens in its own column beside the map, so it never covers the map.
+The inspector shows the fields of one object: a region, route, pin, label, river, fault, decoration, land mask, layer or layer set, one of your styles, a culture, or a custom biome. Anything made by [[Generate]] also has a **Generated** section with its figures, what generating again will do with it, and **Lock**. It opens in its own column beside the map, so it never covers the map.
 
 <!-- screenshot: map-making-tools-inspector | a route in the inspector: header with swatch and "route · Road", Path, Line and Label groups, Focus view and Delete, 1,600px, dark teal -->
 
@@ -155,10 +155,11 @@ When the studio is less than 1,400 pixels wide, the inspector is narrower and st
 
 Every list in the panels works the same way: pins, routes, labels, rivers, faults, decorations, land masks, the region lists, custom biomes, styles and custom pin icons.
 
-- **Click a row** to open it: in the inspector, or for a custom biome or custom pin icon, in its dialogue.
+- **Click a row** to open it: in the inspector, or for a custom pin icon, in its dialogue.
 - **The marked row** is the one the inspector shows, so you can see where you are in a long list.
 - **Row actions** are shown at the row's end, for example **Toggle visibility**, **Focus view**, **Delete** or a **More options** menu. Pressing one does not also open the row. In a studio less than 1,400 pixels wide, the rows of pins, routes, regions and labels show their actions only on the row you point at, the row with focus and the chosen row, over the end of its name, so the names keep their room.
 - **An empty list** says how to fill it.
+- **Moving a row:** the Land masks list keeps its own order, which decides which mask lies on top. Drag a row's grab handle up or down the list, or press Up or Down on the handle, to move it (see [[New map]]).
 
 **Long lists:** the Pins, Routes and Labels lists, which can hold thousands of items after a run of [[Generate]], have a search field (**Search by name**), a **Made by** filter (**Any origin**, **Generated** or **Hand-made**) and a filter by kind (pins by their kind of place, routes by their transport, labels by what they belong to, or **With no room**). While a search or filter is on, "12 of 2,784 match" says how many rows it leaves. Generated rows in the Pins, Routes and Regions lists have a lock button, which keeps the item when you generate again.
 
