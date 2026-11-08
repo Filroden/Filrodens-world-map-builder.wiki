@@ -39,16 +39,17 @@ The map builder makes a world in two parts: the land, worked out from a procedur
 
 - **Regions painted on the map:** paint regions onto the map's cells with a brush, fill and eraser, in layers (a kingdom's duchies inside the kingdom, and their counties inside them) grouped into layer sets. Each region claims the sea along its own coast, and each layer has its own borders, opacity and territorial waters.
 - **Routes that find their way:** a route is a chain of waypoints, and the module finds the way between them over the terrain, so a road winds round the mountains and joins the roads already there, and a sea lane keeps to the water.
-- **Pins, labels and styles:** pins, routes, labels and region fills each have named styles that set the look of everything using them, and **Save as…** makes a style from anything you have tuned. 29 fonts come with the module, and names are placed so they don't cover each other, the pins or the map's border.
+- **Pins, labels and styles:** pins, routes, labels and region fills each have named styles that set the look of everything using them, and **Save as…** makes a style from anything you have tuned. 29 fonts come with the module, and names are placed so they don't cover each other, the pins, the decorations or the map's border.
+- **Names for everything:** **Name natural features** finds the map's oceans, seas, bays, lakes, mountains, hills, forests, deserts, plains and largest rivers from its terrain and names them in the language of the people living there, with each river's name following its course. A **Random name** button beside every name, and **Name all** for the whole map, name your own regions, places and routes the same way.
 - **Detail level:** a world map can hold thousands of places, so the **Detail** menu shows as much as the map's scale suits, from capitals, cities and realms alone to every village and county, with a symbol size that grows on closer maps.
 - **Regional maps:** cut any part of a map into a new map at a higher resolution, with finer coastlines, terrain and biome borders, and the parent's rivers, features, regions, places and routes carried in. Because the land is procedural, you can keep cutting closer, from a world towards a single valley.
 - **The inspector and mass edit:** choose anything on the map, or its row in a list, and it opens beside the map. Changes apply at once, each is one step of undo, and mass edit changes many pins, routes, labels or regions together.
-- **Cartography:** a scale bar true to the world's scale, a border, the grid, and decorations of your own such as a compass rose.
+- **Cartography:** a scale bar true to the world's scale, a border, the grid, a compass rose and a cartouche drawn by the module (in three designs each, with colour schemes), and decorations of your own.
 
 ### Sharing the map
 
 - **Export to a Foundry scene (Foundry module version only):** every object and layer can be shown to everyone, to the GM only or to no one. The players' map becomes the scene's background, a tile over it holds what only the GM sees, and a journal with a page for each named place, route and region (with the generator's figures) is made so you can add your own detail about key locations. Each grid cell's biome, terrain, regions, places and routes are written onto the scene for other modules and game systems to read.
-- **Export to PNG:** export the map as you see it, at a scale chosen so its smallest names can be read.
+- **Export image:** export the map as you see it, as a PNG or a much smaller WebP, at a scale chosen so its smallest names can be read.
 - **The 3D view:** see the map draped over its own terrain, with its water, rivers and light.
 
 ### In Foundry and on the web
@@ -62,7 +63,7 @@ The map builder makes a world in two parts: the land, worked out from a procedur
 
 The map the [[tutorial|Tutorial 01 A new world]] builds, P0JBVA, at the end of its tenth page, exported as a PNG at its own size (2,000 × 1,600 pixels):
 
-<!-- screenshot: home-world-map | the tutorial's world map at the end of page 10, exported through Export to PNG at 1× -->
+<!-- screenshot: home-world-map | the tutorial's world map at the end of page 10, exported through Export image at 1× -->
 
 ![The tutorial's world map, P0JBVA.](images/home/home-world-map.png)
 
@@ -72,7 +73,7 @@ Download its map file, [10-finishing-and-sharing.json](https://github.com/Filrod
 
 A regional map of its Red Hills, cut at four times the detail and filled in with villages and market towns (1,600 × 1,760 pixels):
 
-<!-- screenshot: home-regional-map | the tutorial's regional map of the Red Hills at the end of page 11, exported through Export to PNG at 1× -->
+<!-- screenshot: home-regional-map | the tutorial's regional map of the Red Hills at the end of page 11, exported through Export image at 1× -->
 
 ![The tutorial's regional map of the Red Hills.](images/home/home-regional-map.png)
 
@@ -103,7 +104,7 @@ Looking for how a part of the interface works? These pages follow the rail:
   - **[[Labels]]**: every label on the map, and labels of your own.
 - **Finish**
   - **[[Cartography]]**: the scale bar, border, grid and decorations.
-  - **[[Export]]**: PNG export and export to a Foundry scene.
+  - **[[Export]]**: image export and export to a Foundry scene.
 - **Explore**
   - **[[History]]**: the map as it was in its earlier ages, and what changed between them.
   - **[[Travel]]**: how long journeys take from a place, on foot, by wagon or by fast mount.

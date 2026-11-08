@@ -3,6 +3,8 @@
 > Part of the tutorial: page 12 of 12
 >
 > ▶ **Watch this page:** [part 12 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=1019s) (about 2 min), with narration and subtitles.
+>
+> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
 
 # Tutorial 12: Further tips
 
@@ -44,7 +46,7 @@ This last page answers the questions asked most often. Its first part carries on
 
    Player view alone: the ruined towns are left out.
 
-   An export shows the map as these buttons do. With **GM view** off, a PNG is a player's map; with it on, a GM's. In Foundry, **Export to scene** makes both at once: the scene's image holds what is visible to Everyone, and a hidden tile over it, seen only by the GM, holds the GM-only items.
+   An export shows the map as these buttons do. With **GM view** off, an exported image is a player's map; with it on, a GM's. In Foundry, **Export to scene** makes both at once: the scene's image holds what is visible to Everyone, and a hidden tile over it, seen only by the GM, holds the GM-only items.
 
 7. Turn **GM view** back on. Now hide Redwatch, a castle the story hasn't reached yet: type `Redwatch` in the Pins list's search, click its row, and set **Visibility** to **Hidden** in the inspector. It disappears even from the GM's view. Click **Hidden** in the map controls to show hidden items while you work; a hidden item is never exported, whatever these buttons show.
 

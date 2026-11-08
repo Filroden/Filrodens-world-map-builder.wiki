@@ -2,7 +2,7 @@
 
 # Labels
 
-The **Labels** tool gathers every label on the map in one place. Pins, routes and regions each have a label of their own, which follows its owner's name; you can also place **standalone** labels anywhere on the map, for seas, mountain ranges, notes and anything else that has no pin, route or region. Here you place, move, turn and size labels, and change how they look.
+The **Labels** tool gathers every label on the map in one place. Pins, routes and regions each have a label of their own, which follows its owner's name; you can also place **standalone** labels anywhere on the map, for seas, mountain ranges, notes and anything else that has no pin, route or region. **Name natural features** finds the map's seas, mountains, forests, rivers and the like from its terrain and names them for you. Here you place, move, turn and size labels, and change how they look.
 
 <!-- screenshot: labels-overview | Labels tool with the full list showing standalone and owned labels with their owner meta, a standalone label open in the inspector, 1,600px, dark teal -->
 
@@ -12,7 +12,44 @@ The **Labels** tool gathers every label on the map in one place. Pins, routes an
 
 ## The panel
 
-The panel has one section, **Labels**, showing how many labels the list holds. It lists every label on the map by name: the standalone labels and the labels of pins, routes and regions. An owned label shows what it belongs to beside its name (**pin**, **route**, or **region ·** its layer).
+The panel has two sections: **Natural features**, then **Labels**.
+
+### Natural features
+
+<!-- screenshot: labels-natural-features | Labels after Name natural features on the tutorial's world map: the Natural features section with its counts, the list filtered to Of natural features, and the sea east of the continent with the names of its ocean, sea, bays and nearby land, 1,600px, dark teal -->
+
+![The Natural features section after a run, the list showing the names it gave, and some of them on the map east of the continent.](images/labels/labels-natural-features.png)
+
+*The Natural features section after a run, the list showing the names it gave, and some of them on the map east of the continent.*
+
+**Name natural features** finds the map's natural features from its terrain and gives each a standalone label:
+
+- **Water:** oceans, seas, gulfs, bays and lakes.
+- **Relief:** mountain ranges, hills and highlands.
+- **Land:** great forests, jungles, deserts, steppes, tundra (named as barrens) and plains.
+- **Rivers:** the largest rivers by flow, about a dozen on a world map.
+
+Each feature is named in its kind's form ("Grey Sea", "Sea of Morn", "Gulf of Ashby", "Lake Tass", "Brenn Mountains", "Oldwood Forest", "River Wend"), in the language of the people living there, or the map's **Name style** where no one does (see [[Generate]] and [[Cultures]]). No name is one the map's labels already have.
+
+Each label is placed inside its feature, turned to follow it where the feature is long and narrow (a river along a straight stretch of its lower course), in one of six geographic label styles: **Ocean and sea**, **Gulf, bay and lake**, **River**, **Mountains**, **Hills and highlands** and **Forest, desert and plains** (see [Label styles](#label-styles)). The first run on a map adds the styles the map lacks.
+
+Running it again (after a change to the terrain, say) looks for each feature's label from the last run:
+
+- a label you have not changed is placed again on its feature, keeping its name;
+- a label you have moved, turned, resized, renamed or restyled is kept as you left it;
+- a label whose feature is no longer found is kept, so you can delete it if you no longer want it;
+- a feature you have already named yourself, with a label in its group's geographic style inside it, is left alone;
+- a new feature is named.
+
+The run takes a few seconds, is one step of undo, and its counts show below the button until another map opens: **Named**, **Placed again**, **Kept as you edited them**, **Already named by you** and **No longer found**.
+
+A regional map's copies of its parent's feature names are your own labels there: on the regional map, **Name natural features** leaves a feature alone where one of them lies inside it.
+
+> **The Water label style:** the first run on a map made before version 4.2.0 replaces the old **Water** style with the geographic styles. Labels that used Water keep its look, as **Custom**, and the panel says how many there were. A Custom label says nothing about what it names, so on that run the features they name are named as well: delete whichever name you don't want. Give a label of your own one of the geographic styles, and later runs leave its feature alone.
+
+### Labels
+
+The **Labels** section shows how many labels the list holds. It lists every label on the map by name: the standalone labels and the labels of pins, routes and regions. An owned label shows what it belongs to beside its name (**pin**, **route**, or **region ·** its layer).
 
 Above the list, a search field and two filters narrow it: **Search by name**, **Made by** (**Any origin**, **Generated** or **Hand-made**) and **Kind of label**:
 
@@ -21,9 +58,10 @@ Above the list, a search field and two filters narrow it: **Search by name**, **
 - **Of pins**
 - **Of routes**
 - **Of regions**
+- **Of natural features**: the names **Name natural features** made, moved or not (they are standalone labels too).
 - **With no room**: the names that are not drawn because there is no room for them among the others (see [Where names go](#where-names-go)).
 
-While one is on, the list says how many labels match ("12 of 2,784 match"). A name with no room also has a **No room** badge on its row.
+Natural features' names count as **Generated**, since the map made them, so **Hand-made** lists only the labels you placed yourself. While a filter is on, the list says how many labels match ("12 of 2,784 match"). A name with no room also has a **No room** badge on its row.
 
 Click a row to open its label in the inspector. Each row's actions are:
 
@@ -68,7 +106,13 @@ In **Select** mode a click on a label opens it, and nothing moves.
 
 ### Where names go
 
-With **Avoid overlaps** on in the map controls' **Detail** menu (the default), the names of pins, routes and regions are placed so they don't cover each other or the pins. A pin's name starts at the edge of the pin, on its right, and moves round the pin if that place is taken; a region's name finds a place inside its region; a route's name sits at the middle of its line. Capitals and cities are placed first, then realm names (which always show), then the rest. See [Avoid overlaps](Map-Canvas#avoid-overlaps).
+With **Avoid overlaps** on in the map controls' **Detail** menu (the default), names are placed so they don't cover each other, the pins or the decorations. A pin's name starts at the edge of the pin, on its right, and moves round the pin if that place is taken; a region's name finds a place inside its region; a route's name sits above or below its line, half way along if there is room, else nearer one end. Capitals and cities are placed first, then realm names (which always show), then the rest. See [Avoid overlaps](Map-Canvas#avoid-overlaps).
+
+A natural feature's name (see [Natural features](#natural-features)) is placed with the others while you have not changed it: at the place fitted inside its feature or a little beside it, keeping inside the feature where it can. A river's name can sit on any fairly straight stretch of its river, turned to follow that stretch. Once you move or change a feature's name, it stays where you put it.
+
+A named route is placed before places' names, so they go round it: a route of your own with any name but the default "Route", or a generated route once you have renamed, edited or locked it. A generated route that keeps the name it was given, and a route still called "Route", are placed with the other routes, after the places.
+
+Names keep clear of the scale bar and the decorations (see [Names and decorations](Cartography#names-and-decorations)).
 
 Names keep to the map: a region's or route's name is moved just inside the edge, and a pin's name goes to the pin's other side rather than off the map. With a border on (see [[Cartography]]), they keep clear of the border too. A place beyond the map's edge, in the margin the canvas shows round it, keeps its name off the map.
 
@@ -129,7 +173,20 @@ A font is downloaded only when it is used (or shown in the list). Several fonts 
 
 ## Label styles
 
-New maps start with ten label styles: **Realm**, **Duchy**, **County**, **Capital**, **Settlement**, **Place**, **Water**, **Note**, **Road** and **Sea lane**. [[Generate]] uses Realm, Duchy and County for the regions it makes, and Capital and Settlement (through the pin styles) for its places. A label that follows a style changes when the style does. Label styles are added, edited, renamed and deleted in [[Styles and icons]]; a pin style can name the label style its pins' labels start with.
+New maps start with fifteen label styles: **Realm**, **Duchy**, **County**, **Capital**, **Settlement**, **Place**, **Note**, **Road** and **Sea lane**, and the six geographic styles for natural features:
+
+| Style | Look | Names |
+| --- | --- | --- |
+| **Ocean and sea** | Cormorant Garamond italic, large, pale blue | Oceans and seas |
+| **Gulf, bay and lake** | Cormorant Garamond italic, pale blue | Gulfs, bays and lakes |
+| **River** | Cormorant Garamond bold italic, small, light blue | Rivers |
+| **Mountains** | Alegreya Sans SC bold, grass green | Mountain ranges |
+| **Hills and highlands** | Alegreya Sans SC, smaller, grass green | Hills and highlands |
+| **Forest, desert and plains** | Alegreya SC italic, pale yellow-green | Forests, jungles, deserts, steppes, tundra and plains |
+
+The greens set the land's natural features apart from the creams and golds of places and realms; both are among the colour picker's preset colours.
+
+[[Generate]] uses Realm, Duchy and County for the regions it makes, and Capital and Settlement (through the pin styles) for its places. **Name natural features** uses the geographic styles. A label that follows a style changes when the style does. Label styles are added, edited, renamed and deleted in [[Styles and icons]]; a pin style can name the label style its pins' labels start with.
 
 ## Mass edit
 
@@ -140,7 +197,9 @@ The label style, font, Bold, Italic, visibility, size, colour, justification and
 ## Tips
 
 - Hide a label you don't want players to see with its eye, or set it to GM only, to make a player map and a GM map from the same map.
-- To make every sea name look alike, give them a label style and change the style, rather than each label.
+- To make every sea name look alike, give them a label style and change the style, rather than each label. The geographic styles do this for the names **Name natural features** gives.
+- To rename a natural feature, type its new name in the label's **Text**: the label is then kept as you left it whenever the action runs again.
+- At world scale many feature names have no room; the **With no room** filter finds them, and a closer **Detail** level or a regional map shows more.
 - An owned label's text is its owner's name: rename the pin, route or region to change it (**Go to** takes you there).
 - If names are hard to read on a regional map, try a larger **Symbol size** in the map controls' **Detail** menu (see [[Map Canvas]]).
 

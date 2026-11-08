@@ -42,7 +42,7 @@ For an earlier age, what changed **by** the age after it; for the present, **sin
 
 ### Export this age
 
-**Export to PNG** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the age ("Westmarch, age 2"), so a set of images can tell your world's story. The present can be exported here too.
+**Export image** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the age ("Westmarch, age 2"), so a set of images can tell your world's story. The present can be exported here too.
 
 ## The map of an age
 

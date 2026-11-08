@@ -3,6 +3,8 @@
 > Part of the tutorial: page 9 of 12
 >
 > ▶ **Watch this page:** [part 9 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=818s) (about 2 min), with narration and subtitles.
+>
+> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
 
 # Tutorial 9: Exploring the world
 
@@ -48,7 +50,7 @@ A run of **Generate** works out more than it places on the map: how many people 
 
    The present, with what changed since Age 1.
 
-   **Export to PNG** at the foot of the panel saves the map of the age shown, named with the age, so a set of images can tell your world's story.
+   **Export image** (**Export to PNG** before version 4.2.0) at the foot of the panel saves the map of the age shown, named with the age, so a set of images can tell your world's story.
 
 6. Click **Travel** in the **Explore** stage of the rail; the first time, it takes a moment to work out the map's travel network. Choose **By wagon** under **Way of travel**, then click **Kansmarda** on the map to start the journey there. The land is coloured by the days it takes to reach, in bands of ten days, and a numbered line marks the edge of each band. Point at **Dudgeton** on Islemark: the way there is drawn on the map, by road to the coast and then by ship, and the information bar gives the time: a little over 33 days. A world map is large, and a wagon is slow.
 

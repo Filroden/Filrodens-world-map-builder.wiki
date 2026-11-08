@@ -168,7 +168,7 @@ Choosing a set, a layer or a region opens it in the inspector beside the map. Ea
 
 The header shows the region's name, its swatch and **region ·** its layer. Opening a region makes it the region being painted, so you can keep painting with its details showing.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a region's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]).
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a region's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the region a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Hills, Coast or Forest (or, in a top layer, a realm's form of the name, such as Ashfordia). Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated region (see [[Generate]]).
 - **Fill**:
   - **Style**: the region fill the region follows, or **Custom**. **Save as…** makes a region fill from the region's colour and pattern and gives the region that style. Changing the colour or pattern by hand sets the style back to Custom.
   - **Colour**, with **No fill** to leave the region unfilled (its borders still show).
@@ -224,6 +224,7 @@ A region's fill (its region fill, colour and pattern), its visibility and its la
 ## Tips
 
 - Lay out a set's layers before painting: **+ Layer below** works whether or not any region exists yet.
+- To name every region at once, use **Name all** in [[Generate]]'s **Names** section. It never replaces a name you typed.
 - Paint a region's outline with **Paint** and then click inside it with **Fill** to fill the rest.
 - For a layer that should own land only (climate bands, say), set **Territorial waters** to 0.
 - If a lower layer's heading shows a warning count, **Fix nesting** in its menu repairs it; if its regions have gaps after the layer above was repainted, use **Auto-assign cells**.

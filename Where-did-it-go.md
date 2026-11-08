@@ -14,7 +14,7 @@ Two general changes cover many of the rows below:
 | **Create New Map** tool | [[New map]] (first tool of **Shape**) |
 | **Terrain Features** tool | [[Rivers and faults]] |
 | **Infrastructure** tool | [[Routes and pins]] |
-| **Export to PNG** and **Export to Scene** buttons on the rail | [[Export]] tool (last tool of **Finish**): **Export to PNG**, and in Foundry **Export to scene** |
+| **Export to PNG** and **Export to Scene** buttons on the rail | [[Export]] tool (last tool of **Finish**): **Export image**, and in Foundry **Export to scene** |
 | **Manage Maps** | **Maps**, at the rail's foot after **Save map** and **Save map as…** (see [[Maps]]) |
 | **Save Map** and **Save Map As...** | **Save map** and **Save map as…**, at the rail's foot |
 | **Reference Image** tool | **Reference image**, in the rail's occasional group (see [[Reference image]]) |
@@ -83,7 +83,7 @@ Two general changes cover many of the rows below:
 
 | In v3 | In v4.0.0 |
 | --- | --- |
-| Adding a decoration | **Add decoration** on the Cartography bar |
+| Adding a decoration | **Add decoration** on the Cartography bar (then **Image**) |
 | Moving a decoration in edit mode | **Move** on the Cartography bar (**Select** only picks it) |
 | A decoration's edit dialogue | The inspector |
 | Quick Styles | **Styles**: the **Style** picker in an object's inspector, with **Save as…**; listed and managed in [[Styles and icons]] |

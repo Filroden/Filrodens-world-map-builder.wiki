@@ -60,7 +60,7 @@ Start with **[[Generate]]** if you want the map's people worked out for you, or 
 
 ## 6. Finish
 
-- **[[Cartography]]**: add the scale bar, border and grid, and decorations such as a compass rose. They go on last, since they sit on top of everything and aren't affected by anything underneath.
+- **[[Cartography]]**: add the scale bar, border and grid, and decorations such as a compass rose or a cartouche with the map's name. They go on last, since they sit on top of everything and aren't affected by anything underneath.
 - **[[Export]]**: export the map (see step 9).
 
 ## 7. Save early, save often
@@ -78,7 +78,7 @@ Every region, route, pin, label and decoration (and every layer and layer set) c
 
 ## 9. Export when ready
 
-- Want a flat image to put into a scene by hand, print, or share outside Foundry? **Export to PNG**. It recommends a scale at which the smallest names shown can be read.
+- Want a flat image to put into a scene by hand, print, or share outside Foundry? **Export image**, as a PNG or a smaller WebP. It recommends a scale at which the smallest names shown can be read.
 - Want a ready-to-play Foundry scene with its journal already written? **Export to scene** (Foundry only).
 
 Both are in [[Export]]. Exporting to a scene again later (after further edits) leaves alone anything you've already placed on that scene in Foundry: walls, lighting and tokens are untouched.

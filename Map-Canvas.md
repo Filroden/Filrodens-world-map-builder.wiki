@@ -123,8 +123,10 @@ With **Avoid overlaps** on (the default), names are placed so they don't cover e
 
 - a place's name tries eight positions round its pin, starting on its right;
 - a region's name tries several places inside its region, deepest first;
-- a route's name sits at the middle of its line;
-- the most important names go first: capitals and cities, then realm names (which always show, and push a place's name aside if they must), then duchies, counties, the other places and the routes.
+- a route's name sits above or below its line, half way along first, then nearer one end;
+- a natural feature's name, from **Name natural features**, stays inside its feature, and a river's follows a stretch of its river (see [Where names go](Labels#where-names-go));
+- names keep clear of the scale bar and the decorations;
+- the most important names go first: capitals and cities, then realm names (which always show, and push a place's name aside if they must) with the oceans and seas, then mountain ranges, gulfs, lakes and duchies, then counties and named routes, then the other places with the hills and land areas, then rivers and the other routes, and bays last.
 
 A name with no room is left out. In the [[Labels]] tool it shows faintly while you are editing labels, so you can drag it to a place of your own, and the Labels list marks it **No room** (its **Kind of label** filter has **With no room**). A label you have dragged keeps its place.
 

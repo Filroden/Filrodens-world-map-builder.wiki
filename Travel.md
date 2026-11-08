@@ -66,7 +66,7 @@ Change a speed for this map in its field; **Use the presets** puts every speed b
 
 ### Export this journey
 
-**Export to PNG** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the way of travel and the start ("Westmarch, on foot from Ashby").
+**Export image** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the way of travel and the start ("Westmarch, on foot from Ashby").
 
 ## The map
 

@@ -3,6 +3,8 @@
 > Part of the tutorial: page 7 of 12
 >
 > ▶ **Watch this page:** [part 7 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=660s) (about 1 min), with narration and subtitles.
+>
+> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
 
 # Tutorial 7: Roads and sea lanes
 

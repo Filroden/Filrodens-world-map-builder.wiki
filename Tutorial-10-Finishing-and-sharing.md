@@ -3,6 +3,8 @@
 > Part of the tutorial: page 10 of 12
 >
 > ▶ **Watch this page:** [part 10 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=908s) (about 1 min), with narration and subtitles.
+>
+> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
 
 # Tutorial 10: Finishing and sharing
 
@@ -43,6 +45,8 @@ The **Finish** stage of the rail has two tools. **Cartography** adds what is dra
    ![The Export to PNG dialogue, with the recommended scale chosen.](images/tutorial/10-finishing-and-sharing-png.png)
 
    The Export to PNG dialogue, with the recommended scale chosen.
+
+   **In version 4.2.0:** the button is **Export image**, and the dialogue also asks for **Image format and quality**: **PNG**, **WebP, lossless** or **WebP, 90% quality**, each with its estimated size (see [[Export]]).
 
 5. Click **Confirm**. The studio draws the image at that scale and saves it to your browser's downloads, named after the map (`fwmb_tutorial_world.png`).
 

@@ -96,7 +96,7 @@ Each change in the inspector applies at once and is one step of undo (a text fie
 
 The header shows the pin's name and **pin**.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a pin's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). Descriptions are plain text: the journal page shows what you typed, keeping its line breaks, and any HTML tags show as text. Format the page in Foundry afterwards if you want headings or images.
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a pin's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the pin a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Castle, Port or Market. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated pin (see [[Generate]]). Descriptions are plain text: the journal page shows what you typed, keeping its line breaks, and any HTML tags show as text. Format the page in Foundry afterwards if you want headings or images.
 - **Look**:
   - **Style**: the pin style the pin follows, or **Custom**. Choosing a style fills the icon, colour, scale and label size from it (and the label style, if the pin style names one). **Save as…** makes a pin style from the pin's look and label size and gives the pin that style.
   - **Icon**: a button showing the icon; it opens a grid of icons, and a choice applies at once and closes it. Custom icons are added in [[Styles and icons]].
@@ -124,7 +124,7 @@ A pin made with a style takes its look from the style and follows it afterwards:
 
 The header shows the route's name and **route ·** its transport. Opening a route picks it, so its waypoints show.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**).
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). The shuffle button beside **Name** (**Random name**) gives the route a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Road, Reach or Crossing. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated route (see [[Generate]]).
 - **Path**:
   - **Transport**: what the route was drawn for (shown, not changed): Road, Sea, or River for the river trade routes [[Generate]] makes.
   - **New legs**: **Follow terrain** or **Straight**, as **Path** on the bar. It applies to legs drawn from then on; **Re-path all legs** applies it to the legs the route already has.
@@ -158,6 +158,7 @@ See [[Mass edit|Map-Making-Tools#mass-edit]] for how the dialogue works.
 
 ## Tips
 
+- To name many pins or routes at once, use **Name all** in [[Generate]]'s **Names** section. It never replaces a name you typed.
 - **Roads join roads.** A Follow terrain leg treats cells that already carry a road as half their usual cost, so a new road drawn near an existing one tends to run along it and leave it again rather than run beside it. That is usually what a road network wants. When you want two separate roads, add a waypoint or two where the new road should keep its distance (a click mid-stroke, or Shift+Click afterwards in Waypoints mode).
 - **Straight legs cross water; Follow terrain legs do not unless the road spans water.** A road's waypoints must be on land, but a Straight leg goes directly between them whatever lies between, which draws a bridge exactly where you want it. A Follow terrain road keeps to land unless **Span water** is on, in which case it crosses where the water is narrowest. For a long causeway on a chosen line, draw it as a Straight route and join the Follow terrain approaches to it in Waypoints mode (drag an end onto an end with Alt held).
 - To make every pin of a kind larger, or every minor road thinner, change its style in [[Styles and icons]] rather than each item.

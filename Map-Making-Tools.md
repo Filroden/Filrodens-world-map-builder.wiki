@@ -233,8 +233,8 @@ Styles work as they do in the inspector. Picking a style fills the fields it set
 | Populate | [[Regions]] | Layer sets, layers and the regions painted on them |
 | Populate | [[Routes and pins]] | Pins, and routes found between waypoints |
 | Populate | [[Labels]] | Every label on the map, and labels of your own |
-| Finish | [[Cartography]] | The scale bar, border, grid and decorations |
-| Finish | [[Export]] | PNG export, and in Foundry export to a scene |
+| Finish | [[Cartography]] | The scale bar, border, grid and decorations (a compass rose, a cartouche or images of your own) |
+| Finish | [[Export]] | Image export, and in Foundry export to a scene |
 | Explore | [[History]] | The map as it was in its earlier ages |
 | Explore | [[Travel]] | How long journeys take from a place, by land, river and sea |
 | More tools | [[Reference image]] | An image to trace over |

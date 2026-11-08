@@ -3,6 +3,8 @@
 > Part of the tutorial: page 8 of 12
 >
 > ▶ **Watch this page:** [part 8 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=720s) (about 2 min), with narration and subtitles.
+>
+> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
 
 # Tutorial 8: Places and labels
 
@@ -43,6 +45,8 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
    ![The Morning Sea, in the Water label style.](images/tutorial/08-places-and-labels-sea.png)
 
    The Morning Sea, in the Water label style.
+
+   **In version 4.2.0:** a map started in 4.2.0 has no **Water** style, since the geographic styles replace it: choose **Ocean and sea** instead. The map you can download for this page still has Water. (Labels also has **Name natural features**, which names the map's seas, mountains, forests and rivers for you; see [[Labels]].)
 
    While you hold a label in Place mode, scroll to turn it and Shift+Scroll to resize it. To make every sea name look alike, give them all the Water style and change the style.
 

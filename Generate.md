@@ -91,6 +91,27 @@ Filled-in places and lanes are generated content: they have a **Generated** sect
 
 **At cut:** **Fill in villages and market towns** in New map's **Regional map** section fills in the new regional map the first time you open it (see [[New map]]).
 
+### Names
+
+**Name all** gives random names to the map's regions, pins and routes, and changes nothing else. It opens a dialogue with two groups of ticks:
+
+- **Name:** **Regions**, **Pins** and **Routes**. Regions and pins are ticked at first. Routes are not, since a generated map's roads have no names, and naming them all would label thousands of roads.
+- **Replacing:** which names are replaced: **No name**, **Random names**, **Default names such as "Region 2"** (and "Route", or a pin named after its style or icon), and **Generated names you have not edited**. All but generated names are ticked at first.
+
+The line below says how many items the ticks would name ("Names 849 items."), and **Confirm** is greyed out while they would name none. Names you typed are never replaced, and river sources are never named.
+
+<!-- screenshot: generate-name-all | the Name all dialogue on the tutorial's world map with Regions and Pins ticked, generated names ticked too, and the count of items it names, 1,600px, dark teal -->
+
+![The Name all dialogue, with the number of items it will name.](images/generate/generate-name-all.png)
+
+*The Name all dialogue, with the number of items it will name.*
+
+Each item gets a name in the language of the people living there (or the map's **Name style**), different from the other names of its kind (for a region, from the other regions of its layer). About one name in three adds a word that fits the item: a region's land (**Isle**, **Mountains**, **Hills**, **Coast**, **Forest**, **Plains** and so on) or, in a top layer, a realm's form of the name ("Ashfordia"); a pin's kind of place (**Castle**, **Keep**, **Port**, **Haven**, **Market**, **Old**); a route's transport (**Road**, **Way**, **Reach**, **Crossing**, **Passage**). Name all is one step of undo.
+
+A random name doesn't count as an edit, so **Generate again** still replaces a generated item that has one (see [Generate again: what is kept](#generate-again-what-is-kept)). The **Random name** button beside a pin's, route's or region's **Name** in its inspector does the same for one item (see [[Routes and pins]] and [[Regions]]).
+
+The map's seas, mountains, forests and rivers are named by **Name natural features** in the [[Labels]] tool.
+
 ### World
 
 The badge says **rebuilds the political map**. Each slider is a multiple of the usual, so 1 is the default. Double-click a slider to put it back to 1.
@@ -165,7 +186,7 @@ Shown while the map holds generated content. After asking, it removes everything
 
 Generating again replaces what earlier runs made, so you can try other settings or seeds. What you have worked on is kept:
 
-- **Edited:** anything generated that you change in a way that matters: rename, describe or move it, repaint a region, reshape a route, or give it a look of its own in its inspector. Changing a style that it follows, its label or its visibility doesn't count.
+- **Edited:** anything generated that you change in a way that matters: rename, describe or move it, repaint a region, reshape a route, or give it a look of its own in its inspector. Changing a style that it follows, its label or its visibility doesn't count, nor does a random name (from **Random name** or **Name all**); typing a name does.
 - **Locked:** anything you lock, edited or not.
 - **Regions** keep their whole realm: a kept county keeps its duchy and realm with it.
 - **Everything you made by hand** is never touched.
