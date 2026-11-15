@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 11 of 12
 >
-> ▶ **Watch this page:** [part 11 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=963s) (about 1 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 11 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=980s) (about 1 min), with narration and subtitles.
 
 # Tutorial 11: A regional map
 
@@ -18,7 +16,7 @@ Once made, a regional map is a map of its own: changing it doesn't change the wo
 
 ## Steps
 
-1. Click **New map** on the rail, open the panel's **Regional map** section and set **New resolution** to `1600` pixels wide. Choose **Crop** on the bar and drag on the map from north-west of Thatckerid to south-east of Kansmarda, round the Red Hills and the King's Road. When you let go, the crop is fitted to the map's grid at a whole zoom, here ×4: the new map shows the land four times as closely, and its height and latitudes follow from the crop. Tick **Fill in villages and market towns**.
+1. Click **New map** on the rail, open the panel's **Regional map** section and set **New resolution** to `1600` pixels wide. Choose **Crop** on the bar and drag on the map from north-west of Castford to south-east of Pickermouth, round the Red Hills and the King's Road. When you let go, the crop is fitted to the map's grid at a whole zoom, here ×4: the new map shows the land four times as closely, and its height and latitudes follow from the crop. Tick **Fill in villages and market towns**.
 
    ![The crop round the Red Hills, and the Regional map section.](images/tutorial/11-a-regional-map-crop.png)
 
@@ -36,15 +34,15 @@ Once made, a regional map is a map of its own: changing it doesn't change the wo
 
    The Red Hills, a regional map at four times the world map's detail.
 
-4. Open the **Detail** menu in the map controls and choose **Local**. The market towns the fill-in added are shown, and its villages of 1,000 people or more, joined to the roads by lanes; the smaller villages show at **Everything**. Zoom in round Golenduos and the King's Road to see them.
+4. Open the **Detail** menu in the map controls and choose **Local**. The market towns the fill-in added are shown, and its villages of 1,000 people or more, joined to the roads by lanes; the smaller villages show at **Everything**. Zoom in round Kineley and the King's Road to see them.
 
-   ![Villages, market towns and lanes round Golenduos at the Local detail level.](images/tutorial/11-a-regional-map-villages.png)
+   ![Villages, market towns and lanes round Kineley at the Local detail level.](images/tutorial/11-a-regional-map-villages.png)
 
-   Villages, market towns and lanes round Golenduos at the Local detail level.
+   Villages, market towns and lanes round Kineley at the Local detail level.
 
    Each map keeps its own Detail level, so the world map is still at Province.
 
-5. Click **Generate** on the rail. On a regional map its **Fill in** section counts the market towns, villages and lanes the last fill-in added. **Fill in again** replaces them, keeping any you have edited or locked; what the map inherited from the world map is never touched. The new places share out the people the world map's run put here, so filling in never adds people.
+5. Click **Generate** on the rail. On a regional map its **Fill in** section counts the market towns, villages and lanes the last fill-in added. **Fill in again** replaces them, keeping any you have edited or locked; what the map inherited from the world map is never touched. The new places share out the people the world map's run put here, so filling in never adds people, and none stands on or beside a settlement pin, such as your castle Redwatch. Generate itself is off on a regional map that holds its world's run, since a run made here, blind to the land beyond its edges, would not match the world map; **Clone as new** in **Maps** makes a copy of its own that can be generated.
 
    ![The Fill in section, with what the fill-in added.](images/tutorial/11-a-regional-map-fill-in.png)
 

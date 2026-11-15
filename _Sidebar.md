@@ -17,7 +17,7 @@
 11. [[A regional map|Tutorial 11 A regional map]]
 12. [[Further tips|Tutorial 12 Further tips]]
 
-▶ [The tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg)
+▶ [The tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0)
 
 **[[Map Canvas]]**
 
@@ -32,6 +32,7 @@
 
 **Populate**
 
+- [[Influences]]
 - [[Generate]]
   - [[Cultures]]
 - [[Regions]]
@@ -62,7 +63,14 @@
 
 **[[FAQ]]**
 
+**Updating older maps**
+
+- [[Updating to 4.3.0]]
+
 **Release notes**
 
+- [[Release notes 4.3.0]]
+- [[Release notes 4.2.0]]
+- [[Release notes 4.1.0]]
 - [[Release notes 4.0.0]]
 - [[Release notes 3.0.0]]

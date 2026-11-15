@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 9 of 12
 >
-> ▶ **Watch this page:** [part 9 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=818s) (about 2 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 9 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=817s) (about 2 min), with narration and subtitles.
 
 # Tutorial 9: Exploring the world
 
@@ -16,13 +14,13 @@ A run of **Generate** works out more than it places on the map: how many people 
 
 ## Steps
 
-1. In the map controls at the foot of the map, open the **Regions** menu and untick **Fills**, so the realms' colours don't tint what comes next. Then open the **Thematic layers** menu and choose **Population**. The land is coloured by how many people live on it, from the empty wilds (palest) to the crowded farmland round the cities (darkest red). Point at the land near Golenduos: the information bar reads the population there, and the legend marks it on its scale.
+1. In the map controls at the foot of the map, open the **Regions** menu and untick **Fills**, so the realms' colours don't tint what comes next. Then open the **Thematic layers** menu and choose **Population**. The land is coloured by how many people live on it, from the empty wilds (palest) to the crowded farmland round the cities (darkest red). Point at the land near Kineley: the information bar reads the population there, and the legend marks it on its scale.
 
-   ![Population, with the information bar and the legend reading the land near Golenduos.](images/tutorial/09-exploring-the-world-population.png)
+   ![Population, with the information bar and the legend reading the land near Kineley.](images/tutorial/09-exploring-the-world-population.png)
 
-   Population, with the information bar and the legend reading the land near Golenduos.
+   Population, with the information bar and the legend reading the land near Kineley.
 
-   **Capacity** shows how many people the land could feed, on the same scale, so where Capacity is darker than Population there is room for more. **Cleared land** and **Danger** show the farmland and the toll of raiding and strife. **Opacity**, at the foot of the menu, sets how strongly a layer covers the map.
+   **Capacity** shows how many people the land could feed, on the same scale, so where Capacity is darker than Population there is room for more. **Cleared land** and **Danger** show the farmland and the toll of raiding and strife. **Opacity**, at the foot of the menu, sets how strongly a layer covers the map. The legend says the run is out of date: the road and sea lane you drew on page 7 and the castle you placed on page 8 are things Generate builds round, so generating again would take them in. The tutorial keeps the run it has.
 
 2. In the **Thematic layers** menu, choose **Culture**. Each part of the land takes the colour of the people most of its folk belong to: the Hillfolk's blue across the north, the west and the hills, the Valefolk's gold in the east and the south, paler where the two live together. Point at the Red Hills: the information bar names the people and their share.
 
@@ -44,27 +42,27 @@ A run of **Generate** works out more than it places on the map: how many people 
 
    The world in Age 1, with its realms, places and peoples.
 
-5. Click **Age 2: the present** in the **Ages** list, and compare: the invading Hillfolk now hold the north, the west and the hills. Scroll the panel down to **What changed**, which lists, since the age before, the realms that fell and rose, the places founded and lost, and each people's share of the land: the Hillfolk from none of it to 64%.
+5. Click **Age 2: the present** in the **Ages** list, and compare: the invading Hillfolk now hold the north, the west and the hills. Scroll the panel down to **What changed**, which lists, since the age before, the realms that fell and rose, the places founded and lost, and each people's share of the land: the Hillfolk from none of it to 57%.
 
    ![The present, with what changed since Age 1.](images/tutorial/09-exploring-the-world-what-changed.png)
 
    The present, with what changed since Age 1.
 
-   **Export image** (**Export to PNG** before version 4.2.0) at the foot of the panel saves the map of the age shown, named with the age, so a set of images can tell your world's story.
+   **Export image** at the foot of the panel saves the map of the age shown, named with the age, so a set of images can tell your world's story.
 
-6. Click **Travel** in the **Explore** stage of the rail; the first time, it takes a moment to work out the map's travel network. Choose **By wagon** under **Way of travel**, then click **Kansmarda** on the map to start the journey there. The land is coloured by the days it takes to reach, in bands of ten days, and a numbered line marks the edge of each band. Point at **Dudgeton** on Islemark: the way there is drawn on the map, by road to the coast and then by ship, and the information bar gives the time: a little over 33 days. A world map is large, and a wagon is slow.
+6. Click **Travel** in the **Explore** stage of the rail; the first time, it takes a moment to work out the map's travel network. Choose **By wagon** under **Way of travel**, then click **Pickermouth** on the map to start the journey there. The land is coloured by the days it takes to reach, in bands of ten days, and a numbered line marks the edge of each band. Shift+Click the map to show the way to the pointer, and point at **Shershover** on Islemark: the way there is drawn on the map, by road to the coast and then by ship, and the information bar gives the time there and back: about 46 days there and 45 back, the winds making the difference at sea. A world map is large, and a wagon is slow.
 
-   ![By wagon from Kansmarda: the day bands, and the way to Dudgeton.](images/tutorial/09-exploring-the-world-journey.png)
+   ![By wagon from Pickermouth: the day bands, and the way to Shershover.](images/tutorial/09-exploring-the-world-journey.png)
 
-   By wagon from Kansmarda: the day bands, and the way to Dudgeton.
+   By wagon from Pickermouth: the day bands, and the way to Shershover.
 
-   Try **On foot**: a wagon is quick on the roads and slow off them, so its bands stretch along the roads, while a walker's spread more evenly. While Travel is open, its day bands take the colour layer's place, and **Opacity** in the Thematic layers menu sets how strongly they cover the map.
+   Try **On foot**: a wagon is quick on the roads and slow off them, so its bands stretch along the roads, while a walker's spread more evenly. **Season** chooses all year, summer or winter: in winter the high passes close and the bands stop short of the mountains. While Travel is open, its day bands take the colour layer's place, and **Opacity** in the Thematic layers menu sets how strongly they cover the map.
 
 7. Set the **Thematic layers** menu back to **None**, tick **Fills** again in the **Regions** menu, and save the map. The layers, the age you chose and the journey are saved with the map, so each opens where you left it.
 
 ## What you should see
 
-The map as it was at the end of page 8, with the region fills on and no thematic layer. The Travel tool opens on the journey from Kansmarda by wagon.
+The map as it was at the end of page 8, with the region fills on and no thematic layer. The Travel tool opens on the journey from Pickermouth by wagon.
 
 To compare your map with the tutorial's, or to start the next page from exactly this map, download [09-exploring-the-world.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/09-exploring-the-world.json) and import it in **Maps** with **Import JSON**.
 

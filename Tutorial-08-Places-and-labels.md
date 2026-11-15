@@ -2,13 +2,11 @@
 
 > Part of the tutorial: page 8 of 12
 >
-> ▶ **Watch this page:** [part 8 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=720s) (about 2 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 8 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=724s) (about 2 min), with narration and subtitles.
 
 # Tutorial 8: Places and labels
 
-Keep a generated place, add a place of your own, change a pin style, name a sea, and place a name that had no room.
+Keep a generated place, add a place of your own, change a pin style, name the seas, mountains, forests and rivers, and place a name that had no room.
 
 **Start from:** [07-roads-and-sea-lanes.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/07-roads-and-sea-lanes.json), the map as it is at the end of [[Tutorial 07 Roads and sea lanes]]. Download it, then open **Maps** on the rail and click **Import JSON**; the map is listed under its name, and **Load** opens it. Or carry on with your own map from [[Tutorial 07 Roads and sea lanes]].
 
@@ -18,13 +16,13 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
 ## Steps
 
-1. Click **Routes and pins** on the rail. **Pin** is chosen at the start of the bar. Type `Golenduos` in the Pins list's search field, click the row that is left, and click its **Focus view** button: the map zooms to the city on the King's Road, and it opens in the inspector. Open the inspector's **Generated** section to read what the run recorded about it: its place in the world, its population, its people and its history.
+1. Click **Routes and pins** on the rail. **Pin** is chosen at the start of the bar. Type `Kineley` in the Pins list's search field, click the row that is left, and click its **Focus view** button: the map zooms to the city on the King's Road, and it opens in the inspector. Open the inspector's **Generated** section to read what the run recorded about it: its place in the world, its population, its people and its history.
 
-   ![Golenduos in the inspector, with what the run recorded about it.](images/tutorial/08-places-and-labels-generated.png)
+   ![Kineley in the inspector, with what the run recorded about it.](images/tutorial/08-places-and-labels-generated.png)
 
-   Golenduos in the inspector, with what the run recorded about it.
+   Kineley in the inspector, with what the run recorded about it.
 
-2. Type a **Description**: `A walled city where the hill roads meet the King's Road.` Then tick **Lock** in the Generated section. Generating again replaces a generated place you have not changed; a place you have changed (as the description does) or locked is kept.
+2. Type a **Description**: `A walled city where the hill roads meet the King's Road.` Then tick **Lock** in the Generated section. Generating again replaces a generated place you have not changed; a place you have changed (as the description does) or locked is kept. The places you leave unlocked keep their names too, as long as a place still stands where they stand, since each is named from its own place on the map.
 
    In Foundry, a pin's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]).
 
@@ -40,49 +38,47 @@ Every name on the map is a **label**: the labels of pins, routes and regions fol
 
    A style changes every pin that follows it, so making every town larger, or every ruin red, is one edit. **Save as…** in a pin's inspector makes a new style from a pin you have tuned.
 
-5. Click **Labels** on the rail. Choose **Place** on the bar and set **Style** to **Water**. Zoom in on the sea east of the continent and click the open water between the continent and the island of Pilton. The new label opens in the inspector: change **Text** to `The Morning Sea` and press Enter, then set **Rotation** to `-30` degrees so the name runs up the channel.
+5. Click **Labels** on the rail and click **Name natural features** in the **Natural features** section. It finds the map's oceans, seas, gulfs, bays and lakes, its mountain ranges and hills, its great forests, deserts and plains, and its largest rivers from the terrain, and names each in the language of the people living there, in the geographic label styles (**Ocean and sea**, **River** and so on). The section counts what it named. Zoom in on the east of the continent to see some of them.
 
-   ![The Morning Sea, in the Water label style.](images/tutorial/08-places-and-labels-sea.png)
+   ![Natural features named in the east of the continent and the ocean beyond.](images/tutorial/08-places-and-labels-sea.png)
 
-   The Morning Sea, in the Water label style.
+   Natural features named in the east of the continent and the ocean beyond.
 
-   **In version 4.2.0:** a map started in 4.2.0 has no **Water** style, since the geographic styles replace it: choose **Ocean and sea** instead. The map you can download for this page still has Water. (Labels also has **Name natural features**, which names the map's seas, mountains, forests and rivers for you; see [[Labels]].)
+   Running it again after you change the terrain places its names again, and keeps any you have moved, renamed or restyled. To name a feature yourself, choose **Place** on the bar and click the map for a label of your own; give it its group's geographic style and the action leaves that feature to you. While you hold a label in Place mode, scroll to turn it and Shift+Scroll to resize it.
 
-   While you hold a label in Place mode, scroll to turn it and Shift+Scroll to resize it. To make every sea name look alike, give them all the Water style and change the style.
-
-6. Set the Labels list's **Kind of label** filter to **With no room**: it lists the names the map has no room for, here a few duchies and the names of your two routes (route names are placed last). While you are placing labels, each shows faintly where it would go. Zoom in on the Red Hills: the duchy name **Golenduos** lies faintly across the names of the city it is named after and the castle beside it.
+6. Choose **Place** on the bar, and set the Labels list's **Kind of label** filter to **With no room**: it lists the names the map has no room for, here some of the natural features, a few duchies and castles, and the names of your two routes (route names are placed last). While you are placing labels, each shows faintly where it would go. Zoom in on the Red Hills: the steppe's name, **Kvines Steppe**, lies faintly under your region's own name, **The Red Hills**.
 
    ![The names with no room, listed, and shown faintly on the map while you place labels.](images/tutorial/08-places-and-labels-no-room.png)
 
    The names with no room, listed, and shown faintly on the map while you place labels.
 
-7. Drag the faint **Golenduos** a little north, above the city's and the castle's names, and let go. A name you have dragged keeps its place, and is always drawn; the smaller names around it make room.
+7. Drag the faint **Kvines Steppe** up and to the left, into the open hills north-west of Redwatch, and let go. A name you have dragged keeps its place, and is always drawn; the smaller names around it make room.
 
-   ![Golenduos, dragged into a place of its own.](images/tutorial/08-places-and-labels-placed.png)
+   ![Kvines Steppe, dragged into a place of its own.](images/tutorial/08-places-and-labels-placed.png)
 
-   Golenduos, dragged into a place of its own.
+   Kvines Steppe, dragged into a place of its own.
 
-8. Your sea lane's name had no room either. Zoom in on the sea again: **The Islemark Crossing** shows faintly above the middle of its line, near the coast. Drag it out into the open water south of The Morning Sea.
+8. Your sea lane's name had no room either. Zoom in on the sea again: **The Islemark Crossing** shows faintly above the middle of its line, near the coast. Drag it out into the open water.
 
    ![The Islemark Crossing, placed in the open sea.](images/tutorial/08-places-and-labels-crossing.png)
 
    The Islemark Crossing, placed in the open sea.
 
-9. Choose **Select** on the bar to stop placing, close the inspector, and save the map.
+9. Choose **Select** on the bar to stop placing, and save the map.
 
 ## What you should see
 
-Golenduos, locked, with its description. A castle of your own, Redwatch, in the Red Hills, its name shown with every castle's. The Morning Sea named in the water east of the continent, and the names of the duchy Golenduos and The Islemark Crossing placed by hand.
+Kineley, locked, with its description. A castle of your own, Redwatch, in the Red Hills, its name shown with every castle's. The map's seas, mountains, forests and largest rivers named, among them the Bunrithes Ocean east of the continent, and the names of Kvines Steppe and The Islemark Crossing placed by hand.
 
 To compare your map with the tutorial's, or to start the next page from exactly this map, download [08-places-and-labels.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/08-places-and-labels.json) and import it in **Maps** with **Import JSON**.
 
 ## In Foundry
 
-Everything on this page is the same in Foundry. When the map is exported to a scene, Golenduos's name and description become a page of the scene's journal; give Redwatch a description and it gets one too.
+Everything on this page is the same in Foundry. When the map is exported to a scene, Kineley's name and description become a page of the scene's journal; give Redwatch a description and it gets one too.
 
 ## On your own map
 
-Lock the generated places your story needs before you generate again, and describe them as you go: the description travels with the pin to Foundry's journal. Mark places the run doesn't make (a ruin, a shrine, a lair) with a style of your own, made with **Save as…** or in [[Styles and icons]], so you can change them all at once. Name the seas, forests and mountain ranges with standalone labels; a label style for each kind keeps them alike. If the map is crowded, check the **With no room** filter before you export, and place the names that matter. See [[Routes and pins]], [[Labels]] and [[Styles and icons]].
+Lock the generated places your story needs before you generate again, and describe them as you go: the description travels with the pin to Foundry's journal. Mark places the run doesn't make (a ruin, a shrine, a lair) with a style of your own, made with **Save as…** or in [[Styles and icons]], so you can change them all at once. Run **Name natural features** again once the terrain is settled, and name anything it misses with a standalone label in its group's geographic style. If the map is crowded, check the **With no room** filter before you export, and place the names that matter. See [[Routes and pins]], [[Labels]] and [[Styles and icons]].
 
 **Next:** [[Tutorial 09 Exploring the world]]
 

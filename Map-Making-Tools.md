@@ -13,7 +13,7 @@ The map builder opens as one studio: the **rail** of tools down one side, the to
 The rail holds the tools in the order you usually make a map, in three stages, then a stage of its own for looking back:
 
 - **Shape:** [[New map]], [[Terrain]], [[Biomes]] and [[Rivers and faults]]. These make the land itself, and each one builds on the one before.
-- **Populate:** [[Generate]], [[Regions]], [[Routes and pins]] and [[Labels]]. These place what sits on the land: Generate does it in one run, and the other three by hand. You can work them in any order.
+- **Populate:** [[Influences]], [[Generate]], [[Regions]], [[Routes and pins]] and [[Labels]]. These place what sits on the land: Generate does it in one run (steered, if you wish, by the influences painted before it), and the other three by hand. You can work them in any order.
 - **Finish:** [[Cartography]] and [[Export]].
 - **Explore:** [[History]], to see the map as it was in earlier ages, and [[Travel]], to see how long journeys take. They are not part of the order of work: no **Next** leads to them.
 
@@ -229,6 +229,7 @@ Styles work as they do in the inspector. Picking a style fills the fields it set
 | Shape | [[Terrain]] | The terrain's generation, shading and water, and the terrain brushes |
 | Shape | [[Biomes]] | Climate and moisture, biome colours and custom biomes, and the biome brush |
 | Shape | [[Rivers and faults]] | River sources, custom rivers, tectonic features and hydrology |
+| Populate | [[Influences]] | Painting where the land should feed more or fewer people, or be safer or more dangerous, to steer Generate (optional) |
 | Populate | [[Generate]] | Settlements, routes and realms made in one run, through one or more ages, and the map's [[Cultures]] |
 | Populate | [[Regions]] | Layer sets, layers and the regions painted on them |
 | Populate | [[Routes and pins]] | Pins, and routes found between waypoints |

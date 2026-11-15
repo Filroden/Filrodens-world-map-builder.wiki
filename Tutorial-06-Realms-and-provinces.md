@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 6 of 12
 >
-> ▶ **Watch this page:** [part 6 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=583s) (about 1 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 6 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=587s) (about 1 min), with narration and subtitles.
 
 # Tutorial 6: Realms and provinces
 
@@ -18,25 +16,25 @@ The run on page 5 made a set called **Political**. Anything you change in it is 
 
 ## Steps
 
-1. Click **Regions** on the rail. The **Sets** list holds two sets: **Regions**, the empty set every new map starts with, and **Political**, the run's. Click **Political**: its **Realms** list shows the seventeen realms, and choosing a realm shows its duchies in the list below, and a duchy its counties.
+1. Click **Regions** on the rail. The **Sets** list holds two sets: **Regions**, the empty set every new map starts with, and **Political**, the run's. Click **Political**: its **Realms** list shows the twenty realms, and choosing a realm shows its duchies in the list below, and a duchy its counties.
 
    ![The Political set: Realms, then Duchies and Counties below.](images/tutorial/06-realms-and-provinces-political.png)
 
    The Political set: Realms, then Duchies and Counties below.
 
-2. The large island east of the continent is split between two realms, **Dudge** in the north and **Stansteria** in the south. Click **Dudge** in the Realms list, then its **Focus view** button: the map zooms to it, and it opens in the inspector.
+2. The large island east of the continent is split between two realms, **Shershoveria** in the east and **Chister** in the west and south, with a corner in the north-west held from the mainland. Click **Shershoveria** in the Realms list, then its **Focus view** button: the map zooms to it, and it opens in the inspector.
 
-   ![Dudge, chosen and open in the inspector.](images/tutorial/06-realms-and-provinces-island.png)
+   ![Shershoveria, chosen and open in the inspector.](images/tutorial/06-realms-and-provinces-island.png)
 
-   Dudge, chosen and open in the inspector.
+   Shershoveria, chosen and open in the inspector.
 
-3. Unite the island: open the **⋮** menu on **Stansteria**'s row and choose **Merge into**. In the dialogue, choose **Dudge**.
+3. Unite the island: open the **⋮** menu on **Chister**'s row and choose **Merge into**. In the dialogue, choose **Shershoveria**.
 
-   ![Merging Stansteria into Dudge.](images/tutorial/06-realms-and-provinces-merge.png)
+   ![Merging Chister into Shershoveria.](images/tutorial/06-realms-and-provinces-merge.png)
 
-   Merging Stansteria into Dudge.
+   Merging Chister into Shershoveria.
 
-4. Click **Confirm**. Stansteria's land goes to Dudge, and its duchies and counties now belong to Dudge, keeping their own land.
+4. Click **Confirm**. Chister's land goes to Shershoveria, and its duchies and counties now belong to Shershoveria, keeping their own land.
 
 5. In the inspector, change **Name** to `Islemark` and press Enter, then set the **Fill** **Colour** to `#3f8f7a`, a sea green. A region you rename, repaint or restyle counts as edited: generating again keeps it, with its whole realm. (To keep a region you have not changed, click the lock on its row.)
 

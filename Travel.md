@@ -2,15 +2,15 @@
 
 # Travel
 
-The **Travel** tool shows how long journeys take across your map. Click where a journey starts and choose how it travels over land: **on foot**, **by wagon** or **by fast mount**. The land is coloured by the days it takes to reach, a line marks the edge of each band of days, and the quickest way to the point under the pointer is drawn on the map with its time in the information bar. Rivers and the sea are crossed by boat and ship, whichever way over land you choose.
+The **Travel** tool shows how long journeys take across your map. Click where a journey starts and choose how it travels over land: **on foot**, **by wagon** or **by fast mount**, and in which season. The land is coloured by the days it takes to reach, a line marks the edge of each band of days, and the information bar gives the time to the point under the pointer and back. Shift+Click draws the quickest way there. Rivers and the sea are crossed by boat and ship, whichever way over land you choose. Climbs are slower than descents, ships sail faster with the wind than against it, and winter closes the high passes and the frozen seas.
 
 Like [[History]], Travel is for exploring a map, not a step in making it. It sits in the **Explore** stage of the rail and no **Next** leads to it. Nothing on the map is edited while it is open, and leaving it shows the map as before.
 
-<!-- screenshot: travel-overview | Travel tool on a regional map, by fast mount from a town on a main road: the Start, Way of travel, Day bands and Speeds sections, the day bands stretching along the roads, the numbered lines, and the way to the pointer drawn to the next city, 1,600px, dark teal -->
+<!-- screenshot: travel-overview | Travel tool on a regional map, by fast mount from a town on a main road: the Start, Way of travel, Season, Day bands and Speeds sections, the day bands stretching along the roads, the numbered lines, and the way to the pointer (shown with Shift+Click) drawn to the next city, 1,600px, dark teal -->
 
-![Travel on the regional map, by fast mount from Golenduos in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.](images/travel/travel-overview.png)
+![Travel on the regional map, by fast mount from Kineley in 1-day bands with the region fills off, and the way to Pickermouth drawn to the pointer.](images/travel/travel-overview.png)
 
-*Travel on the regional map, by fast mount from Golenduos in 1-day bands with the region fills off, and the way to Kansmarda drawn to the pointer.*
+*Travel on the regional map, by fast mount from Kineley in 1-day bands with the region fills off, and the way to Pickermouth drawn to the pointer.*
 
 ## Before you start
 
@@ -27,6 +27,10 @@ The first time the tool opens on a map, it works out the map's travel network, w
 
 Click the map to set where the journey starts. A click on a place (within a short distance of its pin) starts there, since a journey nearly always starts at a place; anywhere else, it starts at the point you clicked. The panel names the place nearest the start ("Near Ashby"). Click the map again to move the start, or **Clear** to remove it.
 
+**Show the way to the pointer** (or Shift+Click on the map) draws the quickest way from the start to the pointer as it moves; press it again (or Shift+Click again) to hide it. The way is hidden each time the tool opens, and a Shift+Click never moves the start.
+
+A start that is snowbound or in ice in the chosen season goes nowhere, and the panel says so: choose another start or season.
+
 ### Way of travel
 
 **On foot**, **By wagon** or **By fast mount**: the way over land. On a road, each goes at its speed (see [Speeds](#speeds)). Off the roads, a mount or a wagon loses most of its lead over a walker, and farmland is quicker than the wilds:
@@ -38,6 +42,22 @@ Click the map to set where the journey starts. A click on a place (within a shor
 | By wagon | 15% | half |
 
 Forest, marsh, desert and the like, and hills and mountains, slow every step off the road further, the steepest and roughest ground most. Hills slow a road too, but far less.
+
+**Climbing** takes longer than coming down: every way adds an hour for each 600 m it climbs (Naismith's rule, over a six-hour day of travel), a wagon twice as long, and coming down adds nothing. So a road up a pass is slower than the same road down it. Across a world map, whose cells are far apart and its slopes between them gentle, this changes most whole journeys by a percent or two; it shows most on steep roads.
+
+### Season
+
+**All year**, **Summer** or **Winter**. All year is the map as drawn; summer and winter are warmer and colder by the climate's seasons, more so far from the equator. In each, against the map's **Freezing threshold** (see [[Biomes]]):
+
+- **Snowbound land** (below freezing) is closed, and **snowy land** (just above it) is crossed at half pace.
+- **Frozen rivers** (below freezing) carry no boats; the way along them is by the bank.
+- **Ice** closes the sea and lakes (below freezing), and **cold seas and lakes** (just above it) are up to 30% slower, the most near freezing.
+
+The same rules hold in every season, so on a map with cold highlands some snowy land is slow all year, and pack ice on a polar map is closed in summer too. On most maps it is winter that closes the high passes, so the bands stop short of the mountains and the way goes round them. Travel shows ordinary travel, not travel with special gear, so a city in the mountains can be cut off in winter.
+
+**Winds:** a sailing ship is up to 25% faster sailing straight downwind and up to 40% slower straight upwind (tacking), with the prevailing winds of the map's climate (the easterlies and westerlies of its latitudes, which also carry the rain and its shadows; see [[Biomes]]), whatever the season. A small boat is half as affected.
+
+> **Maps made before version 4.3.0** keep the travel times they had, without climbs, winds or seasons, until you generate them again, and the panel says so in the Season section's place (see [[Updating to 4.3.0]]). A regional map follows the map it was cut from: generate the parent again and cut the regional map again, or use **Clone as new** and generate the copy.
 
 ### Day bands
 
@@ -62,11 +82,11 @@ Change a speed for this map in its field; **Use the presets** puts every speed b
 - **Ships keep to the sea routes.** Away from them only small boats are found, so a long sea journey pays only from a port on a route.
 - **Going aboard takes time:** finding passage takes a few hours at a town's harbour, and two days elsewhere on the coast. Coming ashore takes none.
 - **On a river with no trade route** only small boats are found, so a boat goes no faster than a small boat, downstream or up.
-- **Times run one way,** from the start outward: going up a river is slower than coming down it, so a return journey can take longer.
+- **Each way is timed as it is travelled:** going up a river is slower than coming down it, climbing slower than descending, and sailing against the wind slower than with it, so the way back can take longer. The information bar gives both.
 
 ### Export this journey
 
-**Export image** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the way of travel and the start ("Westmarch, on foot from Ashby").
+**Export image** saves the map as the tool shows it, through the same dialogue as the [[Export]] tool. The image is named with the way of travel, the season and the start ("Westmarch, on foot in winter from Ashby").
 
 ## The map
 
@@ -75,21 +95,21 @@ While the tool is open and a start is set:
 - **The day bands** colour the land by the time it takes to reach, palest nearest the start and darkest furthest away. They cover the land only; land beyond the last band is not coloured.
 - **A line** marks the edge of each band, numbered once with its day. The numbers turn round the start from band to band, so they do not stack.
 - **A mark** shows the start.
-- **The way to the pointer** is drawn from the start to the point under the pointer, each stretch in the colour of how it is travelled: orange over land, green by river boat, purple by ship or boat (the colours of the **Trade** layer).
+- **The way to the pointer**, when shown (Shift+Click), is drawn from the start to the point under the pointer, each stretch in the colour of how it is travelled: orange over land, green by river boat, purple by ship or boat (the colours of the **Trade** layer).
 - The map's own regions, routes, pins and labels stay as they are, so the bands read against the roads that shape them.
 
-**The information bar** gives the time to the point under the pointer: hours under a day, then days and hours ("2 days, 5 hours"), or a dash where no journey reaches. The **Travel time** legend below it shows the bands, each named by its last day, with the band under the pointer picked out, and the way of travel ("Days of travel on foot").
+**The information bar** gives the time to the point under the pointer (**There**) and from it back to the start (**Back**): hours under a day, then days and hours ("2 days, 5 hours"), or a dash where no journey reaches. The **Travel time** legend below it shows the bands, each named by its last day, with the band under the pointer picked out, and the way of travel and season ("Days of travel on foot in winter").
 
 **The map controls:**
 
 - **Thematic layers:** the day bands are drawn in the colour layer's place, so the colour layers are set aside while the tool is open and come back when you leave it. **Opacity** sets how strongly the bands cover the map. **Trade** can be shown beside them.
 - **Regions:** region fills tint the bands; switch off **Fills** to see them clearly.
 
-The way of travel, the speeds, the band width and the start are saved with the map, so the tool opens where you left it. The 3D view never shows travel times.
+The way of travel, the season, the speeds, the band width and the start are saved with the map, so the tool opens where you left it. The 3D view never shows travel times.
 
 ## How the times are worked out
 
-The times come from the same model of the land that [[Generate]] uses to place towns and roads, so they explain the network a run builds. The model divides the map into cells: on a world map, the generator's own cells about 25 km apart; on a regional map, where those would be few, finer cells about 10 pixels apart. Each step between cells takes a time from its ground, its route (if any) and the speeds, and the quickest way to every cell is found from the start. The bands and the time in the information bar blend between cells, so they change smoothly.
+The times come from the same model of the land that [[Generate]] uses to place towns and roads, so they explain the network a run builds. The model divides the map into cells: on a world map, the generator's own cells about 25 km apart; on a regional map, where those would be few, finer cells about 10 pixels apart. Each step between cells takes a time from its ground, its climb, its route (if any), the season, the wind at sea and the speeds, and the quickest way to every cell is found from the start, and back to it. The bands and the time in the information bar blend between cells, so they change smoothly.
 
 ## Tips
 
@@ -97,6 +117,8 @@ The times come from the same model of the land that [[Generate]] uses to place t
 - Draw a road with [[Routes and pins]] and see how it changes the bands: a new road counts at once.
 - On a world map, choose 10-day bands to see how long it takes to cross a realm; on a small regional map, 1-day bands show a day's travel from a town.
 - Lower **Opacity** in the Thematic layers menu to see the terrain under the bands.
+- Compare **Summer** with **Winter** from a mountain town to see which passes close.
+- Point at a far port and compare **There** with **Back**: the prevailing wind can make one way days quicker.
 
 ---
 

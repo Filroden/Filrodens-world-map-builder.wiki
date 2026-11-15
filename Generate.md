@@ -6,7 +6,9 @@ The **Generate** tool populates your map in one run. It works out where people c
 
 What Generate makes is ordinary map content. The realms, duchies and counties are regions in a layer set called **Political** (see [[Regions]]), the places are pins and the routes are routes (see [[Routes and pins]]), and their names are labels (see [[Labels]]). You can edit any of it afterwards with the other tools. When you generate again, what you edited or locked is kept and the rest is replaced.
 
-Generate is the first tool of the Populate stage. **Next** goes to [[Regions]].
+Generate also builds round what you have put on the map yourself: a settlement pin becomes a settlement of its kind, a realm, duchy or county you drew in the Political set keeps exactly its land, and the roads, sea routes and river routes you drew carry the trade (see [Your own pins, regions and routes](#your-own-pins-regions-and-routes)). To steer it further, paint where the land should feed more or fewer people, or be safer or more dangerous, with [[Influences]].
+
+Generate is the second tool of the Populate stage, after [[Influences]]. **Next** goes to [[Regions]].
 
 <!-- screenshot: generate-overview | Generate tool after a run on a world map: the Generation, World, Cultures, Ages, Output and Results sections, with realms, roads and towns on the map, 1,600px, dark teal -->
 
@@ -18,14 +20,14 @@ Generate is the first tool of the Populate stage. **Next** goes to [[Regions]].
 
 A run reads the map as it is: the land and sea, the height and ruggedness of the ground, the temperature and moisture, the biomes, the rivers and the coast. From these it works out, in stages:
 
-1. **Reading the land:** how many people each part of the land can feed, how hard it is to cross, and how easy it is to defend.
+1. **Reading the land:** how many people each part of the land can feed (including changes to the food capacity painted in [[Influences]]), how hard it is to cross, and how easy it is to defend.
 2. **Settling the peoples:** where each culture lives (see [[Cultures]]).
-3. **Founding the towns:** cities first, spaced across the land, then large towns and towns between them.
-4. **Tracing the trade:** the routes trade takes between the towns, by road, by river and by sea. The busiest become trunk roads and main roads.
-5. **Drawing the realms:** the strongest cities become royal seats, and the land around each is divided among realms, duchies and counties.
-6. **Raising the castles:** dangerous borders and passes gain castles, exposed towns gain walls, and trade gathers in the towns that are safe.
+3. **Founding the towns:** first the settlements on your settlement pins, then cities, spaced across the land, then large towns and towns between them.
+4. **Tracing the trade:** the routes trade takes between the towns, by road, by river and by sea, along the routes you drew where they help. The busiest become trunk roads and main roads. A town trades by sea only where its own ground meets the sea or a lake, so ports stand on the water.
+5. **Drawing the realms:** the strongest cities become royal seats, and the land around each is divided among realms, duchies and counties, round the realms, duchies and counties you drew.
+6. **Raising the castles:** dangerous borders and passes gain castles, exposed towns gain walls, and trade gathers in the towns that are safe. Land painted more dangerous in [[Influences]] is a threat of its own, like bandit country.
 7. **Settling the roads** and **fixing the borders:** the trade and the realms are worked out again from the safer, busier map.
-8. **Naming everything:** places, realms and castles are named in their people's language.
+8. **Naming everything:** places, realms and castles are named in their people's language. Each is named from its own place on the map, so a town keeps its name when other places come and go.
 
 The run happens in the background. The map is covered while it runs, showing the stage, how far it has got, and a line saying what it is doing. **Cancel** stops the run and leaves the map as it was. The whole run is one step of undo.
 
@@ -39,10 +41,14 @@ The panel's **Estimated time** is a guide for a typical computer. A run takes lo
 
 A run places towns at the spacing of a world map: cities a few hundred kilometres apart. A map that covers a small area (an island chain, or a regional map) gets only a few realms and the larger settlements, and the panel says so. A larger area factor in [[New map]] makes the world larger, with more of them.
 
-A regional map cut from a map that was generated holds the parent's generated content, and the panel says so. It also keeps a copy of the parent's run over its own area, so its thematic layers show the parent's figures (see [Thematic layers](Map-Canvas#thematic-layers)). You have two choices:
+A regional map cut from a map that was generated holds the parent's generated content, and a copy of the parent's run over its own area, with its earlier ages: its thematic layers show the parent's figures (see [Thematic layers](Map-Canvas#thematic-layers)) and [[History]] shows its past. It also carries the parent's Generate settings (its world, ages and events, name style and output) and the influences painted over its area.
+
+While a regional map holds its parent's run, **Generate is off** on it, and the Generation section's badge reads **fill in only**: a run made on the regional map alone, blind to the land beyond its edges, would not match its parent. The World and Ages sections are shown read only, each age opening in the inspector read only too. You have two choices:
 
 - **Fill in** adds villages and market towns between the places the regional map inherited, and keeps everything it inherited (see [Fill in](#fill-in)).
-- **Generate** replaces the inherited content (except what you have edited or locked) with a run of its own, made for the regional map's own terrain.
+- **Clone as new** on the regional map's card in [[Maps]] saves a copy as a map of its own. On the copy Generate is back, with the carried settings in use, and replaces the inherited content (except what you have edited or locked) with a run of its own, made for the regional map's own terrain.
+
+A regional map with no copy of its parent's run, or whose parent map is gone, can be generated as it is.
 
 ## The panel
 
@@ -53,14 +59,18 @@ The button at the top of the panel runs the generator. Once there is a run, it r
 ### Generation
 
 - **Seed:** what the settlements, routes and realms are made from. Left empty, the map's own seed is used (shown faintly in the field). The shuffle button (**Generate random seed**) picks a new one.
-- **Name style:** the language the places and realms are named in, from 43 styles. Shown only while the map has no cultures, since each culture names its own places.
+- **Default name style:** the language names sound like wherever no culture names them, from 43 styles: the whole map when it has no cultures, otherwise the land no culture holds. Generate, Fill in and **Name all** use it there.
 - **Estimated time** (see [How long a run takes](#how-long-a-run-takes)).
 
-The section's badge says **out of date** when the terrain, climate, rivers, area factor or Generate's own settings have changed since the last run. Generate again to bring the map up to date. Notices below it say when the map is small, when it holds content from its parent map, when the last run stopped before its last age, and when a culture's homeland was left out or placed for it.
+The section's badge says **out of date** when something the last run read has changed since: the terrain, climate, rivers, area factor, cultures or ages, Generate's own settings, the routes, settlement pins and Political regions it built round, or the influences painted on the map. Generate again to bring the map up to date. A change to your routes, settlement pins, Political regions, drawn rivers, river sources, tectonic features, land masks or influences can be undone, and undoing it clears the badge; renaming or restyling them changes nothing.
+
+On a map made before version 4.3.0 of the module, the badge reads **older generator**: the map keeps the older generator's rules (in [[Travel]] and Fill in too) until you generate again, which brings the current ones (see [[Updating to 4.3.0]]). On a regional map holding its parent's run it reads **fill in only** (see [Small and regional maps](#small-and-regional-maps)).
+
+Notices below it say when the map is small, when it holds content from its parent map, when the last run stopped before its last age, and when a culture's homeland was left out or placed for it. Settlement pins the last run could not build on are listed by reason (on water, on land too small, a port pin where ships cannot load, a capital pin that did not become a realm's seat, or no settlement could be placed), each heading with a tooltip saying why and the pins' names below it.
 
 ### Fill in
 
-Shown on a regional map. **Fill in** adds the villages and market towns that lie between the places the regional map inherited from its parent, and joins them to the inherited roads by lanes. Everything the regional map inherited stays as it is. The new places share out the people the parent's run put in the region, so filling in never adds people the parent didn't have.
+Shown on a regional map. **Fill in** adds the villages and market towns that lie between the places the regional map inherited from its parent, and joins them to the inherited roads by lanes. Everything the regional map inherited stays as it is. The new places share out the people the parent's run put in the region, so filling in never adds people the parent didn't have, and more of them where food capacity is painted higher in [[Influences]].
 
 <!-- screenshot: generate-fill-in | Generate on a regional map after Fill in: the Fill in section with its counts and Fill in again, and villages, market towns and lanes between the inherited towns and roads, at the Local detail level, 1,600px, dark teal -->
 
@@ -73,7 +83,9 @@ What a fill-in adds:
 - **Market towns** fill the gaps between the inherited towns. Where people live more than half a day's walk from any town, the place with the most people round it becomes a market town, and so on until the gaps are filled. A market town holds a share of the people it serves, a few hundred to about a thousand.
 - **Villages:** of the places where people farm, about one in as many as the map's area factor has a village (see [[New map]]): at the default of 15, about one in 15. They are picked by chance, but more often where more people live, so they gather in good country without falling into a pattern. A village holds the people of its own patch of land; the rest of the country people live in hamlets and farms, which are not shown. A village of 1,000 people or more is a **large village**.
 - **Lanes** join each market town and village to the nearest road, town or lane, along the easiest way on foot, so lanes merge as they near a road.
-- **Names** in the language of the people living there, none the same as a name already on the map.
+- **Names** in the language of the people living there, none the same as a name already on the map. Each village and market town is named, and placed, from its own spot on the map, so filling in again keeps nearly every name and spot.
+
+**Settlement pins** are places Fill in builds round (on a regional map of a map made or generated with version 4.3.0 or later), whether the parent's run made them or you placed them on either map: every pin in a settlement or castle style (Capital, City, Large town, Town, Fortified town, Port, Castle, Market town, Large village or Village), and the villages and market towns of an earlier fill-in you kept. Each holds its own people (its figures from a run, or else the least its kind holds: 15,000 for a city or capital, 4,000 for a large town, 1,500 for a town, fortified town or port, 1,000 for a large village, 300 for a market town, 100 for a village, and none for a castle), and no village or market town stands on it or beside it.
 
 Where they stand:
 
@@ -84,6 +96,8 @@ Where they stand:
 They use the map's **Market town**, **Large village** and **Village** pin styles and its **Lane** route style, added from the defaults when the map lacks them (see [[Styles and icons]]). Market towns and large villages show from the **Local** detail level, and the other villages at **Everything** (see [Detail level](Map-Canvas#detail-level)). After a fill-in, the map shows the most detailed level at which its new places aren't crowded.
 
 **Fill in** works in the background, with the map covered and **Cancel** to stop, and is one step of undo. Afterwards the section counts the **Market towns**, **Villages** and **Lanes** the last fill-in added, and the button reads **Fill in again**. Filling in again asks first, then replaces what the last fill-in added, except what you have edited or locked. What the map inherited is never touched.
+
+The section's badge says **out of date** when what the last fill-in built round has changed since: its settlement pins (moved, added or deleted), the routes or the food capacity painted in [[Influences]]. Fill in again to bring it up to date, or undo the change.
 
 Filled-in places and lanes are generated content: they have a **Generated** section in the inspector, can be locked, and **Generate** or **Remove generated content** replaces or removes them like the rest. A regional map cut from a filled-in map carries its villages, market towns and lanes as inherited content, so it can be filled in again, more finely.
 
@@ -106,7 +120,7 @@ The line below says how many items the ticks would name ("Names 849 items."), an
 
 *The Name all dialogue, with the number of items it will name.*
 
-Each item gets a name in the language of the people living there (or the map's **Name style**), different from the other names of its kind (for a region, from the other regions of its layer). About one name in three adds a word that fits the item: a region's land (**Isle**, **Mountains**, **Hills**, **Coast**, **Forest**, **Plains** and so on) or, in a top layer, a realm's form of the name ("Ashfordia"); a pin's kind of place (**Castle**, **Keep**, **Port**, **Haven**, **Market**, **Old**); a route's transport (**Road**, **Way**, **Reach**, **Crossing**, **Passage**). Name all is one step of undo.
+Each item gets a name in the language of the people living there (or the map's **Default name style**), different from the other names of its kind (for a region, from the other regions of its layer). About one name in three adds a word that fits the item: a region's land (**Isle**, **Mountains**, **Hills**, **Coast**, **Forest**, **Plains** and so on) or, in a top layer, a realm's form of the name ("Ashfordia"); a pin's kind of place (**Castle**, **Keep**, **Port**, **Haven**, **Market**, **Old**); a route's transport (**Road**, **Way**, **Reach**, **Crossing**, **Passage**). Name all is one step of undo.
 
 A random name doesn't count as an edit, so **Generate again** still replaces a generated item that has one (see [Generate again: what is kept](#generate-again-what-is-kept)). The **Random name** button beside a pin's, route's or region's **Name** in its inspector does the same for one item (see [[Routes and pins]] and [[Regions]]).
 
@@ -129,19 +143,47 @@ The map's peoples, each with its own habitat, homelands and name style. See [[Cu
 
 The history the map grows through, oldest first. The last age is the present, and is what the map shows. A new map has one age.
 
-<!-- screenshot: generate-ages | the Ages section with three ages: High medieval and Troubled, After a great plague and War-torn with "Hillfolk invade", and the present, 1,600px, dark teal -->
+<!-- screenshot: generate-ages | the Ages list with two ages, the present open in the age inspector: its Era and Strife, and the Events section with "Hillfolk invade", 1,600px, dark teal -->
 
-![The Ages section: an early medieval age of peace, then the present, troubled, with the Hillfolk invading.](images/generate/generate-ages.png)
+![The Ages list: an early medieval age of peace, then the present, troubled, open in the inspector with the Hillfolk invading.](images/generate/generate-ages.png)
 
-*The Ages section: an early medieval age of peace, then the present, troubled, with the Hillfolk invading.*
+*The Ages list: an early medieval age of peace, then the present, troubled, open in the inspector with the Hillfolk invading.*
 
-Each age has:
+Each age is a row: its name over its era, its strife and how many events it has. Click a row to open the age in the inspector. The buttons on each row move it earlier or later, or remove it (at least one age remains). **+ Age** adds a copy of the present's era and strife, with no events, after it, which becomes the new present, and opens it. A map can have up to eight ages. Every change to an age is one step of undo.
 
-- **Era:** how much of the land is farmed, and whether a great plague has thinned the people: **Early medieval**, **High medieval** or **After a great plague**.
+The age inspector has three sections:
+
+- **Era:** how much of the land is farmed, and what the age brings, with what the chosen era does below it:
+  - **Dark age:** little of the land is farmed, towns are few and small, and realms break into many small ones. It leaves many ruins.
+  - **Early medieval:** less than half the land is farmed, so fewer people and smaller towns than later ages.
+  - **High medieval:** most of the land is farmed. The usual age, and the default.
+  - **Age of expansion:** settlers push into marginal land (land growing less than the median), which feeds up to nearly twice as many, so the frontier fills with farms and towns.
+  - **Age of advancement:** better farming, tools and boats: land and sea feed a third more people, with more and bigger towns.
+  - **After a great plague:** a great plague has just taken a third of the people, and the survivors farm the best land.
 - **Strife:** how dangerous the borders and the wild are: **Peaceful**, **Troubled** or **War-torn**. More strife means more castles and walled towns, and fewer people where it is unsafe.
-- **Event** (shown while the map has cultures, which are added in the Cultures section above): **None**, or a culture that **arrives** or **invades** in this age. A culture that arrives is absent from the ages before. One that invades also takes land from the peoples it meets, and the age is more war-torn where it advances.
+- **Events:** what happens in the age, each kind at most once. **+ Event** adds one; each event is a folding group named by what it is ("Hillfolk invade", "Civil war"), with a line in brief below its name and **Remove event**. Its **Kind of event** is chosen from four groups, largest in scale first:
+  - **Peoples** (shown while the map has cultures, which are added in the Cultures section above), each naming a **Culture**, which is absent from the ages before:
+    - **Invasion:** the culture spreads fast and takes land from the peoples it meets, and the age is more war-torn where it does.
+    - **Arrival:** the culture settles where it fits best, taking land as it spreads.
+    - **Migration:** the culture settles among the peoples already there rather than taking their land.
+    - **Colonisation:** the culture starts from the best empty land no realm held, and spreads slowly into land realms hold.
+  - **Hardship:**
+    - **Plague:** takes a third more of the people, on top of any the era brings. It leaves ruins.
+    - **Famine:** the land feeds a tenth fewer everywhere, and up to half fewer on marginal land.
+    - **Disaster:** a flood, eruption or earthquake wrecks the land within 50 km of its place, and no town stands at its heart.
+  - **Realms:**
+    - **Collapse:** the realm's duchies stand alone as independent realms, and strife rises in its land.
+    - **Civil war:** the realm splits between two rival crowns, and strife rises in its land.
+    - **Dynastic union:** the realm absorbs its strongest neighbour (across the sea, for an island realm) by marriage or inheritance, and keeps it in the ages after, for as long as its crown lasts. A realm you drew yourself keeps exactly its land, so it neither absorbs nor is absorbed.
+  - **Prosperity:**
+    - **Trade boom:** trade doubles, with more townspeople, bigger trading cities and busier routes.
+    - **Trade war:** trade between realms dwindles to a quarter and crossing their borders costs more.
 
-The buttons on each age move it earlier or later, or remove it (at least one age remains). **+ Age** adds a copy of the present after it, which becomes the new present. A map can have up to eight ages.
+**An event's place:** a disaster, a realm event and a trade war act somewhere. Unless you choose a place, a disaster strikes the largest coastal or river town, a realm event acts on the largest realm, and a trade war acts between all realms. **Choose on map**, then click land, to choose the place (the button reads **Click the map** while it waits; Escape stops). A realm event acts on the realm holding the place, or the realm nearest it; a disaster centres on it; a trade war is then only between that realm and the rest. **Clear the place** goes back to the default. The place is marked in red on the map while the Generate tool is open. After a run, the event says what it acts on as the map shows it ("In Bucheapia", "The largest realm (Bucheapia)"); in the ages before the present, whose realms the map does not show, it says only what it falls back to.
+
+Realms and towns come from a run, so on a map with no run yet the Events section says to generate once, look at the realms, then add the event, choose its place and generate again.
+
+**The order of events:** whatever order you add them in, an age's events act in stages: who lives where, then how many the land feeds, then the realms, then strife and trade. So a famine and a civil war in the same age give the same run in either order. An age saved before version 4.3.0 with one event reads it as a list of one.
 
 Each age starts from the one before:
 
@@ -176,11 +218,43 @@ A run uses the map's pin styles for each kind of place (Capital, City, Large tow
 
 ### Results
 
-Shown after a run: how many realms, duchies, counties, capitals, cities, towns, castles, roads, river trade routes and sea lanes the last run left on the map, with ruins, abandoned castles and old roads counted apart, the population, and each culture's share of it.
+Shown after a run: how many realms, duchies, counties, capitals, cities, towns, castles, roads, river trade routes and sea lanes the last run left on the map, with ruins, abandoned castles and old roads counted apart, the **Settlement pins built on**, the population, and each culture's share of it.
 
 ### Remove generated content
 
-Shown while the map holds generated content. After asking, it removes everything Generate made, except what you have edited or locked. One step of undo.
+Shown while the map holds generated content. After asking, it removes everything Generate made, except what you have edited or locked. Your own settlement pins and regions stay, without the figures the run gave them. One step of undo.
+
+## Your own pins, regions and routes
+
+A run builds round what you have placed on the map yourself: your settlement pins and routes in every age, and your Political regions in the present.
+
+### Settlement pins
+
+Every pin whose style is a settlement's (**Capital**, **City**, **Large town**, **Town**, **Fortified town**, **Port** or **Castle**) is a place the run must build on, whether you placed it or kept it from an earlier run (edited or locked). The run places a settlement of that kind there before the others, keeps it whatever its spacing and however few people its land feeds, and never lets it fall below its kind:
+
+- a **Capital** pin is the seat of a realm;
+- a **Castle** pin is a castle, a **Fortified town** pin is walled;
+- a **Port** pin is a port, where its ground meets the sea or a lake;
+- a settlement in a poor place (a city in a desert, say) lives by trade: it draws what it lacks of its kind's least from the trade, so the townspeople in all stay what trade supports;
+- a pin dropped just off the shore is built on the land beside it.
+
+Market town, village, ruin and other pins are not built on by a world run (Fill in builds round villages and market towns on a regional map). A city with no realm reaching it stands alone as a city-state, as a generated one would.
+
+The run never moves, renames or restyles your pin and puts no second pin beside it. It writes what it made there into the pin's **Generated** section, read only: the kind of place, its population, cultures and history, whether it is a capital, walled or a port. A kept generated pin has its figures brought up to date and keeps its name, place and style. Pins the run could not build on are listed in the Generation section (see [Generation](#generation)).
+
+### Regions in the Political set
+
+The realms, duchies and counties in the Political set that a run keeps (those you drew, and generated ones you edited or locked, with the rest of their realm) are built round in the present age, and each keeps exactly its painted land:
+
+- **A realm you drew** holds its land, and the run fills it with its own duchies and counties where you drew none, crowned at a capital pin inside it, or else its richest duchy's seat. No other realm is crowned inside it, and no generated realm crosses its border.
+- **A duchy you drew** holds the counties inside it.
+- **A duchy in no realm of yours**, or **a county in no duchy or realm of yours**, follows its **Independent** choice in the region inspector: ticked, it is a state of its own; unticked (the default), the run treats it as one of its own, so a realm may take it whole (or a duchy, for a county), but never cut through it.
+
+Only regions in the Political set count. Regions drawn before the map had a run sit in a set of your own; **Move to Political set…** moves them in (see [[Regions]]). The run writes what it made of each region into its **Generated** section, read only, as for a pin.
+
+### Routes
+
+Every route you drew, and every generated route you kept, carries trade in every age: a road is a road on the land it crosses, a sea route a sea lane, and a river route a navigable river (even one drawn over land, which cultures and realms then spread along, as along a river). A route's class does not change how much it carries. The run lays no road of its own along them, and the **Trade** thematic layer draws their trade along their lines (see [Thematic layers](Map-Canvas#thematic-layers)). Fill in on a regional map does not read them.
 
 ## Generate again: what is kept
 
@@ -200,11 +274,11 @@ The new run fits round what you kept: no new place is put where a kept one stand
 Everything a run makes has a **Generated** section in its inspector (folded at first). It shows, as they apply:
 
 - **Place:** what it is (Capital, City, Large town, Ruined city and so on), its **Population**, its **Cultures** (the peoples living there, over 5%), its **History** through the ages, when it was a **Former capital**, and for a ruin what it was (**Formerly**).
-- **Region:** its **Title** ("Kingdom of Ashford"), its **Rank** (Kingdom or Independent duchy), **Population**, **Cultures** or **Culture**, and how many **Duchies** and **Counties** it holds.
+- **Region:** its **Title** ("Kingdom of Ashford"), its **Rank** (Kingdom or Independent duchy), **Population**, **Cultures** or **Culture**, its **Ruling culture** (for a realm: the culture of the people at its capital), and how many **Duchies** and **Counties** it holds.
 - **Route:** its **Kind** (Road, River, Sea or Old road) and **Class** (Trunk, Main or Minor).
 - **Shown from** (and **Name shown from**, when its name appears at a more detailed level than the place): the detail levels it appears at (see [Detail level](Map-Canvas#detail-level)).
-- **Generate again:** what generating again will do with it: **Kept (edited)**, **Kept (locked)**, **Kept with its realm** or **Replaced**.
-- **Lock**.
+- **Generate again:** what generating again will do with it: **Kept (edited)**, **Kept (locked)**, **Kept with its realm** or **Replaced**. For your own settlement pin, **Built on (your settlement pin)**, and for your own region, **Built round (your region)**.
+- **Lock** (not for your own pins and regions, which a run never replaces).
 
 In Foundry, exporting the map to a scene makes a journal page, with these figures, for each generated place, route and region whose name the map shows at its detail level (see [[Export]]).
 
@@ -216,10 +290,12 @@ In Foundry, exporting the map to a scene makes a journal page, with these figure
 - Try a few seeds with the same settings: each gives a different but equally plausible world.
 - To add villages to a region, cut a regional map close in, with **Fill in villages and market towns** ticked, and step the **Detail** menu from Regional to Local to Everything to see them arrive.
 - Lock the realms and cities you like before trying other settings.
+- To put a city where you want it, place a pin in the City style there before you generate: the run builds the city on it and the towns and roads round it.
+- To steer where people live and where it is dangerous, paint [[Influences]], then generate again.
 - To make the land behave differently for the generator (a haunted wood that is hard to cross, say), give a custom biome **Behaves like**, or numbers of its own for **Farming**, **Open ground**, **Travel cost** and **Raider risk** (see [[Biomes]]).
 
 ---
 
 **Next:** [[Regions]]
 
-**Related:** [[Cultures]], [[History]], [[Regions]], [[Routes and pins]], [[Labels]], [[Styles and icons]], [[Map Canvas]]
+**Related:** [[Influences]], [[Cultures]], [[History]], [[Regions]], [[Routes and pins]], [[Labels]], [[Styles and icons]], [[Map Canvas]]

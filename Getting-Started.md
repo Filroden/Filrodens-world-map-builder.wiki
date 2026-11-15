@@ -2,7 +2,7 @@
 
 This page walks through a whole mapping session, from a blank map to an exported one, and explains *why* things go in this order. It doesn't describe every control: for that, see [[Map Making Tools]] (how the studio works) and each tool's own page. Open this page the first few times you build a map; once the order feels natural, you probably won't need it again.
 
-> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page. It is also a [20-minute video](https://www.youtube.com/watch?v=SEpRTlme3Tg), a chapter per page.
+> **Prefer to learn by doing?** The [[tutorial|Tutorial 01 A new world]] builds one complete map over twelve pages, using nearly every tool, step by step with pictures. Each page starts from a map file you can download, so you can join it at any page. It is also a [20-minute video](https://www.youtube.com/watch?v=8b0JylzSSD0), a chapter per page.
 
 <!-- screenshot: getting-started-studio | the studio on a new Standard map with New map open, its Next button visible at the panel's foot, 1,600px, dark teal -->
 
@@ -15,7 +15,7 @@ This page walks through a whole mapping session, from a blank map to an exported
 - **In Foundry:** open the **Scenes** sidebar and click **Map builder** at its top (only a GM sees it). The map builder opens in its own window.
 - **On the web:** go to [fwmb.filroden.com](https://fwmb.filroden.com). Nothing needs installing.
 
-The tools are on the rail, grouped in stages: **Shape** (New map, Terrain, Biomes, Rivers and faults), **Populate** (Generate, Regions, Routes and pins, Labels) and **Finish** (Cartography, Export). Every tool's panel ends with a **Next** button that takes you to the next tool in this order, with a line saying why it comes next. Following **Next** from New map to Export is the walkthrough below. A fourth stage, **Explore** ([[History]] and [[Travel]]), is for looking at a finished map, outside this order.
+The tools are on the rail, grouped in stages: **Shape** (New map, Terrain, Biomes, Rivers and faults), **Populate** (Influences, Generate, Regions, Routes and pins, Labels) and **Finish** (Cartography, Export). Every tool's panel ends with a **Next** button that takes you to the next tool in this order, with a line saying why it comes next. Following **Next** from New map to Export is the walkthrough below. A fourth stage, **Explore** ([[History]] and [[Travel]]), is for looking at a finished map, outside this order.
 
 ## 2. Decide what you're going for before you generate
 
@@ -51,9 +51,11 @@ You don't have to treat this as a rigid pipeline: going back to touch up the ter
 
 ## 5. Populate the map
 
-Start with **[[Generate]]** if you want the map's people worked out for you, or skip it and place everything by hand. The other three Populate tools can be worked in any order, and most maps go back and forth between them.
+Start with **[[Generate]]** if you want the map's people worked out for you, or skip it and place everything by hand. The other Populate tools can be worked in any order, and most maps go back and forth between them.
 
 - **[[Generate]]**: settle the map in one run, with towns, castles, roads, river trade and sea lanes, and realms, duchies and counties, all named. Add **[[Cultures]]** first if the map has several peoples, and **Ages** if you want it to have a history (ruins, abandoned castles and old roads). Set the **Detail** level in the map controls to choose how much of a busy map is shown (see [[Map Canvas]]). Then edit what you like with the tools below: anything you edit or lock is kept when you generate again.
+- **[[Influences]]** (optional): after a first run, paint where the land should feed more or fewer people, or be safer or more dangerous, than Generate made it, and generate again.
+- Place your own **settlement pins** (a capital, a city, a port) and paint your own realms in the Political set before you generate, if you have them in mind: Generate builds on them and round them (see [Your own pins, regions and routes](Generate#your-own-pins-regions-and-routes)).
 - **[[Regions]]**: paint the political, economic or other areas onto the map. Regions live in **layers** (kingdoms, then their duchies, then counties) grouped in **layer sets**, and each region claims the sea along its own coast. A new map starts with one layer set holding one layer, ready to paint.
 - **[[Routes and pins]]**: place pins for settlements and sites, and draw routes between them. A route is a chain of waypoints, and the module finds the way between them over the terrain: a road keeps to land and winds round the mountains, and prefers to join roads already there, while a sea lane keeps to water.
 - **[[Labels]]**: pins, routes and regions get their labels automatically. This is where you see every label in one list, rename and restyle them, move them so they don't clash, and add labels of your own for things that have no object of their own (seas, mountain ranges and so on).

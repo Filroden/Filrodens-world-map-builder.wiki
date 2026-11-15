@@ -96,7 +96,7 @@ Each change in the inspector applies at once and is one step of undo (a text fie
 
 The header shows the pin's name and **pin**.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a pin's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the pin a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Castle, Port or Market. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated pin (see [[Generate]]). Descriptions are plain text: the journal page shows what you typed, keeping its line breaks, and any HTML tags show as text. Format the page in Foundry afterwards if you want headings or images.
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a pin's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the pin a new random name in the language of the people living there (or the map's **Default name style**); about one in three adds a word that fits, such as Castle, Port or Market. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated pin (see [[Generate]]). Descriptions are plain text: the journal page shows what you typed, keeping its line breaks, and any HTML tags show as text. Format the page in Foundry afterwards if you want headings or images.
 - **Look**:
   - **Style**: the pin style the pin follows, or **Custom**. Choosing a style fills the icon, colour, scale and label size from it (and the label style, if the pin style names one). **Save as…** makes a pin style from the pin's look and label size and gives the pin that style.
   - **Icon**: a button showing the icon; it opens a grid of icons, and a choice applies at once and closes it. Custom icons are added in [[Styles and icons]].
@@ -105,12 +105,14 @@ The header shows the pin's name and **pin**.
 
   Changing the icon, colour or scale by hand sets the style back to Custom.
 - **Label** (folded at first): the pin's label, with its own visibility. See [[Labels]] for the label fields.
-- **Generated** (folded at first, for a pin made by [[Generate]]): what the place is, its population, cultures and history, the detail levels it and its name are shown from, what generating again will do with it, and **Lock**. See [[Generate]].
+- **Generated** (folded at first): for a pin made by [[Generate]], what the place is, its population, cultures and history, the detail levels it and its name are shown from, what generating again will do with it, and **Lock**. For a settlement pin of your own, what the last run built on it, read only, with **Built on (your settlement pin)**. See [[Generate]].
 - **Focus view** and **Delete**.
 
 #### Pin styles
 
 A **pin style** is a named look for a kind of place: an icon, a scale and a colour, plus the size, visibility and label style a pin's label starts with, and the detail levels from which its pins and their names are shown (see [Detail level](Map-Canvas#detail-level)). New maps start with seventeen (**Capital**, **City**, **Large town**, **Town**, **Market town**, **Large village**, **Village**, **Castle**, **Fortified town**, **Port**, **Ruin**, **Ruined capital**, **Ruined city**, **Ruined large town**, **Ruined town**, **Abandoned castle** and **Landmark**), which are yours to rename, change, delete or add to in [[Styles and icons]]. [[Generate]] uses them for the places it makes.
+
+A pin's style also tells [[Generate]] what it is. A pin of your own in a settlement style (**Capital**, **City**, **Large town**, **Town**, **Fortified town**, **Port** or **Castle**) is a place the next run builds a settlement of that kind on, and Fill in on a regional map builds round every settlement and castle style, villages and market towns too (see [Your own pins, regions and routes](Generate#your-own-pins-regions-and-routes)). A **Landmark** or a pin in a style of your own is left alone.
 
 A pin made with a style takes its look from the style and follows it afterwards: editing the style changes every pin that uses it, so making every town a little larger is one edit. Deleting a style leaves its pins as they are; they just stop following it.
 
@@ -124,7 +126,7 @@ A pin made with a style takes its look from the style and follows it afterwards:
 
 The header shows the route's name and **route ·** its transport. Opening a route picks it, so its waypoints show.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). The shuffle button beside **Name** (**Random name**) gives the route a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Road, Reach or Crossing. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated route (see [[Generate]]).
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). The shuffle button beside **Name** (**Random name**) gives the route a new random name in the language of the people living there (or the map's **Default name style**); about one in three adds a word that fits, such as Road, Reach or Crossing. Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated route (see [[Generate]]).
 - **Path**:
   - **Transport**: what the route was drawn for (shown, not changed): Road, Sea, or River for the river trade routes [[Generate]] makes.
   - **New legs**: **Follow terrain** or **Straight**, as **Path** on the bar. It applies to legs drawn from then on; **Re-path all legs** applies it to the legs the route already has.
@@ -145,6 +147,8 @@ The header shows the route's name and **route ·** its transport. Opening a rout
 - **Generated** (folded at first, for a route made by [[Generate]]): its kind (Road, River, Sea or Old road) and class, what generating again will do with it, and **Lock**.
 - **Focus view** and **Delete** (after asking).
 
+Every route you draw carries trade when you [[Generate]]: a road as a road, a sea route as a sea lane, and a river route as a navigable river, whatever its class. The run lays no road of its own along it, and the **Trade** thematic layer draws its trade along its line (see [Your own pins, regions and routes](Generate#your-own-pins-regions-and-routes)). The [[Travel]] tool reads it too.
+
 New maps start with ten route styles: **Trunk road**, **Main road**, **Minor road**, **Track**, **Lane** and **Old road** for roads, **Sea lane** and **Minor sea lane** for sea routes, and **River trade** and **Minor river trade** for river routes. Where several routes of one transport share a stretch, it is drawn once, in the style of the most important (by class, then thickness).
 
 ## Mass edit
@@ -154,10 +158,14 @@ Pins and routes can each be restyled several at a time. Press **Select items for
 - For pins: the pin style (which brings its icon, colour, scale and label settings with it), the visibility, or the icon, colour and scale on their own, and the label's fields.
 - For routes: the route style, the visibility, the class, the colour, stroke, thickness, outline and smoothing, and the label's fields.
 
+When any chosen item's label has been moved by hand, the label fields end with **Position** ("Position (3 moved)"): **Leave as is**, or **Place automatically** to hand every chosen label back to the map's own placement, keeping its look (see [[Labels]]).
+
 See [[Mass edit|Map-Making-Tools#mass-edit]] for how the dialogue works.
 
 ## Tips
 
+- To put a city, port or castle where you want it, place a pin in its style before you generate: the run builds on it, and on the roads and towns round it.
+- Moving, adding or deleting a settlement pin or a route after a run marks the run out of date; undo clears it.
 - To name many pins or routes at once, use **Name all** in [[Generate]]'s **Names** section. It never replaces a name you typed.
 - **Roads join roads.** A Follow terrain leg treats cells that already carry a road as half their usual cost, so a new road drawn near an existing one tends to run along it and leave it again rather than run beside it. That is usually what a road network wants. When you want two separate roads, add a waypoint or two where the new road should keep its distance (a click mid-stroke, or Shift+Click afterwards in Waypoints mode).
 - **Straight legs cross water; Follow terrain legs do not unless the road spans water.** A road's waypoints must be on land, but a Straight leg goes directly between them whatever lies between, which draws a bridge exactly where you want it. A Follow terrain road keeps to land unless **Span water** is on, in which case it crosses where the water is narrowest. For a long causeway on a chosen line, draw it as a Straight route and join the Follow terrain approaches to it in Waypoints mode (drag an end onto an end with Alt held).

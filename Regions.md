@@ -20,7 +20,7 @@ Regions are organised in three tiers:
 
 A new map starts with one layer set, **Regions**, holding one layer, **Layer 1**, so you can add regions straight away. A map you open keeps its own sets.
 
-[[Generate]] makes a layer set of its own, **Political**, with **Realms**, **Duchies** and **Counties** layers. Its regions are ordinary regions: repaint, rename or restyle them here as you like. A region you change (or lock) is kept, with its whole realm, when you generate again (see [[Generate]]).
+[[Generate]] makes a layer set of its own, **Political**, with **Realms**, **Duchies** and **Counties** layers. Its regions are ordinary regions: repaint, rename or restyle them here as you like. A region you change (or lock) is kept, with its whole realm, when you generate again, and the run builds its own realms, duchies and counties round the regions it keeps, which hold exactly their painted land (see [Regions and Generate](#regions-and-generate)).
 
 > Layers were called levels before v4.0.0, and a map's regions used to be drawn as shapes. A map saved by an earlier version is converted when you open it: its region layers become layers of a layer set, and its regions become cells.
 
@@ -64,6 +64,7 @@ Each layer has its own list. Its heading shows:
   - **Rename**: type the new name in the heading.
   - **Edit several regions…**: mass edit for the layer's regions (see [Mass edit](#mass-edit)).
   - **Auto-assign cells** and **Fix nesting** (on layers below another layer only; see [Nesting tools](#nesting-tools)).
+  - **Move to Political set…** (on a layer with regions, in a set other than Political): moves every region of the layer into the Political set (see [Regions and Generate](#regions-and-generate)).
   - **Delete**: after asking, the layer goes with its regions and their painted cells, and the layers below it move up to its parent.
 
 Pressing the heading's own controls never folds the list.
@@ -77,7 +78,7 @@ Each region row has:
 - **painting** while it is the region being painted, or **GM** or **hidden** for its visibility;
 - **Focus view**, which zooms the map to the region;
 - for a region made by [[Generate]], a lock button: a locked region is kept, with its whole realm, when you generate again;
-- the **⋮** menu: **Rename**, **Merge into** (see [Merging and deleting regions](#merging-and-deleting-regions)) and **Delete**.
+- the **⋮** menu: **Rename**, **Merge into** (see [Merging and deleting regions](#merging-and-deleting-regions)), **Change rank…** (in the Political set) or **Move to Political set…** (in any other set; see [Regions and Generate](#regions-and-generate)), and **Delete**.
 
 In a studio less than 1,400 pixels wide, a row's actions show only on the row you point at, the row with focus and the chosen row, over the end of its name, so the names keep their room.
 
@@ -87,7 +88,7 @@ A layer's list ends with **+ Region in** its parent (the set's name for a top la
 
 A list below a layer with no region chosen says **Choose a region in** that layer **to see its regions.** and offers no add row until you choose one. An empty list says **No regions in** its parent **yet.**
 
-**Unassigned** at the end of a lower layer's list gathers the regions that have no single parent region (because the layer's nesting is free, or because they were painted before parent regions were kept). Click it to open or close it; its count says how many it holds.
+**Unassigned** at the end of a lower layer's list gathers the regions that have no single parent region (because the layer's nesting is free, because they were painted before parent regions were kept, or, in the Political set, because they are a duchy or county standing alone). Click it to open or close it; its count says how many it holds.
 
 ### + Layer below
 
@@ -148,6 +149,8 @@ Painting a parent layer over ground that belonged to another parent region unass
 
 On a free layer, regions may cross their parent's borders, and painting the parent leaves them alone.
 
+In the Political set, a duchy or county may also stand alone, outside every parent region: it can be painted on land no region of the layer above holds, and its cells there are no nesting problem. It is listed under **Unassigned**, and its **Independent** choice says what [[Generate]] makes of it (see [Regions and Generate](#regions-and-generate)).
+
 ## Nesting tools
 
 Both are in the **⋮** menu of a layer below another layer, and each is one step of undo.
@@ -168,14 +171,15 @@ Choosing a set, a layer or a region opens it in the inspector beside the map. Ea
 
 The header shows the region's name, its swatch and **region ·** its layer. Opening a region makes it the region being painted, so you can keep painting with its details showing.
 
-- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a region's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the region a new random name in the language of the people living there (or the map's **Name style**); about one in three adds a word that fits, such as Hills, Coast or Forest (or, in a top layer, a realm's form of the name, such as Ashfordia). Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated region (see [[Generate]]).
+- **Name**, **Description** and **Visibility** (**Everyone**, **GM only** or **Hidden**). In Foundry, a region's name and description become a page of the scene's journal when the map is exported to a scene (see [[Export]]). The shuffle button beside **Name** (**Random name**) gives the region a new random name in the language of the people living there (or the map's **Default name style**); about one in three adds a word that fits, such as Hills, Coast or Forest (or, in a top layer, a realm's form of the name, such as Ashfordia). Each press gives another, and each is one step of undo. A random name doesn't count as an edit of a generated region (see [[Generate]]).
 - **Fill**:
   - **Style**: the region fill the region follows, or **Custom**. **Save as…** makes a region fill from the region's colour and pattern and gives the region that style. Changing the colour or pattern by hand sets the style back to Custom.
   - **Colour**, with **No fill** to leave the region unfilled (its borders still show).
   - **Pattern**: **Solid**, **Diagonal hatch** or **Cross hatch**.
 - **Label** (folded at first): the region's label, with its own visibility. See [[Labels]] for the label fields.
-- **Generated** (folded at first, for a region made by [[Generate]]): its title, rank, population, cultures, the duchies and counties it holds, the detail level it is shown from, what generating again will do with it, and **Lock**. See [[Generate]].
-- **Focus view**, **Merge into…** and **Delete**.
+- **Independent** (for a duchy in no realm of yours, or a county in no duchy or realm of yours, in the Political set): ticked, [[Generate]] makes it a state of its own; unticked (the default), Generate treats it as one of its own, so a realm (or a duchy, for a county) may take it whole, but never cut through it.
+- **Generated** (folded at first): for a region made by [[Generate]], its title, rank, population, cultures and ruling culture, the duchies and counties it holds, the detail level it is shown from, what generating again will do with it, and **Lock**. For a region of your own in the Political set, what the last run made of it, read only, with **Built round (your region)**. See [[Generate]].
+- **Focus view**, **Merge into…**, **Change rank…** (in the Political set) or **Move to Political set…** (in any other set), and **Delete**.
 
 A region's borders come from its layer, not from the region.
 
@@ -204,6 +208,7 @@ The header shows the layer's name and **layer ·** its set. Opening a layer make
   - **Land border thickness** and **Land border style** (**Solid**, **Dashed**, **Dotted** or **Dash dot**).
   - **Sea border thickness** and **Sea border style**, for the borders over water.
   - **Scale with map**: off, the thicknesses are map pixels; on, they grow and shrink with the map's resolution, as pins and labels do.
+- **Move to Political set…** (on a layer with regions, in a set other than Political).
 - **Delete**.
 
 ### Layer set
@@ -215,15 +220,39 @@ The header shows the set's name and **layer set**. Opening a set makes it the ac
 - **Fill over water** shows a faint fill where the set's regions claim water. Turn it off to fill regions over land only.
 - **Delete**.
 
+## Regions and Generate
+
+[[Generate]] reads the regions of the **Political** set only. The realms, duchies and counties there that a run keeps (those you painted, and generated ones you edited or locked, with the rest of their realm) are built round in the present age: each keeps exactly its painted land, and the run fills the land round and inside them with its own. A realm you drew is crowned at a capital pin inside it, or else its richest duchy's seat, and filled with generated duchies and counties where you drew none. See [Your own pins, regions and routes](Generate#your-own-pins-regions-and-routes).
+
+### Move to Political set
+
+Regions painted before the map had a run, or in a set of your own, are not read by Generate. **Move to Political set…** (in a region's **⋮** menu or inspector, or for a whole layer in its heading's **⋮** menu or inspector) moves them in. A dialogue asks which layer they join, under **Move as**: **Realm**, **Duchy** or **County** (one the Political set has no layer for is greyed out).
+
+- **With no Political set** on the map, one is made first, with the three layers Generate uses and their looks, so a later run writes into it and keeps your regions.
+- **The region moves:** it leaves its own set (which stays, even if left empty, for you to delete) and keeps its name, look and label.
+- **It takes its land:** where it overlaps a region of the chosen layer, it takes that land, as painting does, and under it the layers below are cleared, so Generate can fill them again. Generated regions it cuts into are not marked as edited, so a run still replaces them.
+- **Its parent** is the region of the layer above holding most of its land, or none, making it a duchy or county standing alone, with its **Independent** choice.
+
+The whole move is one step of undo.
+
+### Change rank
+
+**Change rank…** (in a Political region's **⋮** menu or inspector) makes a realm, duchy or county one of the other two in the same set (its rank now is shown but not offered). It moves as Move to Political set moves a region, taking its land on its new layer and clearing the layers below it there (a duchy made a realm loses its counties until Generate fills it). One step of undo.
+
+### Independent
+
+A duchy in no realm of yours, or a county in no duchy or realm of yours, has an **Independent** choice in its inspector. Ticked, Generate makes it a state of its own. Unticked (the default, and how a region saved before version 4.3.0 reads), Generate treats it as one of its own: a duchy joins the realm that reaches it first, or stands alone, and a county joins a duchy, keeping exactly its land either way. A run that puts such a region in a realm or duchy records that parent for itself only, and places it afresh the next time.
+
 ## Mass edit
 
 To restyle several regions of one layer at once, choose **Edit several regions…** in the layer's **⋮** menu. A bar (**Regions of** the layer) appears in that list, with a tick on each region the list shows (and those under Unassigned). Tick the regions you want, or use **Select all** (everything the list shows) and **Select none**, then press **Mass edit** (its count shows how many are ticked). **Done** ends the choosing without changing anything; so does changing tool.
 
-A region's fill (its region fill, colour and pattern), its visibility and its label's fields can be changed together; borders belong to the layer. See [[Mass edit|Map-Making-Tools#mass-edit]] for how the dialogue works.
+A region's fill (its region fill, colour and pattern), its visibility and its label's fields can be changed together; borders belong to the layer. When any chosen region's label has been moved by hand, **Position** can put them all back to **Place automatically** (see [[Labels]]). See [[Mass edit|Map-Making-Tools#mass-edit]] for how the dialogue works.
 
 ## Tips
 
 - Lay out a set's layers before painting: **+ Layer below** works whether or not any region exists yet.
+- To make Generate keep a kingdom you have in mind, paint it in the Political set (or paint it anywhere and use **Move to Political set…**) and generate: the run fills it with duchies and counties and builds the rest of the map round it.
 - To name every region at once, use **Name all** in [[Generate]]'s **Names** section. It never replaces a name you typed.
 - Paint a region's outline with **Paint** and then click inside it with **Fill** to fill the rest.
 - For a layer that should own land only (climate bands, say), set **Territorial waters** to 0.

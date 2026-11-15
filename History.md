@@ -16,6 +16,8 @@ History is for looking back, not a step in making the map. It sits in the **Expl
 
 The tool needs a run with more than one age. Add ages in the Generate tool's **Ages** section and generate again (see [Ages](Generate#ages)). With no run, or a run of one age, the panel says how to make one.
 
+A regional map shows the history of the map it was cut from, over its own area, before it is generated itself (or without ever being generated): each age's realms, places, castles and roads on the regional map, and what changed on it. Its ages give no count of people, since its realms' people reach beyond its edges. A regional map generated itself shows its own run's ages. A regional map cut before version 4.3.0 shows no history until it is cut again.
+
 ## The panel
 
 ### Ages
@@ -24,7 +26,7 @@ Every age of the last run, oldest first, each with its era and strife. The last 
 
 ### In brief
 
-The age's era, strife and culture event (if it had one), and how many realms, places and castles it had, with its population.
+The age's era and strife, its **Events** (if it had any), and how many realms, places and castles it had, with its population.
 
 ### Realms
 
@@ -65,9 +67,10 @@ The information bar names the realm under the pointer.
 
 ## Tips
 
-- A run with a culture event (an arrival or an invasion) shows the most change: choose **Culture** in the Thematic layers menu and step through the ages to watch a people spread.
+- A run with a peoples event (an invasion, arrival, migration or colonisation) shows the most change: choose **Culture** in the Thematic layers menu and step through the ages to watch a people spread.
 - Lower the **Detail** level to see an age's realms and great cities on a busy world map.
 - Export each age in turn to make a series of maps for your players.
+- A civil war, collapse or dynastic union in an age shows in **What changed** by the realms that fell and rose.
 
 ---
 

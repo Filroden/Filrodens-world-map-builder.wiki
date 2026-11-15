@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 10 of 12
 >
-> ▶ **Watch this page:** [part 10 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=908s) (about 1 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 10 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=909s) (about 1 min), with narration and subtitles.
 
 # Tutorial 10: Finishing and sharing
 
@@ -12,7 +10,7 @@ Give the map its finishing touches, export it as an image, and keep a backup of 
 
 **Start from:** [09-exploring-the-world.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/09-exploring-the-world.json), the map as it is at the end of [[Tutorial 09 Exploring the world]]. Download it, then open **Maps** on the rail and click **Import JSON**; the map is listed under its name, and **Load** opens it. Or carry on with your own map from [[Tutorial 09 Exploring the world]].
 
-The **Finish** stage of the rail has two tools. **Cartography** adds what is drawn over the map: a scale bar, a border, the grid and decorations such as a compass rose. **Export** turns the map into a PNG image, and in Foundry into a scene. An export shows the map as the map controls show it, so choosing what to include is part of exporting.
+The **Finish** stage of the rail has two tools. **Cartography** adds what is drawn over the map: a scale bar, a border, the grid, a compass rose, a cartouche holding the map's title, and images of your own. **Export** turns the map into an image, and in Foundry into a scene. An export shows the map as the map controls show it, so choosing what to include is part of exporting.
 
 ## Steps
 
@@ -22,9 +20,17 @@ The **Finish** stage of the rail has two tools. **Cartography** adds what is dra
 
    The scale bar and the ornate border in the map's bottom left corner.
 
-   Choose **Move** on the bar to drag the scale bar elsewhere. **Add decoration** adds an image of your own over the map, such as a compass rose or a title cartouche; while you hold one in Move mode, scroll to turn it and Shift+Scroll to resize it.
+   Choose **Move** on the bar to drag the scale bar elsewhere.
 
-2. In **Grid**, set **Grid pattern** to **Hexagonal (columns)**. Choosing a pattern switches the grid on in the map controls, so you can see it: zoom in on the Red Hills to look. The grid is a setting of the map: in Foundry, a scene exported from the map gets the same grid, lined up with it, and each cell's biome and terrain are written onto the scene for other modules to read. Click **Grid** in the map controls to hide it again; the map keeps its pattern.
+2. Click **Add decoration** on the bar and choose **Compass rose**: the module draws one and opens it in the inspector, where its **Design**, points, colours and lettering can be changed. Close the inspector, then click **Add decoration** again and choose **Cartouche**: a panel holding the map's title, its name, `Tutorial world`, which it follows if you rename the map. Close the inspector and click **Reset view** to see both.
+
+   ![The map with its compass rose and its title in a cartouche.](images/tutorial/10-finishing-and-sharing-decorations.png)
+
+   The map with its compass rose and its title in a cartouche.
+
+   Choose **Move** on the bar to drag a decoration elsewhere; while you hold one, scroll to turn it and Shift+Scroll to resize it. **Add decoration** also adds an image of your own. Names on the map keep clear of the decorations.
+
+3. In **Grid**, set **Grid pattern** to **Hexagonal (columns)**. Choosing a pattern switches the grid on in the map controls, so you can see it: zoom in on the Red Hills to look. The grid is a setting of the map: in Foundry, a scene exported from the map gets the same grid, lined up with it, and each cell's biome and terrain are written onto the scene for other modules to read. Click **Grid** in the map controls to hide it again; the map keeps its pattern.
 
    ![A hexagonal grid over the Red Hills.](images/tutorial/10-finishing-and-sharing-grid.png)
 
@@ -32,7 +38,7 @@ The **Finish** stage of the rail has two tools. **Cartography** adds what is dra
 
    **Grid size** sets a cell's size in pixels, from 20 (the smallest Foundry allows) to 300. A PNG includes the grid only while it is shown.
 
-3. Click **Grid** in the map controls to hide the grid, and **Contours** to hide the sea's depth lines, for a clean player map. Then click **Reset view**. What the map controls show is what an export shows, so this is the moment to choose: the **Detail** level, the region layers and label styles in the **Regions** and **Labels** menus, and the layers on the buttons.
+4. Click **Grid** in the map controls to hide the grid, and **Contours** to hide the sea's depth lines, for a clean player map. Then click **Reset view**. What the map controls show is what an export shows, so this is the moment to choose: the **Detail** level, the region layers and label styles in the **Regions** and **Labels** menus, and the layers on the buttons.
 
    ![The finished map, with the grid and contours hidden.](images/tutorial/10-finishing-and-sharing-clean.png)
 
@@ -40,31 +46,31 @@ The **Finish** stage of the rail has two tools. **Cartography** adds what is dra
 
    Items set to **GM only** are left out of a player image. In Foundry, a scene export puts them on a hidden overlay tile that only the GM sees.
 
-4. Click **Export** on the rail, then **Export to PNG**. The dialogue offers the image's **Scale**, from the map's own size (1×) to four times it, each with the image's size in pixels. The scale chosen at first is the **recommended** one, the smallest at which the smallest names can be read, and the line below it says why.
+5. Click **Export** on the rail, then **Export image**. The dialogue offers the image's **Scale**, from the map's own size (1×) to four times it, each with the image's size in pixels. The scale chosen at first is the **recommended** one, the smallest at which the smallest names can be read, and the line below it says why. Set **Image format and quality** to **PNG**.
 
-   ![The Export to PNG dialogue, with the recommended scale chosen.](images/tutorial/10-finishing-and-sharing-png.png)
+   ![The Export image dialogue, with the recommended scale chosen.](images/tutorial/10-finishing-and-sharing-png.png)
 
-   The Export to PNG dialogue, with the recommended scale chosen.
+   The Export image dialogue, with the recommended scale chosen.
 
-   **In version 4.2.0:** the button is **Export image**, and the dialogue also asks for **Image format and quality**: **PNG**, **WebP, lossless** or **WebP, 90% quality**, each with its estimated size (see [[Export]]).
+   **WebP, lossless** gives the same picture at about 60% of a PNG's size, and **WebP, 90% quality** about a fifth, with the line work intact; each format shows its estimated size (see [[Export]]).
 
-5. Click **Confirm**. The studio draws the image at that scale and saves it to your browser's downloads, named after the map (`fwmb_tutorial_world.png`).
+6. Click **Confirm**. The studio draws the image at that scale and saves it to your browser's downloads, named after the map (`fwmb_tutorial_world.png`).
 
-6. Save the map. Then click **Maps** on the rail and, under **Backup**, click **Back up all maps**: every map you have saved goes into one zip file, with the images and pin icons they use. On the web your maps live in the browser, so keep a backup somewhere safe; **Restore from backup** brings them back, in the web studio or in Foundry. To share one map, use **Export JSON** in its card's **⋮** menu, which is how this tutorial's maps were made.
+7. Save the map. Then click **Maps** on the rail and, under **Backup**, click **Back up all maps**: every map you have saved goes into one zip file, with the images and pin icons they use. On the web your maps live in the browser, so keep a backup somewhere safe; **Restore from backup** brings them back, in the web studio or in Foundry. To share one map, use **Export JSON** in its card's **⋮** menu, which is how this tutorial's maps were made.
 
 ## What you should see
 
-The map with a scale bar in the bottom left corner, an ornate border, and a hexagonal grid that is set but hidden; a PNG of it and a backup of your maps in your downloads.
+The map with a scale bar in the bottom left corner, an ornate border, a compass rose and a cartouche with its title, and a hexagonal grid that is set but hidden; a PNG of it and a backup of your maps in your downloads.
 
 To compare your map with the tutorial's, or to start the next page from exactly this map, download [10-finishing-and-sharing.json](https://github.com/Filroden/Filrodens-world-map-builder/raw/main/samples/tutorial/10-finishing-and-sharing.json) and import it in **Maps** with **Import JSON**.
 
 ## In Foundry
 
-In Foundry, the Export tool also has **Export to scene**, which makes the map a playable scene. Its dialogue asks for the scene's name, the folder for its images and the scale (with the same recommended one), and whether to make journal pages and a GM overlay. The scene gets the map as its background, the map's grid (sized so Foundry's ruler measures true distances), a hidden tile with the GM-only items, and a journal entry with a page for each named place, route and region, among them Golenduos's description. Exporting again to the same name updates the scene and keeps the walls, lights and tokens you placed. See [[Export]].
+In Foundry, the Export tool also has **Export to scene**, which makes the map a playable scene. Its dialogue asks for the scene's name, the folder for its images and the scale (with the same recommended one), and whether to make journal pages and a GM overlay. The scene gets the map as its background, the map's grid (sized so Foundry's ruler measures true distances), a hidden tile with the GM-only items, and a journal entry with a page for each named place, route and region, among them Kineley's description. Exporting again to the same name updates the scene and keeps the walls, lights and tokens you placed. See [[Export]].
 
 ## On your own map
 
-Finish every map the same way: scale bar, border, grid, then the map controls for what goes in. Make two images from one map with the view filters in the map controls: **Player view** alone for your players, **GM view** too for yourself. Raise the **Symbol size** in the **Detail** menu if names are small in a large image. Back up after every session of work on the web, since your browser can clear its storage. See [[Cartography]], [[Export]] and [[Maps]].
+Finish every map the same way: scale bar, border, compass rose and title, grid, then the map controls for what goes in. Make two images from one map with the view filters in the map controls: **Player view** alone for your players, **GM view** too for yourself. Raise the **Symbol size** in the **Detail** menu if names are small in a large image. Back up after every session of work on the web, since your browser can clear its storage. See [[Cartography]], [[Export]] and [[Maps]].
 
 **Next:** [[Tutorial 11 A regional map]]
 

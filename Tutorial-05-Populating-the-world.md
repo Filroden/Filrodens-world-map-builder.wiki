@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 5 of 12
 >
-> ▶ **Watch this page:** [part 5 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=497s) (about 1 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 5 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=497s) (about 2 min), with narration and subtitles.
 
 # Tutorial 5: Populating the world
 
@@ -16,7 +14,7 @@ With the land finished, the **Generate** tool works out where people would live 
 
 ## Steps
 
-1. Click **Generate** on the rail, the first tool in the **Populate** group. Leave **Seed** empty: the run then uses the map's own seed, P0JBVA, so your run matches the tutorial's. **World** scales how many people the land feeds, how many live in towns, and how large realms and duchies grow; the tutorial keeps them at 1.
+1. Click **Generate** on the rail, the second tool in the **Populate** group (the first, **Influences**, steers a run and is optional; the tutorial does without it). Leave **Seed** empty: the run then uses the map's own seed, P0JBVA, so your run matches the tutorial's. **World** scales how many people the land feeds, how many live in towns, and how large realms and duchies grow; the tutorial keeps them at 1.
 
    ![The Generate tool before its first run.](images/tutorial/05-populating-the-world-generate.png)
 
@@ -26,16 +24,16 @@ With the land finished, the **Generate** tool works out where people would live 
 
    - **Name style:** **Nordic**, the language their places are named in.
    - **Colour:** `#5b7fa6`.
-   - **Habitat**, **Height:** click **Upland**, then drag the track's right-hand handle to the end: they suit the uplands and everything above.
+   - **Habitat**, **Climate:** leave it at **Biomes** and tick **Temperate rainforest**, **Taiga**, **Tundra** and **Moorland** (the biome you made on page 3): the cool, wet uplands. The culture is at home wherever the climate is like that of these biomes.
    - **Homelands:** click **Add homeland**, then click the uplands in the north of the continent, south-east of the snow-capped peaks. The culture spreads from there.
 
    ![The Hillfolk in the culture inspector, with their homeland marked on the map.](images/tutorial/05-populating-the-world-hillfolk.png)
 
    The Hillfolk in the culture inspector, with their homeland marked on the map.
 
-3. Add a second culture the same way: `Valefolk`, **Name style** **English**, **Colour** `#c9a227`, **Height** **Lowland**, and a homeland in the forests of the south of the continent. Then close the inspector.
+3. Add a second culture the same way: `Valefolk`, **Name style** **English**, **Colour** `#c9a227`, the biomes **Grassland**, **Deciduous forest**, **Savanna** and **Tropical rainforest** (the warmer lowlands), and a homeland in the forests of the south of the continent. Then close the inspector.
 
-4. A run can pass through several ages, so the map has a history. In **Ages**, click **+ Age**: the map now has **Age 1** and **Age 2: the present**. Set Age 1's **Era** to **Early medieval** and its **Strife** to **Peaceful**, and the present's **Event** to **Hillfolk invade**: in the present age the Hillfolk come down from the hills and take land from the Valefolk.
+4. A run can pass through several ages, so the map has a history. In **Ages**, click **+ Age**: the map now has **Age 1** and **Age 2: the present**, and the present opens in the inspector. In its **Events** section, click **+ Event** and make it an **Invasion** by the **Hillfolk**: in the present age the Hillfolk come down from the hills and take land from the Valefolk. Then click **Age 1** in the list and set its **Era** to **Early medieval** and its **Strife** to **Peaceful**, and close the inspector.
 
    ![Two ages: a peaceful early medieval age, then the present, with the Hillfolk invading.](images/tutorial/05-populating-the-world-ages.png)
 
@@ -55,7 +53,7 @@ With the land finished, the **Generate** tool works out where people would live 
 
    The map at the Province detail level.
 
-7. Scroll to the foot of the panel. **Results** counts what the run left on the map (realms, duchies, counties, places of each kind, routes, ruins and old roads), its population, and each culture's share of it. The Hillfolk's invasion has given them more than half the people.
+7. Scroll to the foot of the panel. **Results** counts what the run left on the map (realms, duchies, counties, places of each kind, routes, ruins and old roads), its population, and each culture's share of it. The Hillfolk's invasion has given them a third of the people.
 
    ![The run's results.](images/tutorial/05-populating-the-world-results.png)
 

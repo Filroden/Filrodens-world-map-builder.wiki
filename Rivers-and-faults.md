@@ -20,6 +20,8 @@
 
 The rivers you have drawn, with a count in the section's title. Click a row to open the river in the inspector. Each row has **Focus view** (zooms the map to the river) and **Delete**. An empty list says what to do: choose **River** on the bar, then click the map.
 
+The section's title also has **Select items for mass edit**: a tick appears on each row, with **Select all** and **Select none** above the list. Tick the rivers you want, then press **Mass edit** to change their **River width** (which shapes their valleys again) and their labels' fields together, or **Delete** to delete them after asking, as one step of undo. A river whose name is hidden keeps it hidden unless you show it there. When any chosen river's label has been moved by hand, **Position** can hand them all back to **Place automatically**. See [[Mass edit|Map-Making-Tools#mass-edit]].
+
 ### Tectonic fault lines
 
 The tectonic features (and, on older maps, fault lines) you have drawn, with a count in the section's title. Each row's swatch is the colour of its type. Click a row to open it in the inspector. Each row has **Focus view** and **Delete**. An empty list says what to do: choose **Fault** on the bar, then click the map.
@@ -103,10 +105,11 @@ A line is drawn as a smooth curve through its points, and the terrain follows th
 
 Opened by clicking a river in **Select** mode, clicking its row in **Custom rivers**, double-clicking one of its points, or starting a new one. Its header reads "river".
 
-- **Name:** the river's name.
+- **Name:** the river's name, which is also its label's text. The shuffle button beside it (**Random name**) gives the river a new random name in a river's form ("River Lenestad"), in the language of the people living at its ends. Each press gives another, and each is one step of undo.
 - **River width:** **Small**, **Medium**, **Large** or **Extra large**. Changing it shapes the river's valley again.
 - **Corridor width:** on a version 3 map only, how far the river may wander from your line, from 3 to 15 river widths either side (10 to start). A wider corridor lets it follow the land more freely; a narrower one keeps it close to your line.
 - **Cut through high ground:** on a version 3 map only. When ticked, where your line crosses higher ground (a ridge or a mountain range), the river cuts a gorge through it, as a river older than the mountains would. When clear (the default), the river bends around high ground where the corridor allows, and otherwise runs over it.
+- **Label** (folded at first): the river's name on the map, with its own visibility, and **Place automatically** once you have moved it. See [[Labels]] for the label fields. A change to the label never shapes the terrain.
 - **Focus view** and **Delete**.
 
 ### Fault
@@ -122,7 +125,7 @@ Opened in the same ways from a fault. Its header reads "fault" with its type, an
 - **Reversed:** for tectonic features only (see [Which way a line runs](#which-way-a-line-runs)).
 - **Focus view** and **Delete**.
 
-In both inspectors, changes apply at once and each is one undo step. Every change except the name and description shapes the terrain again.
+In both inspectors, changes apply at once and each is one undo step. Every change except the name, description and label shapes the terrain again.
 
 ## Rivers and lakes
 
@@ -150,6 +153,14 @@ Two settings in the inspector shape its course (see [River](#river)):
 - **Cut through high ground:** where your line crosses higher ground, such as a ridge or a mountain range, the river cuts a gorge through it. Left clear, the river bends around the high ground where the corridor allows, and otherwise runs over it.
 
 While you edit, the river's line is drawn as a smooth curve through its points, and the corridor follows that curve. The line shows where you asked the river to run, and the river itself shows where the land took it, so move the points or change the settings until it runs as you want.
+
+### A custom river's name
+
+A custom river's name is drawn along its course, as a natural feature's river name is: on a stretch long and straight enough for it, turned to follow it, nearest the river's middle first (see [Where names go](Labels#where-names-go)). A new river is given a random name in the language of the people living at its ends, shown in the **River** label style (added to the map from the defaults when it lacks it). Its label is in the river's inspector, the [[Labels]] list (filter **Of rivers**) and mass edit, like a pin's or route's.
+
+While a custom river's name is shown, **Name natural features** in [[Labels]] leaves to it any river it follows for at least half its course, rather than naming that river again, and takes away an earlier unchanged label of its own there. So you can choose, river by river, between naming a river yourself and letting the map name it.
+
+Rivers drawn before version 4.3.0 of the module keep their name hidden, so no map changes and a river you already labelled by hand is not named twice. Show it from the river's inspector, the Labels list's eye or mass edit; it then keeps the look the label had (**Custom**) until you give it a style. See [[Updating to 4.3.0]] for maps whose rivers you named with labels of your own.
 
 ### Rivers on older maps
 
@@ -270,6 +281,6 @@ Updating an older map to the latest terrain engines (see [Updating older maps](N
 - See the [[FAQ]] for why a custom river can cut a deep gorge or wander from its line, why rivers can change course after a terrain edit, and which edits are applied quickly and which regenerate the whole map.
 - Press ? to see every shortcut for river sources and lines.
 
-**Next:** [[Regions]]
+**Next:** [[Influences]]
 
 **Related:** [[Terrain]], [[Biomes]], [[New map]], [[Labels]], [[FAQ]]

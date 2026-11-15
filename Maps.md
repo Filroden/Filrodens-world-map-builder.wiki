@@ -41,7 +41,7 @@ The **Map actions** menu on each card has:
 
 - **Rename:** gives the map a new name.
 - **Duplicate:** saves a copy of the map called "<name> (copy)". Useful for versions of the same map, such as winter and summer.
-- **Clone as new** (regional maps only): saves a copy of a regional map as a map of its own, called "<name> (standalone)", which is no longer listed under the map it was cut from. You are asked to confirm first.
+- **Clone as new** (regional maps only): saves a copy of a regional map as a map of its own, called "<name> (standalone)", which is no longer listed under the map it was cut from. You are asked to confirm first. A regional map that holds its parent's run can only be filled in; on the copy, [[Generate]] is back, with the settings carried from the parent (see [Small and regional maps](Generate#small-and-regional-maps)).
 - **Export JSON:** downloads the map as a JSON file (for example `fwmb_my_world.json`). Use it to share a map with another GM, or move it between Foundry and the web. The file holds everything the map needs: its decorations, its reference image and the custom pin icons its pins use, so it opens complete in another world or in the other version.
 
   If any name, description or label text in the map is longer than a map file can hold (names 200 characters, descriptions 20,000, label text 500), the export stops and lists each one, so you can shorten it and export again. The text fields stop at these limits as you type, so only a map from an earlier version can have text this long.

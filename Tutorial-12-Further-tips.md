@@ -2,9 +2,7 @@
 
 > Part of the tutorial: page 12 of 12
 >
-> ▶ **Watch this page:** [part 12 of the tutorial video](https://www.youtube.com/watch?v=SEpRTlme3Tg&t=1019s) (about 2 min), with narration and subtitles.
->
-> **Version 4.2.0:** the screenshots, the maps you can download and the video were made with version 4.1.0, so they don't show what 4.2.0 changed. The steps are the same; where a step names something 4.2.0 changed, it says so.
+> ▶ **Watch this page:** [part 12 of the tutorial video](https://www.youtube.com/watch?v=8b0JylzSSD0&t=1033s) (about 3 min), with narration and subtitles.
 
 # Tutorial 12: Further tips
 
@@ -16,7 +14,7 @@ This last page answers the questions asked most often. Its first part carries on
 
 ## Steps
 
-1. With **The Red Hills** open, click **Routes and pins** on the rail. The **Pins** list holds every place on the map, nearly eight hundred after the fill-in. Type `ford` in its **Search by name** field: the list keeps the pins whose names contain it, and says how many match.
+1. With **The Red Hills** open, click **Routes and pins** on the rail. The **Pins** list holds every place on the map, nearly nine hundred after the fill-in. Type `ford` in its **Search by name** field: the list keeps the pins whose names contain it, and says how many match.
 
    ![The Pins list searched for "ford".](images/tutorial/12-further-tips-search.png)
 
@@ -24,21 +22,21 @@ This last page answers the questions asked most often. Its first part carries on
 
 2. Clear the search. Set **Made by** to **Generated** and **Kind of pin** to **Ruined town**: the list keeps the ruined towns the run left behind. Every long list has filters like these: routes by transport, labels by kind (including those with no room, as on page 8), regions by layer.
 
-3. Click **Select items for mass edit** in the Pins section's title (the pencil). A tick box appears on each row: click **Select all**, which ticks every pin the list shows, then **Mass edit (13)**. The dialogue shows the pins' fields, each with the value they share or **Mixed**. Set **Visibility** to **GM only**: the ruins are secret until your players find them.
+3. Click **Select items for mass edit** in the Pins section's title (the pencil). A tick box appears on each row: click **Select all**, which ticks every pin the list shows, then **Mass edit (8)**. The dialogue shows the pins' fields, each with the value they share or **Mixed**. Set **Visibility** to **GM only**: the ruins are secret until your players find them.
 
-   ![Mass edit for the thirteen ruined towns, with Visibility changed to GM only.](images/tutorial/12-further-tips-mass-edit.png)
+   ![Mass edit for the eight ruined towns, with Visibility changed to GM only.](images/tutorial/12-further-tips-mass-edit.png)
 
-   Mass edit for the thirteen ruined towns, with Visibility changed to GM only.
+   Mass edit for the eight ruined towns, with Visibility changed to GM only.
 
    Only the fields you change are written; the rest stay as each pin has them. **Delete** beside **Mass edit** deletes the ticked items instead, after asking.
 
-4. Click **Confirm**. The thirteen ruined towns are GM only, in one step of undo.
+4. Click **Confirm**. The eight ruined towns are GM only, in one step of undo.
 
-5. Everything on the map (pins, routes, regions, labels and decorations) is visible to **Everyone**, **GM only**, or **Hidden**. The first three buttons of the map controls, **Player view**, **GM view** and **Hidden**, choose which of them the map shows; at first the first two are on. Zoom in on the west of the Red Hills, where Redwatch stands with two of the ruins, Winetonton and Wargton, marked in red.
+5. Everything on the map (pins, routes, regions, labels and decorations) is visible to **Everyone**, **GM only**, or **Hidden**. The first three buttons of the map controls, **Player view**, **GM view** and **Hidden**, choose which of them the map shows; at first the first two are on. Zoom in on the west of the map, where Redwatch stands in the hills with three of the ruins, Nostoles, Rothet and Chawbuton, marked in red.
 
-   ![Player view and GM view on: Redwatch, and the ruined towns Winetonton and Wargton.](images/tutorial/12-further-tips-gm-view.png)
+   ![Player view and GM view on: Redwatch, and the ruined towns Nostoles, Rothet and Chawbuton.](images/tutorial/12-further-tips-gm-view.png)
 
-   Player view and GM view on: Redwatch, and the ruined towns Winetonton and Wargton.
+   Player view and GM view on: Redwatch, and the ruined towns Nostoles, Rothet and Chawbuton.
 
 6. Click **GM view** in the map controls to turn it off: the ruins vanish, and the map shows what your players will see.
 
@@ -112,6 +110,6 @@ Everything on this page is the same in Foundry, apart from where the sketch come
 
 ## On your own map
 
-Use the filters and **Select all** whenever you want to change a kind of thing everywhere, and think about styles too: a change to a pin, route or label style reaches every item that follows it. Decide early what your players should not see, and set it GM only as you go; check with **GM view** off before you export. To recreate a map you already have, make the new map the same shape as the image, trace the coasts as land masks, and lower the image's **Opacity** to check the terrain against it. See [[Map Making Tools]] (mass edit), [[Map Canvas]] (view filters), [[Export]] and [[Reference image]].
+Use the filters and **Select all** whenever you want to change a kind of thing everywhere, and think about styles too: a change to a pin, route or label style reaches every item that follows it. Decide early what your players should not see, and set it GM only as you go; check with **GM view** off before you export. To recreate a map you already have, make the new map the same shape as the image, trace the coasts as land masks, and lower the image's **Opacity** to check the terrain against it. When you have places of your own in mind, place their pins before you generate: a pin in a settlement style (a capital, city, port or castle, like Redwatch on page 8) is built as that settlement when the map is generated again, with the towns and roads round it, and realms, duchies and counties you paint in the Political set keep exactly their land. See [[Map Making Tools]] (mass edit), [[Map Canvas]] (view filters), [[Export]], [[Reference image]] and [[Generate]] (your own pins, regions and routes).
 
 **Related:** [[Map Making Tools]], [[Map Canvas]], [[Export]], [[Reference image]]
