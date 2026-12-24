@@ -65,10 +65,12 @@
 
 **Updating older maps**
 
+- [[Updating to 5.0.0]]
 - [[Updating to 4.3.0]]
 
 **Release notes**
 
+- [[Release notes 4.3.1]]
 - [[Release notes 4.3.0]]
 - [[Release notes 4.2.0]]
 - [[Release notes 4.1.0]]

@@ -122,8 +122,10 @@ Looking for how a part of the interface works? These pages follow the rail:
   - **[[Module Settings]]**: the Appearance menu, and the module's settings in Foundry.
 - **[[Grid Cell Data]]**: the grid cell summary written onto an exported scene, for module and system developers.
 - **[[FAQ]]**: common questions, and a note on performance at larger map sizes.
+- **[[Updating to 5.0.0]]**: what is coming in version 5, and how to back up your maps before it arrives.
 - **[[Updating to 4.3.0]]**: bringing a map made before version 4.3.0 up to date with its new features, step by step.
 - **Release notes**: every feature, improvement and fix in each version from 3.0.0.
+  - **[[Release notes 4.3.1]]**
   - **[[Release notes 4.3.0]]**
   - **[[Release notes 4.2.0]]**
   - **[[Release notes 4.1.0]]**
